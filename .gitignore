@@ -1,0 +1,13 @@
+# Dữ liệu sinh viên và dự đoán: không được đưa lên GitHub
+data/
+submissions/
+work/
+out/
+*.zip
+predictions*.json
+
+__pycache__/
+*.pyc
+.env
+.DS_Store
+archive/
