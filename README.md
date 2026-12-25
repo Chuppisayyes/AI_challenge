@@ -1,5 +1,31 @@
 # Chấm điểm và phản hồi tự động cho bài lập trình C++
 
+Repo chính: `C:\VANNH_WorkSpace\AI_challenge`. Phân tích thể lệ, quota, các lỗi
+pipeline và điểm đã nộp: [COMPETITION_REVIEW.md](COMPETITION_REVIEW.md).
+
+Baseline nộp ngày 25/12/2026: Task 1 **0.9074** (bản hiện tại **0.9174**), Task 2 **0.3409**, Task 3 **0.4870** (bản hiện tại **0.5396**);
+hạng tổng **8/15** tại thời điểm đọc. Điểm 32 mẫu bên dưới là in-sample.
+
+Chạy thử bằng tín hiệu có sẵn trên Windows (không thực thi C++ sinh viên):
+
+```powershell
+python -X utf8 src/predict.py data/public_test_release work/signals_test.json out/public
+python -X utf8 src/validate.py data/public_test_release out/public
+python -X utf8 -m unittest discover -s tests -v
+```
+
+Chạy thí nghiệm GPU trên Linux/PyTorch container có CUDA, dữ liệu và tín hiệu:
+
+```bash
+python -m pip install -r requirements-gpu.txt
+python -u src/gpu_run.py --hours 2.5
+```
+
+Script cố định revision model cho toàn lượt chạy, so sánh prompting và QLoRA
+2-fold theo nhóm code, lưu log/checkpoint dưới `work/gpu`, tạo ứng viên tại `out/gpu`.
+Chưa được coi là chạy thành công cho đến khi có adapter và dự đoán thật.
+Script không tự thuê GPU hoặc tự nộp leaderboard; phải đặt giới hạn chi phí phía RunPod.
+
 ## Ý tưởng
 1. `src/harness.py`: biên dịch và chạy từng bài với bộ test tự sinh (seed 42). Đề một câu có 26-29 test (20 test với Midterm-2); đề nhiều câu có driver riêng cho P1-P4, mỗi câu chạy độc lập trên dữ liệu chuẩn.
 2. `src/predict.py`: đổi tín hiệu chạy thành rubric (Task 1), nhãn lỗi (Task 2), nhãn + phản hồi (Task 3). Luật rút từ 32 mẫu có nhãn, không sửa tay bài nào.

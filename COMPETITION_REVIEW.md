@@ -1,0 +1,279 @@
+# Phân tích cuộc thi và mốc đối chiếu
+
+Cập nhật ngày 25/12/2026. Nguồn thể lệ và điểm: trang cuộc thi đã đăng nhập
+https://bxh.noboroto.id.vn/c/S9sSVaw6gwq-Hg7bt7q2if9iwDahD9Fr?tab=leaderboard
+
+## Yêu cầu phải hoàn thành
+
+| Task | Đầu vào / đầu ra | Metric chính |
+|---|---|---|
+| 1 | Đề + code → 6 chiều rubric, tổng nguyên 0–10 | QWK; kèm MAE và exact-match từng chiều |
+| 2 | Đề + code → tập con trong 10 nhãn lỗi | Macro-F1; kèm micro-F1 |
+| 3 | Đề + code + mức yêu cầu → nhãn lỗi và phản hồi Việt | Tuân thủ mức và chẩn đoán đúng; công thức số chưa công bố trong mô tả |
+
+Rubric: compilable 0–1, io_format 0–1, logic 0–4, edge_case 0–2,
+complexity 0–1, code_quality 0–1. Tổng phải bằng tổng 6 chiều.
+Đề nhiều câu có chính sách tiên quyết riêng, phải tôn trọng.
+Level 1 chỉ báo có vấn đề/khen; Level 2 chẩn đoán; Level 3 gợi ý sửa;
+Level 4 được phép có lời giải. Không đưa code sửa/lời giải ở Level 1/2.
+
+Đồ án bắt buộc có ít nhất một hướng prompting và một model open-weight fine-tune thật,
+chạy được và ghi cấu hình phần cứng, seed, phiên bản model, chi phí.
+Pipeline tự động, không chỉnh nhãn thủ công trên public/test.
+Không dùng feedback làm input Task 1/2; không công khai dữ liệu hay chia sẻ dự đoán giữa nhóm.
+
+Leaderboard private chiếm 30% điểm; phương pháp 25%; ablation/phân tích lỗi 15%;
+báo cáo/trình bày 20%; tái lập/code 10%. Có thưởng tối đa +10% cho vấn đề dữ liệu/metric
+có bằng chứng định lượng. Phải có báo cáo 10–15 trang, model card, bảng đóng góp,
+slide 15 phút và hỏi đáp 10 phút, cùng dự đoán private. Hạn giao diện: 23:59 30/12/2026.
+
+## Lượt nộp và dữ liệu
+
+Mô tả ghi 2 lượt/ngày/nhóm; giao diện thực tế hiển thị 4 lượt/ngày cho từng task.
+Ngày 25/12 đã dùng một lượt mỗi task, còn 3/4 ở mỗi task ngay sau khi nộp.
+File sai định dạng vẫn tính quota. Luôn đọc quota mới trước khi gửi tiếp.
+
+Public ZIP tải mới khớp SHA-256 với bản local: 328 bài, 6 đề.
+Tệp task3_requested_levels hiện hành có 700 ID; toàn bộ 328 ID public đều khớp mức
+trong task3_feedback.json. 372 ID còn lại không có code trong public release.
+Không tạo dự đoán giả cho các ID không được phát code.
+
+## Baseline đã đo và đã nộp
+
+| Task | 32 mẫu đã dùng xây luật (in-sample) | Public leaderboard | Hạng từng task |
+|---|---|---|---|
+| 1 | QWK 0.9818; MAE 0.21875 | 0.9074 | 7 |
+| 2 | Macro-F1 0.6561; micro-F1 0.7097 | 0.3409 | 11 |
+| 3 | Jaccard nhãn 0.7422, chỉ proxy | 0.4870 | 7 |
+
+Hạng tổng khi đọc sau 3 bài hoàn tất: **8/15**, trung bình hạng 8.33.
+Điểm dẫn đầu lúc đó: Task 1 0.9473; Task 2 0.4670; Task 3 0.6166.
+Leaderboard thay đổi theo bài nộp mới, đây là ảnh chụp trạng thái tại thời điểm đọc.
+File đã nộp và hash nằm trong submissions/baseline_20261225/manifest.json (gitignored).
+
+## Kết luận từ code review
+
+- Baseline là luật trên tín hiệu harness, chưa có bằng chứng model thật. Chênh lệch điểm
+  in-sample/public lớn, nhất là taxonomy. Không chọn threshold trên điểm public nhiều lần.
+- Lỗi hàm/vòng lặp/thuật toán đang suy từ số lượng hàm/vòng lặp, chưa đủ căn cứ nguyên nhân.
+  Ưu tiên LLM đọc code và bằng chứng kiểm thử để giảm overprediction.
+- Nhánh LLM cũ chưa dự đoán rubric Task 1; đã thêm đầu ra rubric và chế độ ghép tùy chọn.
+- Retrieval Task 2 cũ phụ thuộc mức phản hồi qua chọn ví dụ và câu bằng chứng.
+  Đã tách bằng chứng, retrieval và kiểm thử bất biến Task 1/2 khi thay level/feedback.
+- Parser cũ có thể biến JSON thiếu trường thành dự đoán sạch; đã chặn JSON sai schema.
+- Fusion cũ không thể sửa luật thành tập nhãn rỗng; đã cho phép dự đoán rỗng hợp lệ.
+- Đọc tín hiệu JSON thiếu UTF-8 làm mất vị trí lỗi tiếng Việt trên Windows; đã sửa.
+- Cần checkpoint sau từng bài, ghi hash dữ liệu/model revision/cấu hình và không sinh thêm
+  nhiều phản hồi dự phòng khi lần đầu hợp lệ. Đã bổ sung.
+- Chạy C++ sinh viên chỉ trong Linux container/VM. Pod GPU chỉ dùng tín hiệu đã lưu,
+  không cần thực thi code sinh viên để fine-tune/suy luận.
+
+## Đánh giá phiên bản tiếp theo
+
+Prompting đánh giá leave-one-source-group-out; QLoRA đánh giá 2-fold trên nhóm code
+chuẩn hóa. Đây vẫn là dữ liệu mẫu rất nhỏ (chỉ 2 đề), chưa đại diện cho 6 đề public.
+Các heuristic đã phát triển trên toàn bộ 32 mẫu nên điểm hybrid CV vẫn có thiên lệch;
+không gọi đó là kiểm định độc lập của toàn hệ thống.
+
+So sánh baseline / prompt / fine-tune, rubric baseline / LLM / blend. Dùng tập mẫu
+để chọn ứng viên và báo cáo từng nhãn (kèm support), không sửa nhãn từng bài public.
+Task 3 Jaccard không thay thế metric chính thức; cần đọc cả kiểm soát mức và phản hồi.
+Một lượt leaderboard cho bộ ứng viên đã chọn là phép kiểm chứng tiếp theo, không bảo đảm
+đứng đầu. Không dùng hết quota chỉ để dò threshold.
+
+## Trạng thái GPU
+
+RunPod được cho phép tối đa 5 USD; đã cho phép ổ riêng 30 GB và chuyển dữ liệu ẩn danh
+đúng pod. Thông tin phiên và trạng thái nằm trong work/runpod_session.json.
+Model/checkpoint thực sự chỉ được ghi nhận sau khi có adapter và kết quả suy luận;
+script chạy thành công kiểm thử CPU chưa chứng minh chất lượng LLM.
+
+Repo chính duy nhất: C:\VANNH_WorkSpace\AI_challenge.
+Bản cũ được sao lưu đủ 434 file, cả .git, trong archive/challange_legacy_full.zip,
+đã kiểm hash trước khi xóa thư mục challange cũ. Không push archive/data/predictions.
+
+Ghi nhận công cụ khi viết báo cáo: README trước đây ghi Claude; lượt này dùng Codex
+để rà yêu cầu, sửa code, kiểm thử, quản lý GPU và thao tác nộp bài.
+
+## Thí nghiệm GPU thực tế đầu tiên
+
+Qwen2.5-Coder-7B-Instruct revision c03e6d358207e414f1eca0bb1891e29f1db0e242,
+NF4, RTX 4090, đã chạy prompting đủ 32 mẫu và QLoRA 2-fold đủ 32 dự đoán ngoài fold.
+Prompt taxonomy macro-F1 0.4945; QLoRA macro-F1 0.4680; baseline 0.6561 (in-sample).
+QLoRA rubric trực tiếp QWK 0.8172; blend 0.9455; baseline 0.9818.
+Union nhãn luật/FT đạt 0.6122; intersection 0.5001. Không cách ghép nào vượt baseline
+trên bộ mẫu, nên không tuyên bố GPU đã cải thiện điểm. Các adapter fold đã lưu được.
+
+## Kết quả lượt thử và bản cuối 25/12/2026
+
+QLoRA Task 2 public 0.2826 (lần nộp toàn hệ thống 4), thấp hơn baseline 0.3409.
+Đã nộp lại file baseline và xác nhận lần 5 hoàn tất với 0.3409. Không đổi Task 1/3.
+Bộ tốt nhất đóng băng tại submissions/best với manifest/hash; cả ba file hợp lệ 328 bài.
+Quota còn: Task 1 3/4, Task 2 1/4, Task 3 3/4. Không dùng nốt lượt để dò threshold.
+Đã tải và kiểm hash đủ artifact GPU, xóa pod essl45f0tjph4b và volume iotzrl4hw3;
+list pod/volume đều rỗng. Chênh số dư API ghi nhận khoảng 0.3852 USD, billing chi tiết
+chưa có bản ghi khi đọc. Chưa có cải thiện leaderboard hoặc bằng chứng đạt đầu lớp.
+
+## Rà soát lại 25/12/2026: rủi ro ở tập private và ứng viên Task 2
+
+- `task3_requested_levels` có 700 ID: 328 public và **372 ID thuộc 7 đề khác** (4 đề nhiều câu,
+  3 đề một câu), nhiều khả năng là tập private. Harness chỉ có test cho 6 đề public + EX01/EX02.
+  Giả lập đề lạ trên 32 mẫu (bỏ tín hiệu test): QWK 0.9818 → **0.3198**, macro-F1 0.6561 → 0.3853.
+- `src/generic.py`: sinh input từ ví dụ trong đề, lấy output đa số của lớp làm đáp án. Trên tín hiệu
+  đã lưu, đa số đúng 75/75 test ở 3 đề một câu public (58–73 bài/đề), nhưng sai 8/26 ở EX02 (chỉ 17 bài).
+  Chưa nối vào harness và chưa chạy với g++; input sinh ra chưa được thực thi.
+- `src/calibrate.py`: gán nhãn khi p > 0.2 theo lý thuyết ngưỡng F1. LOO macro-F1 0.6509 so với luật cũ
+  0.6561 (luật cũ được viết khi đã xem 32 mẫu). CI 90% của chênh lệch chứa 0: **chưa chứng minh tốt hơn**.
+  Mô phỏng trên phân bố public cho chênh khoảng +0.03, nhưng mô phỏng dùng chính xác suất của mô hình.
+  Ứng viên: `out/calibrated/task2/predictions.json`. Đã nộp 10:04 25/12 (lần 6): public **0.3151**, thấp hơn
+  baseline 0.3409. Giả thuyết bị bác: tần suất nhãn của 32 mẫu không chuyển được sang public. Bản tốt nhất vẫn là
+  `submissions/best`; Task 2 hết lượt ngày 25/12, cần nộp lại baseline sau 00:00 26/12.
+
+## Diễn tập đề lạ, chạy thật trong container (25/12/2026)
+
+Coi cả 6 đề public là đề lạ; so với bộ test viết tay (độ khớp giữa hai hệ thống, KHÔNG phải điểm giảng viên):
+| Nhóm | Không có test | Test tự sinh |
+|---|---|---|
+| Đề một câu (204 bài) | QWK 0.117 | QWK 0.948 |
+| Đề nhiều câu (124 bài) | QWK 0.262 | QWK 0.928 |
+
+Class01-Test2 chỉ dựa vào số đông đạt 0.877; thêm `refs/Class01-Test2.cpp` viết từ đề thì 43/43 bài khớp.
+Quy trình khi có đề mới: viết `refs/<mã đề>.cpp` từ đề bài (không xem bài làm), rồi `bash run_private.sh <dữ liệu> <tên>`.
+Lỗi biên dịch: 63 bài nhiều câu trên public; bỏ hàm main cứu được 3, `-fpermissive` cứu 4. Chưa đổi luật.
+
+## Ablation Task 3 trên public (25/12/2026)
+
+| Lần nộp | Thay đổi | Public |
+|---|---|---|
+| 1 | Baseline | 0.4870 |
+| 7 | 63 bài nhiều câu lỗi biên dịch: ghi thông báo g++ như giảng viên thường viết; nhãn giữ nguyên | 0.4916 |
+| 8 | Thêm: 12 bài mức 2-3 qua hết test nhưng nhãn rỗng thì đoán Lỗi nhập/xuất | 0.5069 |
+
+Căn cứ lấy từ 32 mẫu, trước khi nộp: 3/3 bài EX01 lỗi biên dịch có phản hồi dán log g++ (chrF 0.119 -> 0.604),
+13/13 bài một câu ở mức 2-3 có nhãn khác rỗng. Mức phản hồi là input hợp lệ của Task 3, không dùng cho Task 1/2.
+Mỗi bản mới nộp một lần nên chưa biết sai số giữa các lần chấm. Điểm tạm thời lấy theo lần nộp gần nhất.
+
+## Prompting model lớn: Qwen3.6-27B (25/12/2026)
+
+`src/vllm_run.py`, revision 1cda14dd71a3f47115850eb790f416f165da1cb5, vLLM 0.35.0, A100 SXM 80 GB, bfloat16; few-shot k=8 (bỏ chính bài
+đang xét), 5 mẫu cho Task 2 và 3 mẫu cho Task 3, seed theo mã bài. 21/32 bài cần model, 357 nghìn token, 1007 giây.
+
+| 32 mẫu | Macro-F1 | Micro-F1 | Jaccard | Jaccard 21 bài khó | chrF phản hồi 21 bài khó |
+|---|---|---|---|---|---|
+| Luật (viết khi đã xem 32 mẫu, có lợi thế) | 0.6694 (T3) / 0.6561 (T2) | 0.7381 / 0.7097 | 0.7422 / 0.7005 | 0.6548 / 0.6230 | 0.3815 |
+| Qwen3.6-27B | 0.5143 (T3) / 0.5040 (T2, tau 0.5) | 0.6341 / 0.6420 | 0.6146 / 0.6042 | 0.4603 / 0.4762 | 0.3084 |
+
+Đặt tiêu chí trước khi chạy: không hơn luật thì dừng. Chênh Jaccard Task 3 là -0.128, CI 90% [-0.260, -0.003], nên không chạy public.
+Quan sát: model thường tìm đúng chỗ sai, nhưng chọn nhãn khác giảng viên (dồn về Lỗi logic; giảng viên dùng Lỗi thuật toán, Lỗi hàm).
+
+## Vòng 2 với Qwen3.6-27B: tiêu chí ghi trước khi có kết quả
+
+`src/vllm_map.py` cho model đổi lời chẩn đoán thành nhãn dựa trên cặp (phản hồi giảng viên, nhãn) của bài mẫu, bỏ chính bài đang xét; chỉ dùng cho Task 3.
+- Nhãn mới chỉ được dùng nếu Jaccard trên 21 bài khó >= 0.6548 (mức của luật); nếu không thì giữ nhãn luật.
+- Phản hồi: chỉ đề một câu mức 2-3 đổi sang lời của model. Đây là phép thử trên public vì luật đã được viết theo 32 mẫu.
+
+### Kết quả vòng 2
+
+- Bước đổi nhãn: Jaccard trên 21 bài khó 0.3889 (ngưỡng 0.5; ngưỡng 0.4 cho 0.4167) so với 0.6548 của luật. Không đạt, loại bỏ, giữ nhãn luật.
+- Phản hồi của model cho 64 bài public đề một câu mức >= 2, nhãn giữ nguyên: Task 3 public **0.5396** (lần nộp 9), trước đó 0.5069 (lần 8). Chỉ khác phần phản hồi nên chênh 0.0327 đến từ phản hồi.
+- Trên mẫu EX02, phép đo chrF lại cho model thấp hơn luật (0.2597 so với 0.2876); luật được viết theo chính các mẫu đó nên phép đo mẫu thiên vị luật.
+- Cách tạo lại: `python src/vllm_run.py --root ROOT --sig SIG --only_feedback --n3 3 --out fb.json`, rồi `python src/build_t3.py ROOT SIG fb.json x OUT --labels rule`. Private cần thêm bước này sau `run_private.sh`.
+- Chi phí: RTX PRO 6000 2.71 USD/giờ, số dư 13.82 -> 11.92 USD (1.90 USD, gồm một lần lỗi khởi động do max_num_seqs). Tổng GPU cả dự án khoảng 3.03 USD. Pod đã xóa.
+
+## Vòng 3, Task 2: tiêu chí ghi trước khi chạy
+
+- Quan sát trên 32 mẫu: đề một câu EX02, fuse2 tau 0.5 có macro/micro 0.383/0.565 so với luật 0.392/0.588 (luật viết theo chính các mẫu này); đề nhiều câu EX01 luật hơn hẳn (0.597 so với 0.357).
+- Một ứng viên duy nhất: fuse2, tau 0.5 cố định, chỉ cho 89 bài public đề một câu có lỗi mà fuse2 cho phép sửa; các bài khác giữ luật. Không thử nhiều tau trên public.
+- Prompt Task 2 không chứa feedback hay mức phản hồi của bài đang xét. Nộp sau 00:00 26/12; nếu thấp hơn 0.3409 thì nộp lại bản luật.
+
+## Task 1: giả thuyết wa7, ghi trước khi nộp (25/12/2026)
+
+- Luật cho 4 điểm (1,1,0,0,1,1) khi đề một câu gần như trượt hết test là suy đoán: vector này không có trong 32 mẫu.
+- 7/7 bài mẫu đề một câu chạy được, đúng định dạng, sai kết quả đều được 7 điểm. Các bài này có tỉ lệ đạt 0.41 đến 0.65, nên chưa có mẫu nào chứng minh cho tỉ lệ gần 0.
+- Bản thử `T1_OPT=wa7`: nâng các bài đó lên 7, bài crash ở mọi test vẫn 4. Nộp một lần; nếu dưới 0.9074 thì nộp lại bản cũ ngay trong ngày.
+- Kết quả lần nộp 10: **0.8776** < 0.9074, bác bỏ. Suy ngược từ hai điểm số, trung bình thật của 23 bài này ước chừng 2.9 đến 3.5 (tùy giả định về phân bố điểm), nên mức 4 đã sát; hạ xuống 3 chỉ đổi QWK khoảng 0.001. `T1_OPT` mặc định tắt. Đã nộp lại bản 0.9074.
+- Kiểm tra 63 bài nhiều câu lỗi biên dịch: lỗi thật; EX01-S109 cùng kiểu (`return` thiếu giá trị) cũng được giảng viên cho 0 điểm, nên giữ luật.
+
+## Cách tính điểm cuối và giả thuyết Task 1 "low" (ghi trước khi nộp)
+
+- Trang Hướng dẫn, bước 5: hệ thống tự lấy bài có điểm tạm thời **cao nhất**, hoặc bài tự đánh dấu. Bảng xếp hạng đang hiện điểm lần nộp mới nhất. Vì vậy không cần nộp lại bản cũ; ghi chú trước đây về việc phải nộp lại là sai.
+- `T1_OPT=low`: đề một câu đạt dưới 0.4 số test. Bài mẫu chỉ phủ từ 0.41 trở lên (7 điểm); lần nộp 10 cho thấy nhóm gần 0 có trung bình thật khoảng 3. Nội suy: tối đa 0.05 thì 3 điểm, từ 0.05 đến 0.4 thì 5 điểm.
+- Giả thuyết này có dùng thông tin từ điểm public nên cần thận trọng khi áp cho private.
+- Kết quả lần nộp 12: **0.9174** > 0.9074, hạng 6. Bật mặc định `T1_OPT=low`; `T1_OPT=` để về bản cũ.
+
+### Vòng 3: đã có ứng viên Task 2
+
+- 89 bài, 5 phiếu mỗi bài, 1.08 triệu token, 1459 giây, không bài nào lỗi. Đổi nhãn 78 bài, chủ yếu bớt Lỗi hàm (32 -> 6) và Lỗi mảng/chuỗi (74 -> 38).
+- File: `submissions/t2_v5_20261226/predictions.json`, nộp sau 00:00 26/12. Cập nhật tiêu chí: không cần nộp lại bản cũ nếu thấp hơn, vì hệ thống tự lấy điểm cao nhất.
+- Chi phí lượt này khoảng 1.06 USD (11.83 -> 10.77). Tổng cả dự án khoảng 4.23 USD (15 -> 10.77). Pod đã xóa. Không thuê thêm nếu người dùng không yêu cầu.
+
+## Vòng 4 (Task 1 và Task 2): tiêu chí ghi trước khi chạy
+
+- Phát hiện: câu mẫu của luật cho bài bị comment trùng nguyên văn feedback của EX02-S214, và lọt vào phần bằng chứng `ev2` của 36/89 prompt Task 2 vòng 3. Đã thay bằng câu trung tính, quét lại 0 prompt; 36 bài được chạy lại.
+- Task 1: model chấm rubric, 3 mẫu mỗi bài. Đo bỏ chính nó trên bài mẫu trước; ứng viên chính là trung bình với luật, không thay hẳn luật nếu QWK mẫu của model thấp hơn.
+- Task 2: xem riêng ba nhóm (đề nhiều câu, lỗi biên dịch, bài sạch); chỉ dùng nhãn model ở nhóm mà trên mẫu không kém luật rõ rệt.
+- Mỗi ngày tối đa 4 lượt mỗi task, xếp thứ tự trước khi nộp.
+
+### Kết quả vòng 4
+
+- Task 1 trên mẫu, bỏ chính nó: model QWK 0.64 ở đề nhiều câu (luật 0.99), 0.82 ở đề một câu (luật 0.97). Trung bình hai bên ở đề một câu 0.938. Bỏ model ở đề nhiều câu.
+- Trên public, model chấm độc lập trung bình 3.07 cho nhóm luật cho 3 điểm và 4.74 cho nhóm 5 điểm: ủng hộ luật `low`.
+- Task 2: bài lỗi biên dịch và bài sạch, model không thêm gì đúng trên mẫu, nên dừng, không chạy trên public.
+- Biến thể Task 2 trên EX02 (17 bài, chỉ để tham khảo), macro/micro: luật 0.392/0.588; model 0.383/0.565; đồng thuận 0.412/0.612; hợp 0.417/0.604; luật gọn 0.392/0.600.
+- Thứ tự nộp và hash: `submissions/queue_20261226/manifest.json`. Chi phí lượt này 2.53 USD; tổng dự án khoảng 6.93 USD (15 -> 8.07). Pod đã xóa.
+
+### Kiểm tra lại từ gốc (25/12, buổi trưa)
+
+- `compile_log` rỗng và `test_report` null ở cả 32 bài mẫu lẫn 328 bài public, nên không đối chiếu trực tiếp được; 6/6 bài mẫu harness báo lỗi biên dịch đều được giảng viên gán lỗi biên dịch. 63 bài public đề nhiều câu bị báo lỗi biên dịch đều có lỗi g++ cụ thể.
+- Task 2 lệch thật ở số nhãn: đề một câu, bài có lỗi (không lỗi biên dịch), giảng viên gán TB 1.70 nhãn/bài (10 bài mẫu), luật gán 2.89 (89 bài public). Mảng/chuỗi 63% so với 0%, edge case 30% so với 0%. Đề mẫu là Armstrong, không dùng mảng, nên 0% không phải mục tiêu cho đề mảng/chuỗi.
+- Bản model (a) và đồng thuận (b) làm nhãn hàm còn 3% và 7% (mẫu 30%). Biến thể e giữ nhãn hàm của luật, chỉ lọc mảng/chuỗi, edge case, thuật toán theo phiếu model: 2.43 nhãn/bài, EX02 macro/micro 0.417/0.615. e được nghĩ ra sau khi xem bảng này nên số trên mẫu là lạc quan.
+- Thứ tự nộp Task 2: e, b, a, d (dự phòng).
+
+### Mốc hạng nhất (25/12 trưa): 0.9426 / 0.4670 / 0.6166
+
+- Khoảng cách của nhóm: Task 1 0.025, Task 2 0.126 (từ 0.3409), Task 3 0.077.
+- Thêm biến thể Task 2 g (e, tối đa 2 nhãn): 1.89 nhãn/bài, 32 mẫu macro/micro 0.670/0.733, nhưng nhãn hàm còn 6%. Thứ tự nộp: e, g, b; a và d dự phòng. e, g, b chênh nhau rất ít trên mẫu, không đủ để khẳng định bản nào hơn.
+- Task 3: thử 5 cách chọn nhãn khác, không cách nào có Jaccard trên 32 mẫu cao hơn bản hiện tại (0.742), nên không thêm bản nhãn mới.
+- Đối chiếu đề bài mục 4: đã có QLoRA Qwen2.5-Coder-7B (2 fold và adapter toàn bộ mẫu, lưu ở `work/gpu/adapter_{0,1,full}`). Người dùng xác nhận 25/12 rằng GPU thuê được tính là chạy cục bộ, nên lần chạy RTX 4090 trên RunPod đáp ứng yêu cầu. Lưu ý: `work/` bị gitignore nên adapter phải nộp kèm riêng.
+
+### Mục tiêu người dùng đặt cho lượt 26/12: một task hạng 1, hai task hạng 2
+
+- Ngưỡng theo bảng 25/12 trưa. Hạng 1: 0.9462 / 0.4670 / 0.6166. Hạng 2: 0.9438 / 0.4337 / 0.5945.
+- Harness đề nhiều câu: P4 đạt >= 80% ca nay tính là đúng (EX01-S102 giảng viên chấm đúng dù crash khi xoá nút đầu). QWK mẫu 0.9818 -> 0.9832; public không đổi bài nào, chỉ có thể có tác dụng ở private.
+- Task 3: thêm hai bản nhãn (`src/t3_labels.py`): nhãn g (đổi 32 bài) và luật + nhãn model nhiều phiếu nhất (đổi 16 bài). Jaccard 32 mẫu 0.740 cả hai, bằng mức luật 0.742, nên đây là phép thử chứ chưa có bằng chứng tốt hơn. Ba cách khác thấp hơn (0.698 đến 0.714) nên bỏ.
+
+## Vòng 5: model lớn DeepSeek-V4-Flash-0731 (284B, 13B hoạt động, MIT), tiêu chí ghi trước khi chạy
+
+- Lý do: người dùng cho phép thuê GPU cho model lớn hơn, giới hạn theo số dư 8.07 USD. Một B300 288 GB, 9.29 USD/giờ, tự xoá sau 42 phút (tối đa khoảng 6.9 USD).
+- Prompt, ví dụ mẫu và cách bỏ chính nó giống vòng Qwen3.6-27B. Reasoning effort high, temperature 1.0, top_p 0.95.
+- Task 2: chỉ thay phiếu của 27B bằng phiếu 284B (hoặc trung bình hai model) nếu macro VÀ micro-F1 trên 21 bài mẫu khó không thấp hơn cách dùng 27B với cùng biến thể e/g.
+- Task 1: chỉ dùng cho đề một câu; so QWK EX02 của trung bình (luật, model) với 0.9381 của 27B.
+- Task 3: thay lời phản hồi đề một câu mức >= 2; nhãn chỉ đổi nếu Jaccard 32 mẫu >= 0.742.
+
+### Kết quả vòng 5
+
+- Task 2 không đạt tiêu chí: biến thể e 0.641/0.688 (27B 0.666/0.723), g 0.655/0.711 (27B 0.670/0.733), trung bình hai model e 0.653/0.710. Không dùng phiếu 284B.
+- Task 1 đạt: trung bình luật và 284B trên EX02 QWK 0.9495 (27B 0.9381); riêng model 0.8932 (27B 0.8221). Luật một mình 0.9739 nhưng được viết từ chính các bài này. Trên 95 bài public hai model đồng thuận QWK 0.873, luật với 27B 0.814, với 284B 0.780.
+- Task 3: thay lời phản hồi 64 bài bằng 284B, giữ nhãn. Không có thước đo ngoại tuyến cho phần lời, đây là nộp thử.
+- Pod B300 đã xoá khoảng 13:49.
+- Chi phí ước tính lượt B300: 4.71 USD (7.92 + 10 USD có vẻ mới nạp - 13.21). Tổng dự án khoảng 11.8 USD.
+
+### Ước lượng điểm trước khi nộp lượt 26/12 (`src/estimate.py`, ghi trước khi có điểm thật)
+
+Mô phỏng nhãn thật từ ý kiến luật, 27B, 284B và nhiễu, chỉ giữ mô phỏng tái tạo được điểm của 3 bản đã nộp mỗi task (Task 1 sai số 0.006, giữ khoảng 5900; Task 2 sai số 0.012, chỉ giữ 90 nên thô).
+
+| Bản | Trung vị | Khoảng 80% |
+|---|---|---|
+| T1 trung bình 284B | 0.924 | 0.917 - 0.928 |
+| T1 gộp hai model | 0.924 | 0.912 - 0.932 |
+| T1 trung bình 27B | 0.924 | 0.918 - 0.929 |
+| T1 model 27B | 0.923 | 0.910 - 0.932 |
+| T2 model (a) | 0.384 | 0.356 - 0.415 |
+| T2 tối đa 2 nhãn (g) | 0.380 | 0.355 - 0.407 |
+| T2 đồng thuận (b) | 0.378 | 0.353 - 0.408 |
+| T2 luật lọc (e) | 0.367 | 0.348 - 0.380 |
+| T2 luật gọn (d) | 0.356 | 0.337 - 0.369 |
+
+Hạn chế: giả định nhãn thật trộn từ chính các ý kiến dùng để tạo bản nộp nên thiên lạc quan. Task 3 không mô phỏng được vì chưa biết công thức chấm phần lời.
+
+- Phân tích lệch nhãn Task 2: xem `PHAN_TICH_NHAN.md`. Không thêm bản nộp mới từ phân tích này.
