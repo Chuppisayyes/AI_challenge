@@ -14,10 +14,10 @@ def stages(bank,X):
             ('t2_motcau',[(x,'t2') for x in X if need(x) and single(x)]),('t3_motcau',[(x,'t3') for x in X if need(x) and single(x) and x['lv']>=2]),
             ('t1_motcau',[(x,'t1') for x in X if hard(x)]),('t2_nhieucau',[(x,'t2') for x in X if need(x) and not single(x)])]
 def main():
-    a=argparse.ArgumentParser(); a.add_argument('--model',default='deepseek-ai/DeepSeek-V4-Flash-0731'); a.add_argument('--revision',default=REV); a.add_argument('--out',required=True); a.add_argument('--dry',action='store_true'); a.add_argument('--eager',action='store_true'); A=a.parse_args()
-    bank=load('data/sample_dataset','work/signals_train.json'); X=load('data/public_test_release','work/signals_test.json')
+    a=argparse.ArgumentParser(); a.add_argument('--model',default='deepseek-ai/DeepSeek-V4-Flash-0731'); a.add_argument('--revision',default=REV); a.add_argument('--root',default='data/public_test_release'); a.add_argument('--sig',default='work/signals_test.json'); a.add_argument('--only',nargs='+',help='chỉ chạy các chặng này'); a.add_argument('--out',required=True); a.add_argument('--dry',action='store_true'); a.add_argument('--eager',action='store_true'); A=a.parse_args()
+    bank=load('data/sample_dataset','work/signals_train.json'); X=load(A.root,A.sig)
     mk=lambda x,t:grade_prompt(x,bank) if t=='t1' else messages(x,bank,8,t=='t3')
-    P={n:[(x,t,mk(x,t)) for x,t in L] for n,L in stages(bank,X)}
+    P={n:[(x,t,mk(x,t)) for x,t in L] for n,L in stages(bank,X) if L and (not A.only or n in A.only)}
     for n,L in P.items(): print(n,len(L),'prompt; ký tự dài nhất',max(sum(len(m['content']) for m in j[2]) for j in L),flush=True)
     if A.dry: return P
     from vllm import LLM,SamplingParams

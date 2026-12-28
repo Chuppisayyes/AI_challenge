@@ -8,7 +8,7 @@ def run(kind,seed=0,sec=45):
     R=np.random.default_rng(seed); F=predict(T,'work/signals_test.json')[3]; I=list(F); N=len(I); ix={i:k for k,i in enumerate(I)}
     if kind=='t1':
         rd=lambda p:np.array([{x['sample_id']:x['output']['total_score'] for x in J(p)}[i] for i in I])
-        known=[('out/t1_old/task1/predictions.json',.9074),('out/t1_wa7/task1/predictions.json',.8776),('submissions/best/task1/predictions.json',.9174)]; cand=['task1_1_trungbinh284b','task1_2_gop2model','task1_3_trungbinh27b','task1_4_model27b_duphong']
+        known=[('out/t1_old/task1/predictions.json',.9074),('out/t1_wa7/task1/predictions.json',.8776),('out/t1_low/task1/predictions.json',.9174)]; cand=['task1_1_trungbinh284b','task1_2_gop2model','task1_3_trungbinh27b','task1_4_model27b_duphong']
         opin=[{o['sample_id']:[g['total_score'] for g in o['grades']] for o in J(p) if o['grades']} for p in('work/gpu/v6/t1_motcau.json','work/gpu/v8/t1_motcau.json')]
         P=np.array([rd(p) for p,_ in known]+[rd(Q+c+'.json') for c in cand]); base=P[2]; m=np.array([F[i]['multi'] for i in I]); pool=[base[m==v] for v in(False,True)]
         Z=[np.array([o.get(i,[base[k]]) [0:3]+[o.get(i,[base[k]])[-1]]*(3-len(o.get(i,[base[k]])[0:3])) for k,i in enumerate(I)]) for o in opin]
@@ -21,7 +21,7 @@ def run(kind,seed=0,sec=45):
     else:
         def rd(p): 
             d={x['sample_id']:x['output']['taxonomy_error'] for x in J(p)}; return np.array([[l in d[i] for l in LAB] for i in I])
-        known=[('submissions/best/task2/predictions.json',.3409),('submissions/ft_trial_20261225/predictions.json',.2826),('submissions/calibrated_20261225/task2_predictions.json',.3151)]
+        known=[('submissions/baseline_20261225/task2/predictions.json',.3409),('submissions/ft_trial_20261225/predictions.json',.2826),('submissions/calibrated_20261225/task2_predictions.json',.3151)]
         cand=['task2_1_luatloc','task2_2_toida2nhan','task2_3_dongthuan','task2_4_model_duphong','task2_5_luatgon_duphong']; P=np.array([rd(p) for p,_ in known]+[rd(Q+c+'.json') for c in cand]); base=P[0]
         Z=[base.astype(float).copy() for _ in range(2)]
         for z,p in zip(Z,('work/gpu/v6_t2_sach_luat.json','work/gpu/v8/t2_motcau.json')):

@@ -3,7 +3,7 @@
 Repo chính: `C:\VANNH_WorkSpace\AI_challenge`. Phân tích thể lệ, quota, các lỗi
 pipeline và điểm đã nộp: [COMPETITION_REVIEW.md](COMPETITION_REVIEW.md).
 
-Baseline nộp ngày 25/12/2026: Task 1 **0.9074** (bản hiện tại **0.9174**), Task 2 **0.3409**, Task 3 **0.4870** (bản hiện tại **0.5396**);
+Baseline nộp ngày 25/12/2026: Task 1 **0.9074**, Task 2 **0.3409**, Task 3 **0.4870**. Bản tốt nhất đến 28/12: **0.9268**, **0.3478**, **0.5396**;
 hạng tổng **8/15** tại thời điểm đọc. Điểm 32 mẫu bên dưới là in-sample.
 
 Chạy thử bằng tín hiệu có sẵn trên Windows (không thực thi C++ sinh viên):
@@ -31,7 +31,16 @@ Script không tự thuê GPU hoặc tự nộp leaderboard; phải đặt giới
 2. `src/predict.py`: đổi tín hiệu chạy thành rubric (Task 1), nhãn lỗi (Task 2), nhãn + phản hồi (Task 3). Luật rút từ 32 mẫu có nhãn, không sửa tay bài nào.
 3. `src/llm.py`: hai hướng LLM - few-shot + RAG + self-consistency, và QLoRA. `src/fuse.py` gộp với harness.
 
-## Chạy
+## Tái lập bản tốt nhất bằng một lệnh
+
+    bash run_best.sh                      # tập public, kết quả ở out/best_public
+    bash run_private.sh data/private private && bash run_best.sh data/private private work/v2/private_signals.json
+
+Bước nào đã có file đầu ra trong `work/` thì bỏ qua. Cần Docker cho harness, GPU từ 80 GB cho model 27B và 288 GB cho model 284B
+(vllm 0.35.0). Chạy ở nhiều máy thì chép `work/` sang rồi gọi lại đúng lệnh. Thiếu GPU thì phần đó giữ nguyên luật và có cảnh báo;
+`STRICT=1` để dừng thay vì cảnh báo. Sinh lại bằng GPU không bảo đảm trùng từng ký tự với file đã nộp.
+
+## Chạy từng phần
     bash run.sh        # CPU, khoảng 9 phút với 2 nhân
     bash run_llm.sh    # GPU >= 24GB, chạy sau run.sh
 

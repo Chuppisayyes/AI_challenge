@@ -31,15 +31,17 @@ def feats(r,code):
         f['fmt']=sum(v in('fmt','space') for v in al)/n; f['strict']=sum(v in good for v in al)/n
         f['tle']=al.count('tle'); f['re']=al.count('re'); f['bad']=[t for t in T if t[1] not in good]
     return f
-T1_OPT=set(filter(None,os.environ.get('T1_OPT','low').split(',')))
+T1_OPT=set(filter(None,os.environ.get('T1_OPT','low,p1only').split(',')))
 def t1(f):
     V=lambda *a:dict(zip(D,a))
     if f['multi']:
         if f['ce']: return V(0,0,0,0,0,0)
         if f['tle']: return V(1,1,0,0,0,0)
         k=sum(f['ok'].values())
+        if 'p1only' in T1_OPT and f['p1'] and not k: return V(1,1,1,0,0,1)   # p1only: chỉ đúng câu 1 thì 4 thay vì 6; chưa có bài mẫu nào phủ, public 0.9204 -> 0.9268
         if f['p1']:
             return {3:V(1,1,4,2,1,1),2:V(1,1,3,2,1,1),1:V(1,1,2,2,1,1),0:V(1,1,1,1,1,1)}[k]
+        if 'p2try' in T1_OPT and not k and not(f['hc_file'] or f['hc_size']) and f['done']['P1'] and f['done']['P2']: return V(1,0,1,1,0,0)   # thử: câu 1 sai nhưng có làm câu 2 thì 3 thay vì 1
         return V(1,0,2,2,1,1) if k or ((f['hc_file'] or f['hc_size']) and f['done']['P2']) else V(1,0,0,0,0,0)
     if f['empty'] and not f['commented']: return V(0,0,0,0,0,0)
     if f['ce']: return V(0,0,0,0,0,1)
@@ -52,6 +54,7 @@ def t1(f):
     if 'low' in T1_OPT and f['rate']<.4 and f['fmt']<=.15: return V(1,0,0,0,1,1) if f['rate']<=.05 else V(1,1,1,0,1,1)   # low: đạt càng ít test điểm càng thấp (3 rồi 5, từ 0.41 trở lên 7 như bài mẫu)
     if f['rate']<=.05 and ('wa7' not in T1_OPT or f['re']>=len(f['bad'])): return V(1,1,0,0,1,1)   # wa7: chạy được, đúng định dạng mà sai kết quả thì 7 điểm như 7/7 bài mẫu; crash mọi test vẫn 4
     return V(1,1,2,1,1,1)
+T2_OPT=set(filter(None,os.environ.get('T2_OPT','mot').split(',')))   # T2_OPT= để quay về bản cũ
 def t2(f):
     L=set()
     if f['multi']:
@@ -61,7 +64,8 @@ def t2(f):
         if f['tle']: L|={LP,LG}
         w=[k for k in('P2','P3','P4') if f['done'][k] and not f['ok'][k]]
         if f['p1']:
-            if w: L|={AL,LG}
+            if w and 'mot' in T2_OPT: L.add(AL if sum(f['ok'].values())==2 else LG)   # sai đúng một câu -> thuật toán, sai nhiều câu -> logic (4/4 bài mẫu EX01; public 0.3474 -> 0.3478)
+            elif w: L|={AL,LG}
             elif sum(f['ok'].values())<3: L.add(LG)
         else:
             c=f['crash'].get('p1main') or f['crash'].get('p1preset') or ''

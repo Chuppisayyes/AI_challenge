@@ -80,10 +80,18 @@ Billing chi tiết lúc đọc chưa có bản ghi nên chênh số dư không p
 Các artifact lưu tại work/gpu và work/runpod_snapshot; không push dữ liệu lên Git.
 
 QLoRA Task 2 public đã thử: 0.2826, thấp hơn baseline 0.3409. Đã khôi phục baseline
-và xác nhận chấm lại 0.3409. Hệ thống được chọn để nộp cuối lượt này vẫn là baseline.
+và xác nhận chấm lại 0.3409. Hệ thống được chọn để nộp cuối lượt này vẫn là baseline. (Ghi chú này là trạng thái sáng 25/12; hệ thống hiện tại ở mục cuối.)
 
 ## Phản hồi Task 3 bằng Qwen3.6-27B, 25/12/2026
 
 - Model `Qwen/Qwen3.6-27B`, revision `1cda14dd71a3f47115850eb790f416f165da1cb5`, vLLM 0.35.0, seed cố định trong `src/vllm_run.py`.
 - Chỉ dùng cho phản hồi Task 3 của đề một câu mức >= 2 (64/328 bài public); nhãn và Task 1/2 vẫn từ luật.
 - Các lượt thuê: A100 SXM khoảng 0.74 USD, RTX PRO 6000 ba lượt khoảng 5.7 USD (chênh số dư). B300 một lượt khoảng 4.7 USD, model `deepseek-ai/DeepSeek-V4-Flash-0731` revision `7872f01b1d1fe23eabc4c98b48bffcef5a386062` (MIT), dùng thử cho điểm Task 1 đề một câu và phản hồi Task 3.
+
+## Hệ thống tốt nhất đến 28/12/2026
+
+- Public: Task 1 0.9268, Task 2 0.3478, Task 3 0.5396. Không phải ước lượng cho tập private.
+- Task 1: luật; đề một câu có lỗi lấy trung bình luật và điểm của DeepSeek 284B.
+- Task 2: nhãn luật, thêm nhãn mà Qwen3.6-27B và DeepSeek 284B đều có ít nhất 60% phiếu ở đề một câu.
+- Task 3: nhãn luật; lời phản hồi của Qwen3.6-27B cho 64 bài một câu mức 2 và 3.
+- Trên đề nhiều câu, mô hình chấm kém luật rõ rệt (QWK 0.64 so với 0.99 trên EX01) nên không được dùng để chấm điểm.

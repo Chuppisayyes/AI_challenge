@@ -277,3 +277,62 @@ Mô phỏng nhãn thật từ ý kiến luật, 27B, 284B và nhiễu, chỉ gi�
 Hạn chế: giả định nhãn thật trộn từ chính các ý kiến dùng để tạo bản nộp nên thiên lạc quan. Task 3 không mô phỏng được vì chưa biết công thức chấm phần lời.
 
 - Phân tích lệch nhãn Task 2: xem `PHAN_TICH_NHAN.md`. Không thêm bản nộp mới từ phân tích này.
+
+### Kết quả nộp ngày 26/12 (lần nộp 13 đến 21)
+
+| Lần | Task | Bản | Điểm | Ước lượng trước |
+|---|---|---|---|---|
+| 13 | 1 | trung bình luật và 284B | **0.9204** | 0.924 |
+| 17 | 1 | trung bình luật và 27B | 0.9195 | 0.924 |
+| 19 | 1 | gộp hai model, không có luật | 0.9157 | 0.924 |
+| 14 | 2 | nhãn model 27B | 0.3094 | 0.384 (0.356 - 0.415) |
+| 16 | 2 | luật, thêm nhãn cả hai model >= 60% phiếu | **0.3474** | 0.342 (0.315 - 0.368), tính sau lần 14 |
+| 20 | 2 | như lần 16, bỏ phần thêm vòng lặp và thuật toán | 0.3456 | 0.349 |
+| 15 | 3 | phản hồi 284B | 0.5358 | không có |
+| 18 | 3 | phản hồi 27B, thêm nhãn như lần 16 | 0.5351 | không có |
+| 21 | 3 | phản hồi 27B, tối đa 2 nhãn | 0.5366 | không có |
+
+- Mô phỏng đầu (`src/estimate.py`) sai rõ ở Task 2: điểm thật nằm ngoài khoảng 80%. Giả định nhãn thật trộn từ ý kiến model là sai. Bản thay thế `src/estimate2.py` tính từng nhãn.
+- Bớt nhãn luật làm giảm macro-F1 (lần 14); thêm nhãn khi hai model đồng thuận làm tăng (lần 16). Kết luận "luật gán thừa" từ 32 bài mẫu không chuyển sang public.
+- Task 3 bản tốt nhất vẫn là 0.5396 (lần 9). Đổi lời hay đổi nhãn đều chỉ dao động 0.003 đến 0.005.
+- Còn 1 lượt mỗi task trong ngày. Phiếu model hiện có đã gần hết tác dụng: mọi biến thể Task 2 còn lại được ước lượng không hơn 0.3474.
+- Lần chạy `estimate2.py` đầu tiên sau lần 20 dùng nhầm mốc (file best đã bị ghi đè); đã sửa mốc sang bản baseline và chạy lại, không biến thể nào có xác suất tăng quá 50%.
+- 124 bài đề nhiều câu trên public chỉ có luật. Không thuê GPU cho nhóm này: trên EX01 (bỏ chính nó) model 27B đạt QWK 0.64 so với luật 0.99 (vòng 4), và thêm nhãn 27B >= 60% cho 3 nhãn thì sai cả 3 (macro 0.497 -> 0.470).
+
+### Điểm tham khảo trên bảng xếp hạng (đọc 26/12)
+
+- Bảng Task 1 và Task 2 hiện thêm điểm phụ của lần nộp mới nhất. Lần 19: MAE 0.8750, khớp biên dịch 0.9177, io 0.8811, logic 0.7988, edge 0.8079, độ phức tạp 0.9207, chất lượng 0.9116. Lần 20: micro-F1 0.4576.
+- Khớp biên dịch 0.9177 nghĩa là 27/328 bài lệch. 8/13 nhóm có đúng số này, kể cả ba nhóm đầu, nên nhiều khả năng là nhãn giảng viên lệch với trình biên dịch. Ứng viên cho phần điểm thưởng về dữ liệu; chưa biết là những bài nào.
+- Hai trong ba nhóm đầu có edge 0.8963 (lần 19 của mình 0.8079) và MAE khoảng 0.68. Micro-F1 Task 2 của năm nhóm đầu 0.52 đến 0.57, của mình 0.46.
+- `src/estimate2.py` đã dùng thêm micro-F1 và số bài lệch biên dịch: số nhãn logic thật ước khoảng 54, luật gán 127. Vẫn chưa có biến thể nào có xác suất tăng quá 50%.
+- Không dùng lượt nộp để dò nhãn từng nhóm bài (cố ý nộp rubric sai để đọc điểm phụ): kết quả đó không giúp tập private và trái tinh thần cấm gán nhãn tập test.
+
+### Lượt cuối ngày 26/12 (lần nộp 22 đến 24)
+
+- Quy tắc "một nhãn" cho đề nhiều câu khi P1 đúng: sai đúng một câu thì gán thuật toán, sai nhiều câu thì gán logic. Khớp 4/4 bài mẫu EX01 (quy tắc rút ra từ chính 4 bài này). Mẫu: Task 2 macro 0.656 -> 0.674, Task 3 Jaccard 0.742 -> 0.794.
+- Public: Task 2 0.3474 -> **0.3478** (lần 22, micro 0.4544, đổi 21 bài); Task 3 0.5396, bằng bản cũ (lần 23, đổi 16 nhãn). Trên public gần như không tác dụng. Giữ bật mặc định trong `src/predict.py`, tắt bằng `T2_OPT=`.
+- Task 1 trung bình luật với cả hai model: 0.9188 (lần 24), MAE 0.8537, edge 0.8201, logic 0.7927. Thấp hơn 0.9204.
+- Mô phỏng Task 1 với 6 điểm thật: bỏ mức phạt edge ở 18 bài qua hết test thường làm giảm điểm (xác suất tăng khoảng 0.16), nên giữ nguyên.
+- Đã dùng hết 4 lượt mỗi task trong ngày.
+
+## Vòng 6: phản hồi Task 3 cho phần chưa phủ, tiêu chí ghi trước khi chạy
+
+- Giả thuyết: lời của Qwen3.6-27B giúp Task 3 ở 61 bài nhiều câu có lỗi và 12 bài một câu mức 2-3 mà luật không thấy lỗi, như đã giúp ở 64 bài một câu (0.5069 -> 0.5396).
+- Bằng chứng ngược trên mẫu EX01 (11 bài): chrF với lời giảng viên của luật 0.468, của 27B 0.347. Luật được viết theo chính các bài này; ở EX02 chrF cũng nghiêng về luật (0.280 so với 0.249) mà public lại tăng.
+- Ba bản nộp ngày 27/12, mỗi bản đổi một thứ so với bản 0.5396: (A) lời cho 61 bài nhiều câu, (B) lời cho 12 bài một câu, (C) gộp phần nào tăng. Nhãn giữ nguyên.
+- Nếu A không tăng thì giữ lời luật ở đề nhiều câu, không thử biến thể khác.
+
+### Ứng viên Task 1 cho 27/12 và tình trạng Task 2 (ghi trước khi nộp)
+
+- `run_best.sh`: một lệnh tạo lại cả ba task. Với tín hiệu và đầu ra model đã lưu, trùng 328/328 bài với file điểm cao nhất. Chưa chạy lại từ đầu (Docker + GPU) bằng chính lệnh này.
+- T1 bản 1 `p1only` (ưu tiên): 10 bài đề nhiều câu chỉ đúng câu 1 đang được 6 điểm mà không bài mẫu nào phủ; thử 4 điểm. Lý do: ba câu còn lại đều hỏng, chính sách đề cho câu 1 trọng số nhỏ. Không đổi gì trên 32 mẫu.
+- T1 bản 2 `p2try` (dự phòng, yếu): 10 bài sai câu 1, có làm câu 2 nhưng câu 2 cũng hỏng, đang được 1 điểm; thử 3 điểm. Bằng chứng ngược: bài mẫu giống nhất (EX01-S105) được 1 điểm, QWK mẫu 0.9832 -> 0.9780.
+- Mỗi bản chỉ đổi 10 bài, bản nào không tăng thì bỏ, không thử thêm mức điểm khác cho cùng nhóm.
+- Task 2: `estimate2.py` với 7 điểm thật, hai seed: không biến thể mới nào có xác suất tăng trên 50%. Không có ứng viên mới; phiếu model hiện có đã hết tác dụng.
+
+### Kết quả nộp ngày 28/12 (ngày 27/12 máy tắt, không nộp được)
+
+- Lần 25, `p1only`: Task 1 0.9204 -> **0.9268**, hạng 7. Mức tăng ứng với trung bình thật khoảng 3.6 cho 10 bài, nên 4 điểm đã sát; bật mặc định trong `src/predict.py`.
+- Lần 26, thêm `p2try`: 0.9231, bác bỏ, đúng như bài mẫu EX01-S105 cảnh báo. Giữ tắt.
+- `src/blend_t1.py`: từ 8 điểm thật suy ra mọi trọng số trộn luật/27B/284B khác chỉ hơn kém bản hiện tại khoảng 0.0005. Không nộp thêm bản đổi trọng số.
+- Còn 2 lượt Task 1, 4 lượt Task 2, 4 lượt Task 3 trong ngày; chưa có bản nào khác được kỳ vọng tăng nếu chưa chạy GPU.
