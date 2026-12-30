@@ -1,0 +1,16 @@
+<section id="prompt" lang="vi">
+<h2>Ba kiểu prompt mới không vượt được tiêu chí đặt trước</h2>
+<p class="lead">Task 2, Qwen3.6-27B, 21 bài mẫu có lỗi và biên dịch được, 5 phiếu mỗi bài, bỏ chính bài đang xét.</p>
+<table style="margin-top:36px">
+<tr><th style="width:44%">Prompt</th><th style="width:13%;text-align:right">Macro-F1</th><th style="width:13%;text-align:right">Micro-F1</th><th style="width:15%;text-align:right">Đề một câu</th><th style="width:15%;text-align:right">P(tăng)</th></tr>
+<tr><td>Gốc: tên nhãn, 8 ví dụ giống nhất</td><td>0.323</td><td>0.590</td><td><b>0.225</b></td><td></td></tr>
+<tr><td>Thêm định nghĩa nhãn và quy tắc giáp ranh</td><td>0.350</td><td>0.567</td><td>0.185</td><td>0.57</td></tr>
+<tr><td>Thêm ví dụ phủ đủ nhãn, đổi thứ tự</td><td><b>0.389</b></td><td><b>0.600</b></td><td>0.185</td><td>0.64</td></tr>
+<tr><td>Mô hình tự rút quy tắc từ ví dụ</td><td>0.276</td><td>0.448</td><td>0.130</td><td>0.04</td></tr>
+</table>
+<div class="cols" style="margin-top:44px">
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><h3>Tiêu chí ghi trước khi chạy</h3><p>Cả macro và micro-F1 cao hơn prompt gốc, xác suất bootstrap từ 0.8 trở lên.</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><h3>Vì sao không dùng dòng thứ ba</h3><p>Phần tăng chủ yếu đến từ một bài, và nó kém hơn ở đề một câu, nơi hệ thống dùng nhãn của mô hình.</p></div>
+</div>
+<aside>Ba kiểu mới lấy từ kỹ thuật thầy dạy ở buổi 8: định nghĩa nhãn kèm quy tắc cho ca giáp ranh, ví dụ phủ đủ nhãn với thứ tự khác nhau ở mỗi phiếu, và để mô hình tự rút quy tắc. Nhóm ghi tiêu chí trước rồi mới chạy, nên không nộp dù một dòng nhìn cao hơn.</aside>
+</section>

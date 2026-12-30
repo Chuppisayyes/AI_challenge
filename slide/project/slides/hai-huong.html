@@ -1,0 +1,15 @@
+<section id="hai-huong" lang="vi">
+<h2>Fine-tune không hơn prompting khi chỉ có 32 bài</h2>
+<p class="lead">Cùng mô hình nền Qwen2.5-Coder-7B, đo trên 32 bài mẫu, bài đang chấm không nằm trong ví dụ hay tập huấn luyện.</p>
+<table>
+<tr><th style="width:34%">Hệ thống</th><th style="width:22%;text-align:right">Task 1, một mình</th><th style="width:22%;text-align:right">Task 1, ghép với luật</th><th style="width:22%;text-align:right">Task 2 macro-F1</th></tr>
+<tr><td>Prompting few-shot</td><td>không đo</td><td>0.9450</td><td><b>0.4945</b></td></tr>
+<tr><td>QLoRA, kiểm chéo 2-fold</td><td>0.8172</td><td><b>0.9455</b></td><td>0.4680</td></tr>
+<tr><td>Luật, đã xem trước bài mẫu</td><td>0.9832</td><td></td><td>0.6745</td></tr>
+</table>
+<div class="cols" style="margin-top:56px">
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><h3>Cấu hình QLoRA</h3><p>NF4, rank 16, alpha 32, tốc độ học 1e-4, 2 epoch, seed 42, một RTX 4090.</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><h3>Cách đọc bảng</h3><p>Luật được viết khi đã xem 32 bài này, nên điểm của luật không phải ước lượng độc lập.</p></div>
+</div>
+<aside>Đề yêu cầu so sánh ít nhất hai hướng. Hai hướng gần như ngang nhau ở Task 1 sau khi ghép với luật, prompting nhỉnh hơn ở Task 2. Với 32 bài huấn luyện, nhóm không kết luận chung rằng fine-tune kém. Sau đó nhóm đi tiếp với prompting trên mô hình 27B và 284B.</aside>
+</section>

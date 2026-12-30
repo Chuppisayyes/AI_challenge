@@ -1,0 +1,66 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-29T06:32:15Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Chấm bài C++ tự động: báo cáo đồ án LLM",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "bai-toan",
+  "du-lieu",
+  "ket-qua",
+  "he-thong",
+  "hai-huong",
+  "task1",
+  "task3",
+  "task2",
+  "prompt",
+  "nhan",
+  "van-de",
+  "chi-phi",
+  "ket-luan",
+  "dong-gop"
+ ],
+ "sections": {
+  "s1": {
+   "description": "Bài toán, dữ liệu và kết quả chính",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Hệ thống và hai hướng tiếp cận",
+   "start": "he-thong"
+  },
+  "s3": {
+   "description": "Ablation từng task",
+   "start": "task1"
+  },
+  "s4": {
+   "description": "Phân tích lỗi và vấn đề dữ liệu",
+   "start": "nhan"
+  },
+  "s5": {
+   "description": "Chi phí, kết luận và đóng góp",
+   "start": "chi-phi"
+  }
+ },
+ "faces": {
+  "be-vietnam-pro": {
+   "family": "Be Vietnam Pro",
+   "href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap"
+  },
+  "roboto-mono": {
+   "family": "Roboto Mono",
+   "href": "https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap"
+  }
+ },
+ "designSystems": []
+}

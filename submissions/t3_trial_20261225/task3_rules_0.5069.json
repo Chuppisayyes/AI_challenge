@@ -1,0 +1,2844 @@
+[
+ {
+  "sample_id": "Class03-Final-1-S01",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S02",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S03",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "Kết quả sai do phần xử lý mảng/chuỗi bị sai, ví dụ với input \"zed apple\" kết quả phải là \"za\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S04",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S05",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S06",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S07",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S08",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S09",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S10",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "Kết quả sai do phần xử lý mảng/chuỗi bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S11",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S12",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"bab bac\" kết quả phải là \"bab\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S13",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S14",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em chú ý lại định dạng output."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S15",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S16",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chưa hoàn thiện, chương trình lặp vô tận vì biến điều khiển vòng lặp không được cập nhật."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S17",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S18",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S19",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S20",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"zed apple\" kết quả phải là \"za\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S21",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chương trình chạy được nhưng kết quả chưa đúng ở một số trường hợp, em kiểm tra lại nhé."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S22",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S23",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S24",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S25",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S26",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "Kết quả sai do phần xử lý mảng/chuỗi bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S27",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S28",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S29",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"bab bac\" kết quả phải là \"bab\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S30",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S31",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S32",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S33",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"bab bac\" kết quả phải là \"bab\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S34",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S35",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S36",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S37",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S38",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S39",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S40",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S41",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S42",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S43",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S44",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S45",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S46",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S47",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S48",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi style"
+   ],
+   "feedback": "Tốt, nhắc nhở em đã nộp phiên bản bị comment hết cả bài."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S49",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S50",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chưa hoàn thiện, chương trình lặp vô tận vì biến điều khiển vòng lặp không được cập nhật."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S51",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "Kết quả sai do phần tính toán bị sai, ví dụ với input \"tom riddle\" kết quả phải là \"tomr\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S52",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S53",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S54",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S55",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chương trình chạy được nhưng kết quả chưa đúng ở một số trường hợp, em kiểm tra lại nhé."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S56",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S57",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi style"
+   ],
+   "feedback": "Tốt, nhắc nhở em đã nộp phiên bản bị comment hết cả bài."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S58",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"bab bac\" kết quả phải là \"bab\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S59",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chương trình chạy được nhưng kết quả chưa đúng ở một số trường hợp, em kiểm tra lại nhé."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S60",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chưa hoàn thiện, chương trình lặp vô tận vì biến điều khiển vòng lặp không được cập nhật."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S61",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chương trình chạy được nhưng kết quả chưa đúng ở một số trường hợp, em kiểm tra lại nhé."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S62",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S63",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, dòng 4: sai cú pháp. Code chưa hoàn thiện."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S64",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"bab bac\" kết quả phải là \"bab\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S65",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S66",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S67",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S68",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S69",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, dòng 22: dùng tên chưa được khai báo (name). Code chưa hoàn thiện."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S70",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S71",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"harry potter\" kết quả phải là \"hap\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S72",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Final-1-S73",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S03",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S04",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S05",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S06",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S07",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S09",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S10",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S11",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"1634\" kết quả phải là \"True\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S13",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S14",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em chú ý lại định dạng output."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S15",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"123\" kết quả phải là \"False\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S17",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"1634\" kết quả phải là \"True\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S18",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S19",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S20",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S21",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"1634\" kết quả phải là \"True\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S23",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S25",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S26",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S27",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, dòng 7: sai cú pháp. Code chưa hoàn thiện."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S28",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S29",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S30",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S32",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S34",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S35",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S36",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"1634\" kết quả phải là \"True\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S38",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chưa hoàn thiện, chương trình lặp vô tận vì biến điều khiển vòng lặp không được cập nhật. Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S39",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S40",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S41",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S43",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S45",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S46",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S47",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S48",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S49",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S50",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chương trình chạy được nhưng kết quả chưa đúng ở một số trường hợp, em kiểm tra lại nhé."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S51",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S52",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S53",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"1634\" kết quả phải là \"True\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S54",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S55",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S56",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S58",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Bài nộp trống, chưa có chương trình."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S60",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S61",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S62",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S63",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S64",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Chưa hoàn thiện, chương trình lặp vô tận vì biến điều khiển vòng lặp không được cập nhật. Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S66",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S67",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S69",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S70",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"1634\" kết quả phải là \"True\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S71",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S72",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em chú ý lại định dạng output."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S73",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S74",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S01",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S02",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "Tốt, nhưng output chưa đúng định dạng đề yêu cầu (thừa khoảng trắng, thiếu dòng hoặc sai chữ hoa/thường). Em đối chiếu lại với output mẫu trong đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S03",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "Tốt, nhưng bài chưa xử lý được một số trường hợp biên như dữ liệu lớn. Em đối chiếu lại với output mẫu trong đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S04",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S05",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S06",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S07",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S08",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S09",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S10",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S11",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S12",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S13",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, sai cú pháp. Em xem lại cú pháp ở vị trí này rồi biên dịch thử trước khi nộp."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S14",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S15",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "Kết quả sai do phần xử lý mảng/chuỗi bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S16",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S17",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S18",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S19",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S20",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S21",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S22",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S23",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Chương trình chạy được nhưng kết quả chưa đúng ở một số trường hợp, em kiểm tra lại nhé."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S24",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, dòng 4: sai cú pháp. Code chưa hoàn thiện."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S25",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, dòng 6: sai cú pháp. Code chưa hoàn thiện."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S26",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S27",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S28",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S29",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất",
+    "Lỗi logic"
+   ],
+   "feedback": "Kết quả sai do phần tính toán bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Output cũng không đúng định dạng quy định. Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S30",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S31",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Bài nộp trống, chưa có chương trình."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S32",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, dòng 25: thiếu dấu chấm phẩy. Code chưa hoàn thiện."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S33",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S34",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, dòng 3: hàm main sai kiểu trả về. Em xem lại cú pháp ở vị trí này rồi biên dịch thử trước khi nộp."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S35",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S36",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S37",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "Tốt, nhưng bài chưa xử lý được một số trường hợp biên như dữ liệu lớn. Em đối chiếu lại với output mẫu trong đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S38",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S39",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S40",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S41",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S42",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S43",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S44",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S45",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S46",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, dòng 36: sai cú pháp. Code chưa hoàn thiện."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S47",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S48",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S49",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S50",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S51",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S52",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S53",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất"
+   ],
+   "feedback": "Tốt, nhưng em xem lại cách trình bày output cho đúng quy định của đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S54",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S55",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S56",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Bài nộp trống, chưa có chương trình."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S57",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S58",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S59",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S60",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S61",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi edge case"
+   ],
+   "feedback": "Tốt, nhưng bài chưa xử lý được một số trường hợp biên như dữ liệu lớn. Em đối chiếu lại với output mẫu trong đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S62",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\"."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S63",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S64",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S65",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S66",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi nhập/xuất",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "Tốt, nhưng output chưa đúng định dạng đề yêu cầu (thừa khoảng trắng, thiếu dòng hoặc sai chữ hoa/thường). Em đối chiếu lại với output mẫu trong đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S67",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "Kết quả sai do hàm em viết bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S68",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S69",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi edge case"
+   ],
+   "feedback": "Tốt, nhưng bài chưa xử lý được một số trường hợp biên như dữ liệu lớn. Em đối chiếu lại với output mẫu trong đề."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S70",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp"
+   ],
+   "feedback": "Kết quả sai do vòng lặp bị sai, ví dụ với input \"16 1 5 3 7 2 3 2 5 2 6 5 6 5 7 2 3\" kết quả phải là \"6 1 5 3 7 2 6\". Em chạy tay từng bước với ví dụ này để xem lại giá trị khởi tạo, điều kiện dừng và chỉ số."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S71",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S72",
+  "output": {
+   "taxonomy_error": [],
+   "feedback": "Tốt."
+  }
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S73",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "Lỗi biên dịch, sai cú pháp. Code chưa hoàn thiện."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S01",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:29: error: return-statement with no value, in function returning 'General*' [-fpermissive]; student.cpp:41: error: no matching function for call to 'getline(std::stringstream&, std::string, char)'. Lỗi biên dịch, dòng 29: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S05",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:15: error: expected ';' after struct definition; student.cpp:21: error: expected initializer before '*' token. Lỗi biên dịch, dòng 15: thiếu dấu chấm phẩy."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S06",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:162: error: cannot convert 'General' to 'Node*' in initialization. Lỗi biên dịch, dòng 162: sai kiểu dữ liệu khi gán hoặc trả về."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S08",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:19: error: expected primary-expression before ',' token; student.cpp:20: error: expected primary-expression before ',' token. Lỗi biên dịch, dòng 19: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S09",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:30: error: return-statement with no value, in function returning 'General*' [-fpermissive]; student.cpp:35: error: no match for 'operator=' (operand types are 'std::string' {aka 'std::__cxx11::basic_string<char>'} and 'std::basic_istream<char>'). Lỗi biên dịch, dòng 30: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S10",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:25: error: no matching function for call to 'getline(std::ifstream&, std::string&, int)'; student.cpp:26: error: no matching function for call to 'getline(std::ifstream&, std::string&, int)'. Lỗi biên dịch, dòng 25: gọi hàm sai kiểu hoặc sai số lượng tham số."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S15",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi hàm"
+   ],
+   "feedback": "P1 lỗi stoi khi chuyển chuỗi sang số, do tách trường trong dòng dữ liệu chưa đúng; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S16",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 đúng; P3 đúng; P4 crash khi xoá theo quốc tịch: truy cập con trỏ rỗng hoặc vùng nhớ không hợp lệ."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S17",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S18",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:45: error: empty character constant; student.cpp:13: error: 'string' does not name a type; did you mean 'stdin'?. Lỗi biên dịch, dòng 45: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S19",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:84: error: could not convert '* generals' from 'General' to 'std::string' {aka 'std::__cxx11::basic_string<char>'}; student.cpp:84: error: cannot convert 'General*' to 'Node*' in initialization. Lỗi biên dịch, dòng 84: sai kiểu dữ liệu khi gán hoặc trả về."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S20",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:30: error: return-statement with no value, in function returning 'General*' [-fpermissive]; student.cpp:96: error: expected '}' at end of input. Lỗi biên dịch, dòng 30: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S24",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:36: error: 'line' was not declared in this scope; student.cpp:44: error: expected primary-expression before '}' token. Lỗi biên dịch, dòng 36: dùng tên chưa được khai báo (line)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S25",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi hard-code"
+   ],
+   "feedback": "P1 gán cứng tên file thay vì dùng tham số filename; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S26",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "P1 lỗi stoi khi chuyển chuỗi sang số, do tách trường trong dòng dữ liệu chưa đúng; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S27",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n, truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S28",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 chưa làm; câu 1 là câu tiên quyết nên không có điểm các câu sau."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S29",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 chưa làm; câu 1 là câu tiên quyết nên không có điểm các câu sau."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S30",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:54: error: a function-definition is not allowed here before '{' token. Lỗi biên dịch, dòng 54: định nghĩa hàm lồng trong hàm khác, thường do thiếu dấu đóng ngoặc."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S31",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:7: error: 'General' does not name a type; student.cpp:30: error: cannot convert 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'char'. Lỗi biên dịch, dòng 7: dùng kiểu dữ liệu chưa được khai báo (General)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S32",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:17: error: declaration of 'int n' shadows a parameter; student.cpp:17: error: 'cntline' was not declared in this scope; did you mean 'getline'?. Lỗi biên dịch, dòng 17: khai báo lại biến trùng tên tham số."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S33",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S35",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:152: error: return-statement with no value, in function returning 'General' [-fpermissive]. Lỗi biên dịch, dòng 152: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S36",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 đúng; P3 sai công thức tính tuổi với năm trước Công nguyên (BC); P4 chưa xoá đúng ở một số vị trí (đầu, giữa hoặc nhiều nút liên tiếp)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S37",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:22: error: 'infile_isopen' was not declared in this scope; student.cpp:29: error: 'std::fstream' {aka 'class std::basic_fstream<char>'} has no member named 'empty'. Lỗi biên dịch, dòng 22: dùng tên chưa được khai báo (infile_isopen)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S38",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n, truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S41",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi hàm",
+    "Lỗi hard-code"
+   ],
+   "feedback": "P1 lỗi stoi khi chuyển chuỗi sang số, do tách trường trong dòng dữ liệu chưa đúng; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S42",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:68: error: return-statement with no value, in function returning 'General*' [-fpermissive]; student.cpp:70: error: declaration of 'int n' shadows a parameter. Lỗi biên dịch, dòng 68: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S43",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi hard-code"
+   ],
+   "feedback": "P1 gán cứng tên file thay vì dùng tham số filename; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S45",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 chưa làm; câu 1 là câu tiên quyết nên không có điểm các câu sau."
+  }
+ },
+ {
+  "sample_id": "Class01-Test1-S46",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 đúng; P3 sai công thức tính tuổi với năm trước Công nguyên (BC); P4 đúng."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S01",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:34: error: return-statement with no value, in function returning 'std::vector<General>' [-fpermissive]; student.cpp:38: error: no matching function for call to 'std::basic_istream<char>::getline(std::stringstream&, std::string&)'. Lỗi biên dịch, dòng 34: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S02",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 sai kết quả khi dựng cây BST; P3 sai kết quả khi đếm số tướng theo năm sinh; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S03",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 sai kết quả khi dựng cây BST; P3 đúng; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S04",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:103: error: 'general' was not declared in this scope; did you mean 'General'?; student.cpp:103: error: 'general' was not declared in this scope; did you mean 'General'?. Lỗi biên dịch, dòng 103: dùng tên chưa được khai báo (general)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S05",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:16: error: invalid preprocessing directive #prob1; student.cpp:28: error: invalid preprocessing directive #prob2. Lỗi biên dịch, dòng 16: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S06",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:53: error: return-statement with no value, in function returning 'std::vector<General>' [-fpermissive]. Lỗi biên dịch, dòng 53: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S07",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:155: error: expected ',' or ';' before 'int'; student.cpp:156: error: 'n' was not declared in this scope. Lỗi biên dịch, dòng 155: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S08",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:48: error: could not convert 'g' from 'std::vector<General>' to 'General'; student.cpp:51: error: no match for 'operator<' (operand types are 'Node*' and 'General'). Lỗi biên dịch, dòng 48: sai kiểu dữ liệu khi gán hoặc trả về."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S09",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:12: error: 'General' does not name a type; student.cpp:95: error: 'struct Node' has no member named 'general'. Lỗi biên dịch, dòng 12: dùng kiểu dữ liệu chưa được khai báo (General)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S10",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 đúng; P3 đúng; P4 chưa xoá đúng ở một số vị trí (đầu, giữa hoặc nhiều nút liên tiếp)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S11",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai, chương trình crash khi truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S12",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:127: error: return-statement with no value, in function returning 'int' [-fpermissive]. Lỗi biên dịch, dòng 127: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S13",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:125: error: no match for 'operator=' (operand types are 'General' and 'std::vector<General>'); student.cpp:136: error: 'class std::vector<General>' has no member named 'born'. Lỗi biên dịch, dòng 125: dùng toán tử với kiểu dữ liệu không phù hợp."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S14",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai, chương trình crash khi truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S15",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:25: error: expected initializer before '!' token; student.cpp:25: error: expected ')' before '!' token. Lỗi biên dịch, dòng 25: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S16",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 sai kết quả khi dựng cây BST; P3 crash khi đếm số tướng theo năm sinh: truy cập con trỏ rỗng hoặc vùng nhớ không hợp lệ; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S17",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:5: fatal error: sstring: No such file or directory. Lỗi biên dịch, dòng 5: khai báo thư viện hoặc file không tồn tại."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S18",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:25: error: return-statement with no value, in function returning 'std::vector<General>' [-fpermissive]. Lỗi biên dịch, dòng 25: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S19",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai, chương trình crash khi truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S20",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 chưa làm; câu 1 là câu tiên quyết nên không có điểm các câu sau."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S21",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:31: error: expected primary-expression before ')' token; student.cpp:33: error: 'i' was not declared in this scope. Lỗi biên dịch, dòng 31: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S22",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:25: error: return-statement with no value, in function returning 'std::vector<General>' [-fpermissive]. Lỗi biên dịch, dòng 25: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S23",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai, chương trình crash khi truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S24",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 đọc file sai, dữ liệu các trường không khớp với file; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S25",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai, chương trình crash khi truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S26",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 chưa làm; câu 1 là câu tiên quyết nên không có điểm các câu sau."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S27",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:10: error: 'General' does not name a type; student.cpp:56: error: return-statement with no value, in function returning 'std::vector<General>' [-fpermissive]. Lỗi biên dịch, dòng 10: dùng kiểu dữ liệu chưa được khai báo (General)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S28",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:28: error: expected primary-expression before ')' token. Lỗi biên dịch, dòng 28: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S29",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 crash khi dựng cây BST: truy cập con trỏ rỗng hoặc vùng nhớ không hợp lệ; P3 không làm; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S30",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:127: error: redefinition of 'void saveTree(Node*, std::vector<Node*>&)'; student.cpp:134: error: redefinition of 'Node* buildTree(std::vector<Node*>&, int, int)'. Lỗi biên dịch, dòng 127: định nghĩa trùng tên."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S31",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 sai kết quả khi dựng cây BST; P3 không làm; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S32",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:15: error: expected ';' after struct definition; student.cpp:21: error: expected ';' after struct definition. Lỗi biên dịch, dòng 15: thiếu dấu chấm phẩy."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S33",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 đúng; P2 không làm; P3 không làm; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S34",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:11: error: 'General' does not name a type. Lỗi biên dịch, dòng 11: dùng kiểu dữ liệu chưa được khai báo (General)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S35",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:40: error: no matching function for call to 'getline(std::stringstream&, std::string&, const char [2])'. Lỗi biên dịch, dòng 40: gọi hàm sai kiểu hoặc sai số lượng tham số."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S36",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi vòng lặp",
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 crash khi dựng cây BST: truy cập con trỏ rỗng hoặc vùng nhớ không hợp lệ; P3 không làm; P4 lặp vô tận do con trỏ không được cập nhật trong vòng lặp, theo quy định là 0."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S37",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:42: error: cannot convert '__gnu_cxx::__alloc_traits<std::allocator<std::__cxx11::basic_string<char> >, std::__cxx11::basic_string<char> >::value_type' {aka 'std::__cxx11::basic_string<char>'} to 'char'; student.cpp:50: error: return-statement with no value, in function returning 'std::vector<General>' [-fpermissive]. Lỗi biên dịch, dòng 42: sai kiểu dữ liệu khi gán hoặc trả về."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S38",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:96: error: return-statement with no value, in function returning 'std::vector<General>' [-fpermissive]. Lỗi biên dịch, dòng 96: hàm có kiểu trả về nhưng lệnh return không trả về giá trị."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S39",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi vòng lặp",
+    "Lỗi hard-code"
+   ],
+   "feedback": "P1 lặp vô tận khi đọc file; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S40",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:37: error: 'prob1' was not declared in this scope; did you mean 'prob3'?. Lỗi biên dịch, dòng 37: dùng tên chưa được khai báo (prob1)."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S41",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 đúng; P3 đúng; P4 hiểu ngược đề: xoá các vị tướng có tham gia trận thay vì không tham gia."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S42",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 chưa làm; câu 1 là câu tiên quyết nên không có điểm các câu sau."
+  }
+ },
+ {
+  "sample_id": "Class01-Test2-S43",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 sai thứ tự trong cây vì chưa xử lý năm trước Công nguyên (BC); P3 đúng; P4 chưa xoá đúng ở một số vị trí (đầu, giữa hoặc nhiều nút liên tiếp)."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S01",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi hard-code"
+   ],
+   "feedback": "P1 gán cứng tên file thay vì dùng tham số filename; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S02",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 danh sách tạo ra bị rỗng, con trỏ đầu danh sách không được cập nhật; P3 không làm; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S03",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n, truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S04",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n, truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S05",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n, truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S06",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 đúng; P3 sai kết quả khi đếm số trận trong khoảng năm; P4 crash khi xoá các trận không có tướng đã cho: truy cập con trỏ rỗng hoặc vùng nhớ không hợp lệ."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S07",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:10: error: 'Battle' does not name a type; student.cpp:20: error: 't' was not declared in this scope; did you mean 'tm'?. Lỗi biên dịch, dòng 10: dùng kiểu dữ liệu chưa được khai báo (Battle)."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S08",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 danh sách tạo ra bị rỗng, con trỏ đầu danh sách không được cập nhật; P3 không làm; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S09",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai, chương trình crash khi truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S10",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n, truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S11",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:57: error: cannot convert 'Battle' to 'Battle*' in return; student.cpp:112: error: request for member 'name' in 'prob1(std::__cxx11::basic_string<char>(line), n)', which is of pointer type 'Battle*' (maybe you meant to use '->' ?). Lỗi biên dịch, dòng 57: sai kiểu dữ liệu khi gán hoặc trả về."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S12",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:15: error: 's' was not declared in this scope; did you mean 'ss'?; student.cpp:23: error: cannot convert 'std::nullptr_t' to 'int' in assignment. Lỗi biên dịch, dòng 15: dùng tên chưa được khai báo (s)."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S13",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:47: error: cannot convert 'Battle' to 'Battle*' in return; student.cpp:47: error: expected ';' before '}' token. Lỗi biên dịch, dòng 47: sai kiểu dữ liệu khi gán hoặc trả về."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S14",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 sai kết quả khi tạo danh sách liên kết; P3 sai kết quả khi đếm số trận trong khoảng năm; P4 crash khi xoá các trận không có tướng đã cho: truy cập con trỏ rỗng hoặc vùng nhớ không hợp lệ."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S15",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:117: error: expected unqualified-id before '}' token. Lỗi biên dịch, dòng 117: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S16",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 danh sách tạo ra bị rỗng, con trỏ đầu danh sách không được cập nhật; P3 đúng; P4 chưa xoá đúng ở một số vị trí (đầu, giữa hoặc nhiều nút liên tiếp)."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S17",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai, chương trình crash khi truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S18",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:1: error: 'gnjhy' does not name a type. Lỗi biên dịch, dòng 1: dùng kiểu dữ liệu chưa được khai báo (gnjhy)."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S19",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:28: error: no matching function for call to 'getline(std::ifstream&, std::string&, const char [2])'; student.cpp:29: error: no matching function for call to 'getline(std::ifstream&, std::string&, const char [2])'. Lỗi biên dịch, dòng 28: gọi hàm sai kiểu hoặc sai số lượng tham số."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S20",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:13: error: declaration of 'std::fstream file_name' shadows a parameter; student.cpp:14: error: cannot resolve overloaded function 'is_open' based on conversion to type 'bool'. Lỗi biên dịch, dòng 13: khai báo lại biến trùng tên tham số."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S21",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:34: error: array must be initialized with a brace-enclosed initializer; student.cpp:56: error: cannot convert 'std::string' {aka 'std::__cxx11::basic_string<char>'} to 'Battle*' in return. Lỗi biên dịch, dòng 34: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S22",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S23",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n, truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S24",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 sai kết quả khi tạo danh sách liên kết; P3 không làm; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S25",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi mảng/chuỗi"
+   ],
+   "feedback": "P1 đọc file sai, chương trình crash khi truy cập vùng nhớ không hợp lệ; câu 1 là câu tiên quyết nên các câu còn lại không được chấm; P2 lặp vô tận do con trỏ không được cập nhật trong vòng lặp, theo quy định là 0."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S26",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:1: error: 'include' does not name a type; student.cpp:12: error: 'Battle' does not name a type. Lỗi biên dịch, dòng 1: dùng kiểu dữ liệu chưa được khai báo (include)."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S27",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:136: error: 'p' was not declared in this scope; student.cpp:141: error: expected ';' before 'i'. Lỗi biên dịch, dòng 136: dùng tên chưa được khai báo (p)."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S28",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:13: error: expected ';' after struct definition; student.cpp:20: error: expected initializer before 'spilit_line'. Lỗi biên dịch, dòng 13: thiếu dấu chấm phẩy."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S29",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:14: error: expected ';' after struct definition; student.cpp:19: error: expected primary-expression before '}' token. Lỗi biên dịch, dòng 14: thiếu dấu chấm phẩy."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S30",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 chưa làm; câu 1 là câu tiên quyết nên không có điểm các câu sau."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S31",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 danh sách tạo ra bị rỗng, con trỏ đầu danh sách không được cập nhật; P3 không làm; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S32",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:44: error: void value not ignored as it ought to be; student.cpp:75: error: return-statement with no value, in function returning 'int' [-fpermissive]. Lỗi biên dịch, dòng 44: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S33",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi hard-code"
+   ],
+   "feedback": "P1 gán cứng tên file thay vì dùng tham số filename; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S34",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:10: error: expected ';' after struct definition; student.cpp:16: error: 'cin' was not declared in this scope. Lỗi biên dịch, dòng 10: thiếu dấu chấm phẩy."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S35",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 chưa làm; câu 1 là câu tiên quyết nên không có điểm các câu sau."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S36",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:13: error: expected ';' after struct definition; student.cpp:19: error: expected initializer before '*' token. Lỗi biên dịch, dòng 13: thiếu dấu chấm phẩy."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S37",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:31: error: cannot convert 'std::string*' {aka 'std::__cxx11::basic_string<char>*'} to 'int*' in assignment. Lỗi biên dịch, dòng 31: sai kiểu dữ liệu khi gán hoặc trả về."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S38",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 đúng; P3 đúng; P4 crash khi xoá các trận không có tướng đã cho: truy cập con trỏ rỗng hoặc vùng nhớ không hợp lệ."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S39",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 chưa làm; câu 1 là câu tiên quyết nên không có điểm các câu sau."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S40",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi thuật toán"
+   ],
+   "feedback": "P1 đúng; P2 đúng; P3 sai kết quả khi đếm số trận trong khoảng năm; P4 không làm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S41",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:3: error: 'string' does not name a type; did you mean 'stdin'?; student.cpp:4: error: 'string' does not name a type; did you mean 'stdin'?. Lỗi biên dịch, dòng 3: dùng kiểu dữ liệu chưa được khai báo (string)."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S42",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch",
+    "Lỗi hard-code"
+   ],
+   "feedback": "student.cpp:38: error: no matching function for call to 'Node::Node(Battle&, std::nullptr_t)'; student.cpp:45: error: a function-definition is not allowed here before '{' token. Lỗi biên dịch, dòng 38: gọi hàm sai kiểu hoặc sai số lượng tham số."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S43",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:7: error: 'Battle' does not name a type; student.cpp:20: error: 'struct Node' has no member named 'battle'. Lỗi biên dịch, dòng 7: dùng kiểu dữ liệu chưa được khai báo (Battle)."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S44",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:31: error: expected initializer before '}' token. Lỗi biên dịch, dòng 31: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S45",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:29: error: a function-definition is not allowed here before '{' token. Lỗi biên dịch, dòng 29: định nghĩa hàm lồng trong hàm khác, thường do thiếu dấu đóng ngoặc."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S46",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic",
+    "Lỗi hàm"
+   ],
+   "feedback": "P1 lỗi stoi khi chuyển chuỗi sang số, do tách trường trong dòng dữ liệu chưa đúng; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S47",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S48",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi logic"
+   ],
+   "feedback": "P1 đọc file sai: không đếm số dòng để cập nhật n; câu 1 là câu tiên quyết nên các câu còn lại không được chấm."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S49",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:15: error: 'Read' has not been declared; student.cpp:18: error: 'struct Node' has no member named 'read'. Lỗi biên dịch, dòng 15: sai cú pháp."
+  }
+ },
+ {
+  "sample_id": "Class02-Test1-S50",
+  "output": {
+   "taxonomy_error": [
+    "Lỗi biên dịch"
+   ],
+   "feedback": "student.cpp:6: error: expected primary-expression before 'filename'; student.cpp:6: error: expected primary-expression before 'int'. Lỗi biên dịch, dòng 6: sai cú pháp."
+  }
+ }
+]

@@ -1,0 +1,98 @@
+{
+ "task1_1_trungbinh284b.json": {
+  "sha256": "ac6a0a84a8bab4981002b64e7b015f88e78cd6856cd1bcc83cc3589244667116",
+  "valid": true,
+  "public": 0.9204
+ },
+ "task1_2_gop2model.json": {
+  "sha256": "8caee4dd01befae0c6bbc48d7c49f28114f7ebbb3cd6a124e683e7719eff18a3",
+  "valid": true,
+  "public": 0.9157
+ },
+ "task1_3_trungbinh27b.json": {
+  "sha256": "5cb3f8f8b9cdbe6e31c248e68092f6b5146822fb7864158e5d01768fe85d5a2e",
+  "valid": true,
+  "public": 0.9195
+ },
+ "task1_4_model27b_duphong.json": {
+  "sha256": "ed58e650123a7c59f9dee58da129cdf8a7be22c244883d0523028dc790f12788",
+  "valid": true,
+  "public": null
+ },
+ "task2_1_model.json": {
+  "sha256": "10f8399bbae577903a23dab01639c2010426c70000c42f67d2a0f780b93f7e0e",
+  "valid": true,
+  "public": 0.3094
+ },
+ "task2_2_toida2nhan.json": {
+  "sha256": "924e6fda52a8f336b1ecfb1a7d77b67173dcaf867d349b4ab095c0ad6d41ab1b",
+  "valid": true,
+  "public": null
+ },
+ "task2_3_dongthuan.json": {
+  "sha256": "c1e63a014f0db674b3e3d1e2ee4d63e0af198febf7663356d6d7f92b02b26ac8",
+  "valid": true,
+  "public": null
+ },
+ "task2_4_luatloc.json": {
+  "sha256": "25d59d0a7d06f1e0d6d31cccd66fad339af3d804147b982efc76656affb3a956",
+  "valid": true,
+  "public": null
+ },
+ "task2_5_luatgon_duphong.json": {
+  "sha256": "16cdf3579531cc0db906c14e121784ba8553975cc7486a15510690a36eefcbaa",
+  "valid": true,
+  "public": null
+ },
+ "task2_6_luat_them_cahai.json": {
+  "sha256": "0e21c377ce0e14e42fb69c6083a3d9cf9b4efc2a85bff7104ee3f0d7cbc983e3",
+  "valid": true,
+  "public": 0.3474
+ },
+ "task2_7_luat_them_27b.json": {
+  "sha256": "8c1620fbded4fb6d619e0ffd50b3a7c9871855f0312c5e621c7213dc11856c8f",
+  "valid": true,
+  "public": null
+ },
+ "task2_8_cahai_bolap.json": {
+  "sha256": "698fa3f5bb1007a0842ad23664ee5088dc7992cd69541659539ef9e370b0f5f5",
+  "valid": true,
+  "public": 0.3456
+ },
+ "task3_1_phanhoi284b.json": {
+  "sha256": "e373ef1fcd8cc926f624f149780f2eacd8856812996b54c6cf7fa6a466eeffeb",
+  "valid": true,
+  "public": 0.5358
+ },
+ "task3_2_nhan2.json": {
+  "sha256": "a0600eb936fcb6745ae290131fd9bca39437fb6d271bbbac3b7cd6e13efb19ab",
+  "valid": true,
+  "public": 0.5366
+ },
+ "task3_3_themtop1.json": {
+  "sha256": "9166b5ce67f7070a5695e9c0068999f23d6fb0037c16b563a6a07fa9360bceb2",
+  "valid": true,
+  "public": null
+ },
+ "task3_4_themcahai.json": {
+  "sha256": "2ba0f124225cb062d67a80f61fa65beb8f3edff3a57426da3b8b3709e5881e21",
+  "valid": true,
+  "public": 0.5351
+ },
+ "_note": "Da nop 12 ban ngay 26/12, het luot. public la diem that. Khong nop lai ban cu.",
+ "task2_9_motnhan.json": {
+  "sha256": "e3ef6e67bdb1b363222707f9329a242f72eca02b7fffa050a56feb227c58110f",
+  "valid": true,
+  "public": 0.3478
+ },
+ "task3_5_motnhan.json": {
+  "sha256": "f827ec083f2c8ccfdb50e7dee77f73bc8947cb8fa91bb0d6c8e32457b3617210",
+  "valid": true,
+  "public": 0.5396
+ },
+ "task1_5_trungbinh_ca2.json": {
+  "sha256": "9361a0aa3b8a8fcb765b74b606471450fcd9e4a880a1ff943ab0f5860f2836ad",
+  "valid": true,
+  "public": 0.9188
+ }
+}

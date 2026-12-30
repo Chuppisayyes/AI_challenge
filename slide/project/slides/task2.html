@@ -1,0 +1,45 @@
+<section id="task2" lang="vi">
+<h2>Task 2: bớt hay thay nhãn của luật đều làm giảm điểm</h2>
+<p class="lead">Macro-F1 trên public. Chỉ thêm nhãn khi hai mô hình cùng đồng ý mới tăng, và tăng rất nhẹ.</p>
+<p class="small mono" style="position:absolute;left:128px;top:310px;width:60px">1</p>
+<p style="position:absolute;left:196px;top:307px;width:780px;font-size:26px;white-space:nowrap">Luật ban đầu</p>
+<div style="position:absolute;left:1000px;top:326px;width:500px;height:2px;background:#C9D0C8"></div>
+<x-shape kind="ellipse" style="position:absolute;left:1383px;top:316px;width:22px;height:22px;background:#17233A"></x-shape>
+<p class="mono" style="position:absolute;left:1540px;top:307px;width:252px;font-size:26px;white-space:nowrap;color:#17233A;font-weight:700">0.3409 gốc</p>
+<p class="small mono" style="position:absolute;left:128px;top:384px;width:60px">4</p>
+<p style="position:absolute;left:196px;top:381px;width:780px;font-size:26px;white-space:nowrap">Nhãn từ QLoRA ở các bài chưa chắc</p>
+<div style="position:absolute;left:1000px;top:400px;width:500px;height:2px;background:#C9D0C8"></div>
+<x-shape kind="ellipse" style="position:absolute;left:1059px;top:390px;width:22px;height:22px;background:#B8321F"></x-shape>
+<p class="mono" style="position:absolute;left:1540px;top:381px;width:252px;font-size:26px;white-space:nowrap;color:#B8321F;font-weight:700">0.2826 bỏ</p>
+<p class="small mono" style="position:absolute;left:128px;top:458px;width:60px">6</p>
+<p style="position:absolute;left:196px;top:455px;width:780px;font-size:26px;white-space:nowrap">Chỉnh ngưỡng theo tần suất nhãn của bài mẫu</p>
+<div style="position:absolute;left:1000px;top:474px;width:500px;height:2px;background:#C9D0C8"></div>
+<x-shape kind="ellipse" style="position:absolute;left:1240px;top:464px;width:22px;height:22px;background:#B8321F"></x-shape>
+<p class="mono" style="position:absolute;left:1540px;top:455px;width:252px;font-size:26px;white-space:nowrap;color:#B8321F;font-weight:700">0.3151 bỏ</p>
+<p class="small mono" style="position:absolute;left:128px;top:532px;width:60px">14</p>
+<p style="position:absolute;left:196px;top:529px;width:780px;font-size:26px;white-space:nowrap">Thay bằng nhãn Qwen3.6-27B ở đề một câu</p>
+<div style="position:absolute;left:1000px;top:548px;width:500px;height:2px;background:#C9D0C8"></div>
+<x-shape kind="ellipse" style="position:absolute;left:1208px;top:538px;width:22px;height:22px;background:#B8321F"></x-shape>
+<p class="mono" style="position:absolute;left:1540px;top:529px;width:252px;font-size:26px;white-space:nowrap;color:#B8321F;font-weight:700">0.3094 bỏ</p>
+<p class="small mono" style="position:absolute;left:128px;top:606px;width:60px">16</p>
+<p style="position:absolute;left:196px;top:603px;width:780px;font-size:26px;white-space:nowrap">Giữ luật, thêm nhãn hai mô hình đồng thuận</p>
+<div style="position:absolute;left:1000px;top:622px;width:500px;height:2px;background:#C9D0C8"></div>
+<x-shape kind="ellipse" style="position:absolute;left:1419px;top:612px;width:22px;height:22px;background:#1F5FA8"></x-shape>
+<p class="mono" style="position:absolute;left:1540px;top:603px;width:252px;font-size:26px;white-space:nowrap;color:#1F5FA8;font-weight:700">0.3474 giữ</p>
+<p class="small mono" style="position:absolute;left:128px;top:680px;width:60px">22</p>
+<p style="position:absolute;left:196px;top:677px;width:780px;font-size:26px;white-space:nowrap">Thêm quy tắc một nhãn cho đề nhiều câu</p>
+<div style="position:absolute;left:1000px;top:696px;width:500px;height:2px;background:#C9D0C8"></div>
+<x-shape kind="ellipse" style="position:absolute;left:1421px;top:686px;width:22px;height:22px;background:#1F5FA8"></x-shape>
+<p class="mono" style="position:absolute;left:1540px;top:677px;width:252px;font-size:26px;white-space:nowrap;color:#1F5FA8;font-weight:700">0.3478 giữ</p>
+<p class="small mono" style="position:absolute;left:128px;top:754px;width:60px">31</p>
+<p style="position:absolute;left:196px;top:751px;width:780px;font-size:26px;white-space:nowrap">Bỏ ba nhãn khi không mô hình nào đạt 40% phiếu</p>
+<div style="position:absolute;left:1000px;top:770px;width:500px;height:2px;background:#C9D0C8"></div>
+<x-shape kind="ellipse" style="position:absolute;left:1362px;top:760px;width:22px;height:22px;background:#B8321F"></x-shape>
+<p class="mono" style="position:absolute;left:1540px;top:751px;width:252px;font-size:26px;white-space:nowrap;color:#B8321F;font-weight:700">0.3371 bỏ</p>
+<p class="small mono" style="position:absolute;left:950px;top:828px;width:100px;text-align:center">0.27</p>
+<p class="small mono" style="position:absolute;left:1117px;top:828px;width:100px;text-align:center">0.30</p>
+<p class="small mono" style="position:absolute;left:1283px;top:828px;width:100px;text-align:center">0.33</p>
+<p class="small mono" style="position:absolute;left:1450px;top:828px;width:100px;text-align:center">0.36</p>
+<p class="small" style="position:absolute;left:128px;top:828px;width:800px">Số đầu dòng là lần nộp. Trục không bắt đầu từ 0.</p>
+<aside>Đây là task nhóm yếu nhất. Mọi cách sửa trên diện rộng đều thua luật ban đầu. Mỗi bản chỉ nộp một lần nên chênh lệch vài phần nghìn, như giữa lần 16 và 22, không nên đọc là khác biệt chắc chắn.</aside>
+</section>

@@ -1,16 +1,16 @@
-# Dữ liệu sinh viên và dự đoán: không được đưa lên GitHub
+# Dữ liệu gốc của sinh viên và kết quả trung gian: không đưa lên GitHub
 data/
-submissions/
 work/
 out/
 *.zip
-predictions*.json
 
 __pycache__/
 *.pyc
 .env
 .DS_Store
 archive/
+.claude/
 
-# Báo cáo cá nhân có trích code sinh viên
-bao_cao/
+# Báo cáo: chỉ giữ bản nộp (v2 và PDF)
+~$*
+bao_cao/BaoCao_LLM_Challenge_NguyenHoangVan.docx

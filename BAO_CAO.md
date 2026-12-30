@@ -3,19 +3,19 @@
 **Môn học:** Large Language Model
 **Nhóm:** [CẦN ĐIỀN: tên nhóm]
 **Thành viên:** [CẦN ĐIỀN: họ tên, mã học viên]
-**Trạng thái:** bản nháp ngày 28/12/2026. Chỗ có [CẦN ĐIỀN] là thông tin chỉ nhóm biết hoặc chưa có kết quả.
+**Trạng thái:** bản nháp cũ ngày 29/12/2026, giữ để tra số liệu. Bản nộp là `bao_cao/BaoCao_LLM_Challenge_NguyenHoangVan_v2.docx`.
 
 ## Tóm tắt
 
 Nhóm xây dựng một hệ thống chấm bài C++ nhập môn gồm ba phần: chấm rubric (Task 1), gán nhãn lỗi (Task 2) và viết phản hồi tiếng Việt theo mức (Task 3). Hệ thống chạy từng bài nộp trong môi trường cách ly với bộ test tự viết, đổi tín hiệu chạy thành dự đoán bằng luật, rồi kết hợp với mô hình ngôn ngữ ở những chỗ có bằng chứng là mô hình giúp được.
 
-Điểm public tốt nhất đến ngày 28/12/2026:
+Điểm public tốt nhất đến ngày 29/12/2026:
 
-| Task | Metric | Bản đầu (chỉ luật) | Bản tốt nhất | Hạng sáng 28/12 |
+| Task | Metric | Bản đầu (chỉ luật) | Bản tốt nhất | Hạng sáng 29/12 |
 |---|---|---|---|---|
 | 1 | QWK | 0.9074 | **0.9268** | 7 |
-| 2 | Macro-F1 | 0.3409 | **0.3478** | 12 |
-| 3 | Điểm số của ban tổ chức | 0.4870 | **0.5396** | 8 |
+| 2 | Macro-F1 | 0.3409 | **0.3478** | 11 |
+| 3 | Điểm số của ban tổ chức | 0.4870 | **0.5861** | 3 |
 
 Ba kết luận chính:
 
@@ -144,7 +144,7 @@ Loss giảm từ 0.8123 xuống 0.5413 ở fold 0, từ 0.7587 xuống 0.4771 �
 |---|---|
 | 1 | Đề nhiều câu: luật. Đề một câu có lỗi: trung bình của luật và trung vị điểm từ mô hình 284B |
 | 2 | Nhãn luật, thêm nhãn mà cả Qwen3.6-27B và DeepSeek 284B đều có ít nhất 60% phiếu ở đề một câu |
-| 3 | Nhãn luật; lời phản hồi của Qwen3.6-27B cho 64 bài một câu mức 2 và 3, lời của luật cho phần còn lại |
+| 3 | Nhãn luật; lời phản hồi của Qwen3.6-27B, viết theo đúng nhãn sẽ nộp, cho bài biên dịch được mức 2 và 3; dòng lỗi g++ đầu tiên cho 63 bài nhiều câu lỗi biên dịch; lời của luật cho phần còn lại |
 
 Lời của mô hình ở mức 1 và 2 phải qua bộ lọc lộ code. Đầu ra sai định dạng bị loại và hệ thống quay về dự đoán của luật.
 
@@ -173,6 +173,17 @@ Tập có nhãn quá nhỏ để tách riêng một phần kiểm tra. Nhóm dù
 
 Fine-tune không hơn prompting trên cùng mô hình nền (0.4680 so với 0.4945). Với 32 bài huấn luyện, kết quả này không đủ để kết luận chung về fine-tune.
 
+Ablation prompt Task 2 với Qwen3.6-27B, chạy cùng một lượt trên 21 bài mẫu khó (có lỗi, biên dịch được), 5 phiếu, bỏ chính bài đang xét. Tiêu chí ghi trước: cả macro và micro-F1 cao hơn prompt gốc, xác suất bootstrap macro tăng từ 0.8 trở lên.
+
+| Prompt | Macro-F1 | Micro-F1 | Macro đề một câu | Xác suất macro tăng |
+|---|---|---|---|---|
+| Gốc: tên nhãn, 8 ví dụ giống nhất | 0.323 | 0.590 | 0.225 | |
+| Thêm định nghĩa nhãn và quy tắc ca giáp ranh | 0.350 | 0.567 | 0.185 | 0.57 |
+| Như trên, ví dụ phủ đủ nhãn, đổi thứ tự mỗi phiếu | 0.389 | 0.600 | 0.185 | 0.64 |
+| Mô hình tự rút quy tắc từ ví dụ (kiểu APE) | 0.276 | 0.448 | 0.130 | 0.04 |
+
+Không prompt nào đạt tiêu chí nên không được dùng. Phần tăng của dòng thứ ba chủ yếu đến từ một bài. Cả bốn prompt đều không bắt được nhãn "thuật toán" (0/4), khớp với phân tích ở mục 6.1: nhãn phụ thuộc cách giảng viên gọi tên lỗi, không chỉ phụ thuộc định nghĩa.
+
 Task 1 trên riêng từng loại đề, mô hình chấm kiểu bỏ chính nó:
 
 | Cách chấm | Đề nhiều câu (EX01) | Đề một câu (EX02) |
@@ -198,6 +209,8 @@ Vì vậy mô hình chỉ được dùng cho điểm ở đề một câu.
 | 24 | Trung bình luật và cả hai mô hình | 0.9188 |
 | 25 | Như lần 13, 10 bài nhiều câu chỉ đúng câu 1: từ 6 xuống 4 điểm | **0.9268** |
 | 26 | Như lần 25, 10 bài sai câu 1 nhưng có làm câu 2: từ 1 lên 3 điểm | 0.9231 |
+| 32 | Như lần 25, 22 bài còn lại sai câu 1: từ 1 lên 2 điểm | 0.9231 |
+| 33 | Như lần 25, 13 bài đề chuỗi sai một phần: giảm 2 điểm | 0.9194 |
 
 Lần 10 là một giả thuyết sai nhưng có ích. Cả 7 bài mẫu cùng dạng đều được 7 điểm, song chúng đạt 41% đến 65% số test, nên không đại diện cho các bài gần như trượt hết. Điểm giảm mạnh cho thấy nhóm bài này thực tế được điểm thấp, và dẫn tới luật ở lần 12.
 
@@ -212,6 +225,8 @@ Lần 10 là một giả thuyết sai nhưng có ích. Cả 7 bài mẫu cùng d
 | 16 | Giữ nhãn luật, thêm nhãn cả hai mô hình đồng thuận | 0.3474 |
 | 20 | Như lần 16, bỏ phần thêm "vòng lặp" và "thuật toán" | 0.3456 |
 | 22 | Như lần 16, thêm quy tắc một nhãn cho đề nhiều câu | **0.3478** |
+| 30 | Như lần 22, đề nhiều câu không gán "mảng/chuỗi" khi crash (17 bài) | 0.3448 |
+| 31 | Như lần 22, bỏ "vòng lặp", "thuật toán", "logic" khi không mô hình nào đạt 40% phiếu (23 bài) | 0.3371 |
 
 Mọi cách bớt hoặc thay nhãn của luật trên diện rộng đều làm giảm điểm. Thêm nhãn khi hai mô hình khác nhau cùng đồng ý thì tăng nhẹ.
 
@@ -222,13 +237,33 @@ Mọi cách bớt hoặc thay nhãn của luật trên diện rộng đều làm
 | 1 | Luật ban đầu | 0.4870 |
 | 7 | Bài nhiều câu lỗi biên dịch: dùng thông báo g++ | 0.4916 |
 | 8 | Thêm: 12 bài mức 2 và 3 không thấy lỗi thì đoán "nhập/xuất" | 0.5069 |
-| 9 | Thêm: lời của Qwen3.6-27B cho 64 bài một câu | **0.5396** |
+| 9 | Thêm: lời của Qwen3.6-27B cho 64 bài một câu | 0.5396 |
 | 15 | Đổi 64 lời đó sang mô hình 284B | 0.5358 |
 | 18 | Như lần 9, thêm nhãn hai mô hình đồng thuận | 0.5351 |
 | 21 | Như lần 9, tối đa 2 nhãn | 0.5366 |
 | 23 | Như lần 9, quy tắc một nhãn cho đề nhiều câu | 0.5396 |
+| 27 | Như lần 9, thêm lời của Qwen3.6-27B cho 61 bài nhiều câu biên dịch được | 0.5625 |
+| 28 | Như lần 9, thêm lời của Qwen3.6-27B cho 12 bài một câu qua hết test chính | 0.5381 |
+| 29 | Như lần 27, quy tắc một nhãn cho đề nhiều câu | 0.5686 |
+| 34 | Như lần 29, 9 bài một câu mức 1: bỏ nhãn lỗi, lời "Tốt." | 0.5686 |
+| 37 | Như lần 29, 72 bài lỗi biên dịch dùng lời của mô hình | 0.5259 |
+| 38 | Như lần 29, 136 bài biên dịch được: mô hình viết lời theo đúng nhãn sẽ nộp | 0.5762 |
+| 39 | Như lần 38, 63 bài nhiều câu lỗi biên dịch: chỉ dòng lỗi g++ đầu tiên | **0.5861** |
+| 40 | Như lần 39, 61 bài nhiều câu biên dịch được: ghép lời luật trước lời mô hình | 0.5671 |
+| 42 | Như lần 39, 63 bài lỗi biên dịch: thêm dòng "In function" trước dòng lỗi | 0.5770 |
 
-Lời của mô hình đóng góp mức tăng lớn nhất (0.0327). Đổi sang mô hình lớn gấp khoảng mười lần không giúp thêm.
+Lời của mô hình đóng góp hai mức tăng lớn nhất (0.0327 ở lần 9 và 0.0229 ở lần 27). Nó không giúp ở 12 bài mà harness không thấy lỗi, có thể vì khi thiếu bằng chứng thì mô hình phải đoán nguyên nhân. Trên bài mẫu, độ giống chrF với lời giảng viên lại nghiêng về luật (0.468 so với 0.347 ở đề nhiều câu), nên chrF trên mẫu không dự báo được điểm này. Lần 40 xác nhận: ghép lời luật vào trước lời mô hình làm chrF trên 11 bài mẫu tăng từ 0.241 lên 0.351, nhưng điểm public giảm 0.0190. Đổi sang mô hình lớn gấp khoảng mười lần không giúp thêm.
+
+**Bài lỗi biên dịch.** Đây là nhóm mà lời của mô hình gây hại: thay thông báo g++ bằng lời giải thích của mô hình làm điểm giảm 0.0427 (lần 37). Ở cả 3 bài mẫu nhiều câu lỗi biên dịch, giảng viên dán thông báo của trình biên dịch. Khi hệ thống chỉ đưa đúng dòng lỗi đầu tiên, độ giống với lời giảng viên trên 3 bài này tăng (chrF 0.623 lên 0.722, ROUGE-L 0.351 lên 0.704) và điểm public tăng 0.0099 (lần 39).
+
+**Lời ngắn hay lời dài.** Ở đề một câu, lời của hệ thống có trung vị 213 ký tự (mức 2) và 326 ký tự (mức 3), còn 13 lời giảng viên ở các mức này có trung vị 21 và 62. Nhóm cho Qwen3.6-27B viết cả hai kiểu trên 21 bài mẫu, mỗi bài 3 lời, bỏ chính bài đó khỏi ví dụ, và đặt trước tiêu chí: chỉ dùng lời ngắn nếu cả chrF và ROUGE-L cùng tăng.
+
+| Đề mẫu | chrF, dài / ngắn | ROUGE-L, dài / ngắn |
+|---|---|---|
+| EX02, một câu (10 bài) | 0.184 / 0.159 | 0.111 / 0.143 |
+| EX01, nhiều câu (11 bài) | 0.241 / 0.224 | 0.158 / 0.199 |
+
+Hai thước đo cho kết luận trái ngược, nên nhóm giữ lời dài. Kết quả này cũng cho thấy chọn metric nào sẽ quyết định kiểu phản hồi được thưởng.
 
 ### 5.5. Kích thước mô hình
 
@@ -272,6 +307,8 @@ Bảng dưới tính trên 21 bài mẫu có lỗi và biên dịch được, d�
 ### 6.3. Một dự báo sai của nhóm
 
 Trước lượt nộp 26/12, nhóm mô phỏng nhãn thật bằng cách trộn ý kiến của luật và hai mô hình, rồi giữ các mô phỏng tái tạo được điểm đã biết. Mô phỏng dự báo lần 14 đạt 0.384, khoảng 80% từ 0.356 đến 0.415. Điểm thật là 0.3094. Giả định rằng nhãn thật nằm trong ý kiến của các mô hình là sai. Bản mô phỏng sau tính riêng từng nhãn và dùng điểm thật làm ràng buộc.
+
+Bản sau cũng không đáng tin. Ngày 28/12 nhóm dùng mô phỏng ràng buộc bởi điểm thật để chọn bốn thay đổi, và cả bốn đều làm giảm điểm (lần 30 đến 33). Với Task 1, 40/42 chuỗi mô phỏng cho rằng nên hạ 13 bài đề chuỗi, trong khi điểm thật cho thấy mức 7 rút từ bài mẫu đã đúng. Vài điểm tổng không đủ để suy ra nhãn của từng nhóm bài.
 
 ### 6.4. Kiểu bài hệ thống còn sai
 
@@ -325,10 +362,13 @@ Trong bài mẫu, "edge case" không xuất hiện lần nào và "mảng/chuỗ
 | Đánh giá 27B trên bài mẫu | A100 SXM | 0.74 |
 | Các lượt 27B trên public | RTX PRO 6000 | 5.7 |
 | Mô hình 284B | B300 | 4.7 |
+| 27B viết phản hồi cho đề nhiều câu, 28/12 | RTX PRO 6000 | 0.8 |
+| 27B viết phản hồi cho bài lỗi biên dịch và theo nhãn, thử lời ngắn, 28/12 | RTX PRO 6000 | 1.8 |
+| Ablation prompt Task 2 bằng 27B, 29/12 | RTX PRO 6000 | 1.5 |
 | Chưa khớp được với lượt nào | | 0.3 |
-| **Tổng, theo số dư tài khoản** | | **khoảng 11.8** |
+| **Tổng, theo số dư tài khoản** | | **khoảng 15.9** |
 
-Các con số suy từ chênh lệch số dư tài khoản, không phải hóa đơn chi tiết. [CẦN ĐIỀN: chi phí các lượt chạy sau ngày 26/12, nếu có]
+Các con số suy từ chênh lệch số dư tài khoản, không phải hóa đơn chi tiết. [CẦN ĐIỀN: tài khoản còn có một máy A40 chạy từ tối 28/12 đến sáng 29/12, khoảng 5.4 USD, chưa rõ dùng cho việc gì.]
 
 Phần luật và harness chạy trên CPU, khoảng 9 phút cho 328 bài với 2 nhân. Phần này đạt 0.9174 ở Task 1, tức gần bằng bản tốt nhất. Phần mô hình 284B tốn khoảng 4.7 USD để thêm 0.003 QWK, nên không đáng dùng trong thực tế. Lời phản hồi của mô hình 27B là phần đáng chi tiền nhất.
 
@@ -354,7 +394,8 @@ bash run_private.sh <thư mục dữ liệu> <tên>   # đề mới
 - Code sinh viên chỉ chạy trong container cách ly (`run_docker.sh`).
 - Seed 42 cho harness, huấn luyện và vLLM; seed theo mã bài cho từng lần lấy mẫu.
 - `src/validate.py` kiểm định dạng trước khi nộp. `tests/` có 14 kiểm thử.
-- Với tín hiệu và đầu ra mô hình đã lưu, `run_best.sh` cho dự đoán trùng 328/328 bài với file đã nộp ở cả ba task. Khi sinh lại bằng GPU, kết quả có thể lệch nhẹ. [CẦN LÀM: chạy lại toàn bộ từ đầu trên máy sạch]
+- Với tín hiệu và đầu ra mô hình đã lưu, `run_best.sh` cho dự đoán trùng 328/328 bài với file đã nộp ở cả ba task. Khi sinh lại bằng GPU, kết quả có thể lệch nhẹ.
+- Chạy lại harness từ đầu trong container ngày 28/12: 32 bài mẫu cho dự đoán giống hệt. Trên 328 bài public, 2 bài lệch ở Task 1 và 5 bài lệch ở Task 2 và Task 3, vì code sinh viên có hành vi không xác định (ví dụ đọc biến chưa khởi tạo) nên mỗi lần chạy lỗi một kiểu. Vì vậy nhóm lưu file tín hiệu đã dùng để nộp. [CẦN LÀM: chạy lại phần GPU từ đầu]
 
 | Mô hình | Phiên bản |
 |---|---|

@@ -1,0 +1,2432 @@
+[
+ {
+  "sample_id": "Class03-Final-1-S01",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Thuật toán sai bản chất đề bài: yêu cầu nối một tiền tố của chuỗi đầu trước và một tiền tố của chuỗi cuối sau, nhưng code đang so sánh từng ký tự của hai chuỗi rồi xen kẽ, làm sai cấu trúc kết quả. Ngoài ra, điều kiện vòng lặp i <= ten.size() khiến chương trình truy cập vào vị trí ngoài giới hạn chuỗi khi chỉ số bằng độ dài.",
+  "n_valid": [
+   0,
+   2
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S02",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic"
+  ],
+  "feedback": "Em dùng `cin >> s` nên chỉ đọc được từ đầu tiên, dừng tại dấu cách. Hãy dùng hai biến string hoặc `getline` để nhận đủ dữ liệu. Ngoài ra, khởi tạo `res = s1 + s2` chưa đảm bảo đúng cho việc tìm chuỗi nhỏ nhất, em nên khởi tạo bằng tổ hợp đầu tiên hợp lệ rồi mới so sánh các trường hợp tiếp theo.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S03",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Em hiểu sai bản chất bài toán. Thay vì tìm ký tự nhỏ nhất trong từng phần tên/họ để cắt chuỗi, em dùng điều kiện cứng dựa trên độ dài và luôn lấy ký tự đầu của họ. Logic xử lý chuỗi này không đảm bảo kết quả alphabetically earliest.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S04",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S08",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Bài nộp sai cả khâu đọc dữ liệu lẫn thuật toán. Đề cho 1 dòng chứa 2 tên cách nhau dấu cách, nhưng em dùng 2 lần getline khiến biến nhận sai giá trị. Các vòng lặp hiện tại chỉ gán đè ký tự thay vì duyệt tìm tiền tố (prefix) có thứ tự từ điển nhỏ nhất. Hãy tách đúng 2 chuỗi từ dòng đầu vào, sau đó thử duyệt từng độ dài prefix hợp lệ của cả hai, so sánh kết quả nối để tìm ra chuỗi alphabet nhỏ nhất. Chạy tay ví dụ 'harry potter' để thấy tại sao 'hap' lại đúng và điều chỉnh điều kiện dừng vòng lặp cùng cách so sánh chuỗi.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S09",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Em gọi strlen trước khi nhập nên n nhận giá trị rác. Cú pháp 'a[i]' đang so sánh ký tự đơn chứ không phải phần tử mảng. Về thuật toán, thay vì dùng hai vòng lặp lồng nhau, em hãy nhớ quy tắc: login sớm nhất luôn bắt đầu bằng ký tự đầu của tên và ký tự đầu của họ. Em chỉ cần xét các ký tự tiếp theo của tên, nếu nào nhỏ hơn ký tự đầu của họ thì mới ghép vào giữa. Hãy chạy tay lại với ví dụ để thấy quy luật này.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S10",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Lỗi nằm ở vòng lặp xử lý chuỗi: code không tách đúng tên đầu và tên cuối từ dòng nhập, không xây dựng được các tiền tố (prefix) hợp lệ của từng tên, và điều kiện so sánh `b >= tmp` không đúng bản chất so sánh từ điển. Nguyên nhân là logic xử lý chuỗi và cách tìm giá trị nhỏ nhất bị sai lệch so với yêu cầu đề bài.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S11",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S12",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp while và cách cập nhật chỉ số bị sai, khiến việc so sánh ký tự giữa hai chuỗi không chính xác và dừng lặp sai vị trí. Nguyên nhân do điều kiện lặp và cập nhật biến chỉ số chưa phù hợp với yêu cầu duyệt song song hai chuỗi.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S14",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S15",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Lỗi nằm ở vòng lặp duyệt ký tự: code xử lý toàn bộ dòng nhập liệu như một chuỗi liên tục thay vì tách riêng tên và họ. Nguyên nhân là thiếu logic tách chuỗi, không tạo các tiền tố của từng phần và không có cơ chế so sánh thứ tự từ điển để chọn kết quả nhỏ nhất, dẫn đến chuỗi ghép sai cấu trúc.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S16",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Hàm tienTo tìm tiền tố chưa đúng thuật toán, việc so sánh và duyệt ký tự không đảm bảo tìm được tiền tố nhỏ nhất theo thứ tự từ điển, dẫn đến kết quả ghép sai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S17",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S20",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Hàm genUsername so sánh sai cặp ký tự (so với nhau thay vì so với ký tự đầu của họ), dẫn đến thuật toán xây dựng chuỗi kết quả không đúng yêu cầu. Phần nhập/xuất cũng in thêm thông báo không cần thiết, vi phạm định dạng đề.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S21",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S22",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S23",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "Lỗi ở vòng lặp xác định tiền tố họ. So sánh trực tiếp ký tự của họ với ten[0] là sai logic, khiến biến end nhận giá trị âm khi ký tự đầu tiên của họ đã lớn hơn, dẫn đến in ra thiếu phần họ. Đồng thời, chỉ ghép ten[0] thay vì tìm ký tự nhỏ nhất của tên cũng vi phạm yêu cầu tìm login sớm nhất theo bảng chữ cái.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S24",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Cách tiếp cận tìm tiền tố nhỏ nhất cho từng tên rồi ghép lại là sai thuật toán, vì chuỗi ghép nhỏ nhất không nhất thiết tạo từ hai tiền tố nhỏ nhất. Hàm Compare so sánh chuỗi cũng bị sai logic khi xử lý trường hợp tiền tố.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S25",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S26",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "Lỗi ở hàm main() trống rỗng. Nguyên nhân: sinh viên chưa viết bất kỳ đoạn code nào để đọc đầu vào, xử lý chuỗi hay in kết quả.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S29",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "Vòng lặp duyệt chuỗi và điều kiện so sánh/dừng không đúng yêu cầu bài toán. Logic xác định tiền tố nhỏ nhất bị sai, dẫn đến kết quả in ra không chính xác (thừa ký tự hoặc ghép sai vị trí).",
+  "n_valid": [
+   0,
+   2
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S30",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi",
+   "Lỗi hàm"
+  ],
+  "feedback": "Hàm getToken điều kiện vòng lặp vô lý, không tách được từ. Mảng name bị truy cập ngoài giới hạn do vòng lặp chạy quá số phần tử. Logic chọn tiền tố sai đề bài (cần tìm login nhỏ nhất theo từ điển, code lại so sánh ký tự liền kề). In thêm dòng yêu cầu nhập liệu làm sai định dạng output.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S31",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S32",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic"
+  ],
+  "feedback": "Lỗi nằm ở toàn bộ chương trình: em đang giải bài ma trận ma thuật và dùng đọc/ghi file thay vì nhập/xuất chuẩn. Nguyên nhân là nhầm lẫn đề bài, dẫn đến thuật toán và cách xử lý dữ liệu hoàn toàn sai lệch so với yêu cầu.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S33",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp duyệt chuỗi bị sai. Em đang so sánh và xử lý trực tiếp trên toàn bộ chuỗi nhập vào thay vì tách riêng hai họ tên để tìm tiền tố nhỏ nhất của từng phần. Điều kiện so sánh và cách dừng vòng lặp không phù hợp với yêu cầu bài toán.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S35",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Lỗi nằm ở phần tách chuỗi và thiếu bước xử lý chính. Vòng lặp tách họ bị khai báo biến lặp sai (chưa khởi tạo giá trị), mảng ký tự không được đóng đúng (thiếu '\\0'). Code không thực hiện việc tạo các cặp tiền tố, so sánh thứ tự alphabet và in kết quả ra màn hình.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S36",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S37",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S38",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S39",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S40",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S41",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S42",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S43",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S44",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S45",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp sinh tổ hợp khởi tạo từ 0 khiến chương trình tạo ra prefix rỗng, vi phạm yêu cầu đề bài. Đồng thời, vòng lặp sắp xếp dùng độ dài chuỗi làm cận thay vì số lượng phần tử thực tế đã sinh, dẫn đến so sánh sai và truy cập vượt vùng nhớ. Em hãy chạy tay ví dụ 'harry potter' để quan sát cách các chỉ số này ảnh hưởng đến danh sách lưu trữ, sau đó hiệu chỉnh giá trị khởi tạo và cận lặp cho khớp với số phần tử thực tế.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S46",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S47",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S48",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S49",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S50",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp while tách chuỗi thiếu cập nhật biến đếm, gây lặp vô tận. Bên cạnh đó, biến tích lũy tiền tố chưa được reset ở mỗi vòng lặp ngoài khiến kết quả sai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S51",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Lỗi ở điều kiện dừng vòng lặp for, khiến chương trình bỏ qua ký tự cuối cùng của tên đầu tiên, dẫn đến kết quả ghép không đúng yêu cầu so sánh từ điển.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S52",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S53",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S54",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S55",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S56",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S57",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S58",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp xác định độ dài tiền tố của họ bị sai điều kiện so sánh và dừng, dẫn đến không tìm được chuỗi ghép nhỏ nhất theo thứ tự từ điển.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S59",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S60",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Lỗi ở vòng lặp while: điều kiện dừng và cách cập nhật biến chỉ số không đảm bảo thoát vòng lặp trong mọi trường hợp, dẫn đến lặp vô tận. Logic ghép tiền tố cũng chưa đúng với yêu cầu bài.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S61",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S62",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Hàm createAbbreviation chỉ lấy chữ cái đầu của mỗi từ, không thực hiện việc xét các tiền tố (prefix) kết hợp theo yêu cầu đề bài. Do đó kết quả trả về không phải login nhỏ nhất theo thứ tự bảng chữ cái.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S63",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S64",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp tìm tiền tố họ bị sai điều kiện dừng và phép so sánh. Em đang so sánh ký tự của họ với ký tự đầu tên thay vì tìm đúng ký tự nhỏ nhất trong từng chuỗi, dẫn đến kết quả ghép sai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S65",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S66",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S67",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S68",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp sinh prefix bắt đầu từ 0 nên tạo ra chuỗi rỗng, vi phạm điều kiện đề bài. Vòng lặp sắp xếp dùng sai cận trên (dùng độ dài tên thay vì số phần tử thực tế đã sinh), dẫn đến so sánh và hoán đổi sai vị trí. Gợi ý: Em hãy phân tích kỹ tính chất thứ tự từ điển – một prefix ngắn hơn luôn đứng trước prefix dài hơn nếu cùng bắt đầu bằng ký tự giống nhau. Từ đó, em có thể rút gọn cách tiếp cận thay vì sinh toàn bộ rồi sắp xếp.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S69",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S70",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S71",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Lỗi nằm ở vòng lặp for bên trong (biến j khởi tạo từ 0). Điều này khiến preLast có thể nhận giá trị chuỗi rỗng, vi phạm yêu cầu đề bài quy định tiền tố phải khác rỗng, dẫn đến việc so sánh và chọn kết quả sai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S72",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S73",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S03",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S04",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S10",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S11",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Cách tính lũy thừa bằng ba vòng lặp lồng nhau bị sai thuật toán, nó nhân lẫn tất cả các chữ số thay vì nâng từng chữ số lên lũy thừa m. Ngoài ra, vòng tính tổng cuối cùng lại cộng mảng arr (chữ số gốc) thay vì kết quả lũy thừa. Em hãy viết lại phần tính lũy thừa cho từng chữ số riêng biệt, tính xong lũy thừa nào thì cộng ngay vào biến sum, không cần dùng mảng phụ.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S14",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S15",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi hàm"
+  ],
+  "feedback": "Hàm Ammstrong thiếu return ở nhánh chính, vòng lặp for điều kiện dừng sai (i < n thay vì temp > 0), chưa tính tổng lũy thừa và biến d chưa được gán. Em hãy tách thành 2 bước: dùng while đếm số chữ số d trước, sau đó dùng vòng lặp khác tính tổng các chữ số lũy thừa bậc d. Nhớ khởi tạo sum = 0 và return đúng giá trị bool.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S17",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Em có vài lỗi cơ bản: biến d trong hàm dem chưa khởi tạo; hàm tong dùng cin >> n làm ghi đè tham số truyền vào; vòng lặp tính lũy thừa sai (a *= a liên tục sẽ sai kết quả) và việc gọi dem(n) trong khi n đang giảm sẽ cho số mũ thay đổi. Gợi ý: khởi tạo đúng biến đếm, lưu số chữ số gốc vào biến riêng trước khi tách số, và dùng một biến khác để tích lũy lũy thừa thay vì sửa trực tiếp chữ số a.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S20",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S21",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp tính lũy thừa bị sai: biến đếm j và biến tích không được reset cho mỗi chữ số, điều kiện lặp khiến số lần nhân thiếu 1. Em hãy xem lại cách khởi tạo lại biến trong mỗi vòng lặp con và điều kiện dừng để tính đúng lũy thừa bậc n.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S23",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S25",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S26",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S29",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S35",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S36",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi hard-code"
+  ],
+  "feedback": "Bài hard-code giá trị n thay vì dùng cin. Vòng lặp tính tổng sai cách tách chữ số và chưa thực hiện lũy thừa theo số chữ số đã đếm. Em hãy dùng % 10 và / 10 để tách từng chữ số, kết hợp vòng lặp con để tính lũy thừa, cuối cùng so sánh tổng với n gốc để in True/False.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S38",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp đầu tiên lặp vô hạn do biến điều khiển d không được cập nhật (em đang chia n cho 10). Hãy sửa biến điều khiển cho đúng và lưu giá trị ban đầu của n vào biến khác để so sánh sau này. Ngoài ra, công thức tính tổng bị sai (chỉ bình phương thay vì lũy thừa bậc count), em cần bổ sung logic tính lũy thừa đúng với số chữ số đã đếm được.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S39",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S40",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S41",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S43",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S45",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S46",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S47",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S48",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S49",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S50",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S51",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S52",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S53",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Hàm arms có 3 lỗi chính: (1) demso(n) gọi trong vòng lặp trong khi n đang giảm dần, khiến số mũ d thay đổi sai. Hãy tính số chữ số một lần trước khi lặp. (2) Lệnh digit *= digit tính lũy thừa sai (bình phương liên tiếp thay vì nhân với cơ số gốc). Cần dùng biến trung gian để tích lũy. (3) Sau vòng while, n đã bằng 0 nên so sánh n == Sum luôn sai. Hãy lưu giá trị gốc của n vào biến khác để so sánh kết quả.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S54",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S55",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S56",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S58",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S60",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S61",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S62",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S63",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S64",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi vòng lặp",
+   "Lỗi hard-code"
+  ],
+  "feedback": "Vòng lặp đếm số chữ số bị lặp vô hạn do cập nhật sai biến điều khiển. Vòng tính lũy thừa dùng số mũ cố định thay vì số chữ số thực tế. Chuỗi in ra không khớp yêu cầu đề. Em hãy chạy tay lại bước cập nhật biến trong while, kiểm tra điều kiện dừng và đối chiếu lại chuỗi kết quả với đề bài.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S66",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S67",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S69",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S70",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Biến temp bị triệt tiêu sau vòng lặp đếm chữ số, khiến vòng lặp tính tổng không thực thi. Ngoài ra, biến mu cần được reset lại bằng 1 cho mỗi chữ số. Em hãy xem lại việc gán lại giá trị ban đầu cho biến tạm và vị trí khởi tạo biến tính lũy thừa.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S71",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S72",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S73",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S74",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S01",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S02",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Bài thiếu in số lượng phần tử duy nhất ra đầu tiên. Quan trọng hơn, em dùng giá trị phần tử arr[i] làm chỉ số cho checkArr, trong khi đề bài cho giá trị có thể âm hoặc lên đến 10^9, gây lỗi truy xuất ngoài biên mảng. Em cần thay đổi cách kiểm tra trùng lặp (ví dụ so sánh với các phần tử đã giữ lại) và đảm bảo in đúng định dạng 2 dòng kết quả.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S03",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi mảng/chuỗi",
+   "Lỗi edge case"
+  ],
+  "feedback": "Em khai báo mảng cố định 100 phần tử nhưng đề bài cho phép n lên đến 10000. Khi đầu vào lớn, chương trình sẽ truy cập vượt quá vùng nhớ. Em cần điều chỉnh kích thước khai báo cho khớp với ràng buộc đề bài hoặc chuyển sang dùng mảng động.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S04",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S05",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Biến index bị tăng thêm lần nữa khi in kết quả (++) khiến vòng lặp in mảng chạy vượt quá số phần tử thực tế, in thừa giá trị rác. Hãy tách biệt biến đếm và chỉ số mảng, dùng giá trị index đúng để in số lượng và làm điều kiện dừng vòng lặp. Lưu ý thêm khai báo mảng cần đủ lớn theo ràng buộc đề bài.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S08",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi mảng/chuỗi",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Thuật toán chỉ so sánh phần tử kề nhau nên không loại được trùng lặp ở vị trí khác. Mảng khai báo N=100 nhỏ hơn ràng buộc đề bài, gây lỗi truy cập ngoài biên. Output cũng thiếu dòng in số lượng phần tử duy nhất. Gợi ý: Duyệt mảng, với mỗi phần tử kiểm tra xem nó đã tồn tại trong mảng kết quả chưa rồi mới thêm vào. Nhớ đúng định dạng đầu ra và khởi tạo biến đếm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S10",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi vòng lặp",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Thuật toán so sánh phần tử liền kề chỉ đúng khi mảng đã sắp xếp, không phù hợp yêu cầu giữ nguyên thứ tự xuất hiện lần đầu. Việc sửa đổi trực tiếp biến điều khiển vòng lặp (j--, tmp--) làm sai lệch chỉ số và dễ gây lỗi duyệt. Em hãy thử duyệt từng phần tử, kiểm tra xem nó đã xuất hiện ở các vị trí trước đó chưa; nếu chưa thì giữ lại. Đừng quên in số lượng phần tử duy nhất ra đầu tiên và khai báo mảng đủ lớn theo ràng buộc đề bài.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S11",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S12",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S14",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Code của em chỉ kiểm tra và loại bỏ các phần tử trùng lặp liền kề (so sánh arr[i] với arr[i+1]), trong khi đề yêu cầu loại bỏ mọi trùng lặp dù ở vị trí nào và giữ lại lần xuất hiện đầu tiên. Em hãy sửa thuật toán để khi xét một phần tử, so sánh nó với tất cả các phần tử đã được giữ lại trước đó. Lưu ý thêm: MAX = 100 không đủ cho ràng buộc n <= 10000, em cần tăng kích thước mảng hoặc dùng vector.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S15",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "Chương trình chỉ dừng lại ở bước nhập liệu, thiếu hoàn toàn phần xử lý mảng để loại bỏ phần tử trùng lặp và phần xuất kết quả ra màn hình.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S16",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S17",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S20",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi thuật toán",
+   "Lỗi hard-code"
+  ],
+  "feedback": "Hard-code mảng thay vì đọc input, output thừa chữ và thiếu in số lượng phần tử. std::set tự động sắp xếp, làm mất thứ tự ban đầu của mảng. Hãy đọc đúng dữ liệu từ bàn phím, dùng cách kiểm tra trùng lặp nhưng vẫn giữ nguyên thứ tự xuất hiện, và in đúng định dạng đề yêu cầu.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S21",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S22",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi mảng/chuỗi",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Em dùng giá trị phần tử làm chỉ số mảng, gây lỗi truy cập ngoài vùng nhớ khi số âm hoặc lớn hơn kích thước mảng. Thuật toán này không giữ được thứ tự xuất hiện đầu tiên và thiếu in số lượng phần tử duy nhất. Hãy duyệt mảng gốc, kiểm tra từng phần tử xem đã có trong mảng kết quả chưa rồi mới thêm vào. Chạy tay ví dụ để xem lại cách kiểm tra trùng lặp và chỉ số.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S23",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S24",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S25",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S26",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S28",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Lỗi chính nằm ở vòng lặp lồng nhau kiểm tra trùng lặp: việc gán temp = a[j+1] gây truy cập ngoài biên và làm sai lệch điều kiện dừng. Logic flag không đảm bảo bỏ qua đúng các phần tử đã xuất hiện. Ngoài ra, đề yêu cầu xuất số lượng phần tử khác nhau trước, và khai báo mảng kích thước 100 sẽ bị tràn khi n > 100. Gợi ý: Dùng một mảng riêng để lưu kết quả cùng biến đếm số phần tử khác nhau. Với mỗi phần tử của mảng gốc, chỉ duyệt qua mảng kết quả hiện tại để kiểm tra trùng; nếu chưa có thì thêm vào và tăng biến đếm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S29",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Bài có nhiều vấn đề: (1) Sai định dạng xuất: em in số lượng ngay khi nhập liệu, trong khi đề yêu cầu in sau khi xử lý xong. (2) Hàm `UniqueElements` chưa được gọi trong `main`, nên mảng không được xử lý. (3) Thuật toán dùng sắp xếp làm mất thứ tự ban đầu, vi phạm yêu cầu giữ nguyên phần tử xuất hiện đầu tiên. (4) Logic kiểm tra trùng lặp trong `UniqueElements` chưa thực hiện thao tác xóa/dịch chuyển mảng và cập nhật lại `n`. Em hãy xem lại thứ tự gọi hàm, tránh dùng sắp xếp nếu cần bảo toàn thứ tự, và bổ sung thao tác gán/dịch chuyển phần tử khi phát hiện trùng lặp.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S31",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S33",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S35",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp xuất mảng kết quả khởi tạo chỉ số từ 1 thay vì 0, khiến phần tử đầu tiên bị bỏ qua. Em hãy rà soát lại giá trị khởi tạo và chỉ số của vòng lặp in kết quả.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S36",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi mảng/chuỗi",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Hàm remove sai thuật toán: chỉ so sánh phần tử liền kề nên bỏ sót phần tử trùng ở vị trí khác. Vòng lặp lồng nhau khai báo lại biến i gây xung đột và in sai định dạng. Mảng khai báo tĩnh 100 phần tử không đủ cho n <= 10000. Em hãy tách riêng bước kiểm tra trùng lặp (so sánh với các phần tử đã giữ lại) và bước in ra. Nhớ khai báo mảng đủ kích thước hoặc dùng vector.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S37",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi mảng/chuỗi",
+   "Lỗi edge case"
+  ],
+  "feedback": "Em dùng mảng boolean `f` để đánh dấu phần tử đã xuất hiện, nhưng lại dùng chính giá trị `a[i]` làm chỉ số mảng. Đề bài cho $a_i$ có thể nhận giá trị âm và lên tới $10^9$, điều này sẽ gây lỗi truy cập ngoài vùng nhớ (out of bounds) và sai kết quả với dữ liệu lớn. Em hãy xem xét lại cách đánh dấu trạng thái đã gặp sao cho không phụ thuộc trực tiếp vào giá trị phần tử làm chỉ số, hoặc cân nhắc dùng phương pháp/cấu trúc khác phù hợp với phạm vi giá trị đề bài cho.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S38",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S39",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S40",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S41",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S42",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S43",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S44",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S45",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S46",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S47",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S48",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi vòng lặp",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Em chỉ so sánh phần tử liền kề arr[i] == arr[i+1], cách này chỉ phát hiện trùng lặp liên tiếp chứ không đúng yêu cầu đề. Để giữ lại lần xuất hiện đầu tiên, em cần thêm một vòng lặp con kiểm tra xem arr[i] đã xuất hiện ở các vị trí trước đó (0 đến i-1) chưa. Nếu chưa thấy thì mới lưu vào mảng kết quả. Đồng thời, hãy điều chỉnh giới hạn vòng lặp ngoài để tránh truy cập arr[i+1] khi i = n-1.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S49",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S50",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S51",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi mảng/chuỗi",
+   "Lỗi hàm",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Hàm remove sai thuật toán (chỉ so sánh phần tử liền kề, thay đổi giá trị mảng và giảm n sai cách). Truyền tham trị cho n khiến main không cập nhật kích thước. Mảng cố định 100 phần tử vi phạm ràng buộc n <= 10000.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S52",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S53",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S54",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Mảng khai báo chỉ 100 phần tử nhưng đề cho n đến 10000, dễ gây tràn vùng nhớ. Vòng lặp dịch chuyển phần tử có điều kiện dừng dùng sai biến (j < n thay vì kiểm tra v) và việc sửa đổi j, n bên trong làm chỉ số bị lệch, dẫn đến truy xuất sai hoặc lặp vô hạn. Em hãy chạy tay với mảng nhỏ để xem lại cách cập nhật chỉ số và điều kiện dừng khi xóa phần tử.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S55",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Hàm xuat chưa triển khai đúng thuật toán loại bỏ trùng. Việc chỉ so sánh phần tử liền kề a[i] == a[i+1] không đúng yêu cầu và gây lỗi truy xuất mảng vượt giới hạn. Biến đếm dem khởi tạo cứng là 1 và không cập nhật, dẫn đến kết quả in sai. Hàm nhap cũng đọc lại n gây thừa dữ liệu và vòng lặp đọc mảng vượt chỉ số.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S56",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S57",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Sắp xếp mảng làm mất yêu cầu giữ nguyên thứ tự phần tử xuất hiện đầu tiên. Vòng lặp loại bỏ trùng lặp bị sai chỉ số điều khiển và truy cập vượt biên mảng. Gợi ý: Không cần sắp xếp. Duyệt mảng gốc, với mỗi phần tử kiểm tra xem đã được giữ lại chưa, nếu chưa thì thêm vào danh sách kết quả.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S58",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S59",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S60",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Sai thuật toán xử lý mảng. Vòng lặp lồng nhau chỉ đếm số cặp trùng, không xác định được phần tử duy nhất, dẫn đến biến count sai. Điều kiện count == n không đúng bản chất bài toán. Vòng in cuối chỉ in 1 giá trị rồi break, thiếu in số lượng phần tử và mảng kết quả. Gợi ý: Duyệt mảng từ đầu, với mỗi phần tử kiểm tra xem nó đã xuất hiện ở các vị trí trước đó chưa. Nếu chưa thì đưa vào mảng kết quả. Sau đó in kích thước mảng kết quả và các phần tử. Nhớ khai báo mảng đủ lớn theo đề.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S61",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Điều kiện `x != 0` khiến số 0 bị lưu trùng lặp. Ngoài ra, vòng lặp lồng nhau độ phức tạp $O(n^2)$ sẽ bị TLE khi dữ liệu lớn. Em hãy loại bỏ điều kiện thừa và cân nhắc dùng `std::set` hoặc `std::unordered_set` để kiểm tra trùng nhanh hơn, đảm bảo xử lý đúng mọi bộ test.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S62",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Lỗi nằm ở vòng lặp lồng nhau kiểm tra phần tử trùng: chỉ số j khởi tạo sai, điều kiện so sánh khiến phần tử được in lặp lại nhiều lần thay vì lọc đúng phần tử đầu tiên. Chưa in ra số lượng phần tử duy nhất theo yêu cầu đề.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S63",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Cách dùng mảng tần suất frequency[number] không phù hợp vì giá trị phần tử có thể âm hoặc lên đến 10^9, gây lỗi truy cập chỉ số mảng ngoài vùng. Hơn nữa, vòng lặp duyệt từ 0 đến MAX làm kết quả bị sắp xếp tăng dần, không giữ được thứ tự xuất hiện đầu tiên như đề yêu cầu. Việc in j-1 cũng làm sai số lượng phần tử duy nhất. Gợi ý: Em nên thử kiểm tra từng phần tử mới xem đã tồn tại trong danh sách kết quả chưa, hoặc chọn phương pháp duyệt phù hợp với khoảng giá trị lớn. Hãy chạy tay ví dụ đầu tiên để đối chiếu thứ tự và cách đếm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S64",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S65",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "Vòng lặp kiểm tra trùng lặp bị sai cấu trúc khối lệnh. Câu lệnh break hiện tại nằm ngoài if nên vòng lặp chỉ chạy đúng một lần rồi thoát, không quét hết mảng b. Em hãy xem lại vị trí dấu ngoặc {} cho khối if và chạy tay từng bước với input ví dụ để nắm rõ luồng thực thi.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S66",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Output thiếu in số lượng phần tử duy nhất và thừa khoảng trắng cuối dòng. Mảng cnt khai báo quá lớn và không xử lý được số âm, sẽ gây lỗi truy cập ngoài vùng nhớ. Em hãy in đúng định dạng đề, và với khoảng giá trị lớn, tránh dùng mảng đánh dấu trực tiếp. Em thử dùng vòng lặp kiểm tra phần tử đã xuất hiện chưa hoặc dùng vector để lọc duplicate.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S67",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Em sai ở phần kiểm tra phần tử trùng lặp: vòng lặp con dùng biến j nhưng lại so sánh với b[i], dẫn đến so sánh sai chỉ số và ghi mảng b không đúng vị trí. Hãy nhớ kiểm tra xem a[i] đã xuất hiện trong b[0...count-1] chưa, nếu chưa thì mới gán vào b[count] và tăng count. Cuối cùng, vòng in mảng phải in đúng count phần tử thay vì n.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S68",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S69",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Mảng c chưa khởi tạo giá trị 0 nên việc c[i]++ sẽ thao tác trên giá trị rác, gây sai kết quả (thường lộ rõ ở test lớn). Em hãy khởi tạo mảng về 0 trước khi xử lý. Lưu ý thêm: biến tạm trong hàm Sort nên cùng kiểu long long với mảng, và kiểm tra lại định dạng in ra (thừa dấu cách ở cuối dòng).",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S70",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Bài sai do nhiều lỗi: (1) Mảng tĩnh kích thước 100 nhưng đề cho n ≤ 10000 gây tràn vùng nhớ. (2) Sắp xếp mảng làm mất thứ tự gốc, vi phạm yêu cầu giữ phần tử xuất hiện đầu tiên. (3) Vòng lặp kiểm tra trùng truy cập a[i+1] khi i=n-1 gây lỗi biên, và không dùng biến đếm riêng cho mảng kết quả. (4) return 0; nằm trong vòng lặp in khiến chương trình thoát ngay sau lần lặp đầu. Gợi ý: Giữ nguyên thứ tự mảng đầu vào, dùng vòng lặp kép để kiểm tra phần tử đã xuất hiện chưa. Em chạy tay lại ví dụ đề bài, chú ý điều kiện dừng vòng lặp, chỉ số truy cập mảng, và đặt return 0; đúng vị trí sau khi in xong.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S71",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S72",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S73",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S01",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S08",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S10",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S15",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S16",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S17",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S20",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S24",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S25",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S26",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S29",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S31",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S33",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S35",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S36",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S37",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S38",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S41",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S42",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S43",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S45",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S46",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S01",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S02",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S03",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S04",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S08",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S10",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S11",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S12",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S14",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S15",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S16",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S17",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S20",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S21",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S22",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S23",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S24",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S25",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S26",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S29",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S31",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S33",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S35",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S36",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S37",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S38",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S39",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S40",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S41",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S42",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S43",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S01",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S02",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S03",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S04",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S08",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S10",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S11",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S12",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S14",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S15",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S16",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S17",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S20",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S21",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S22",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S23",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S24",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S25",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S26",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S29",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S31",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S33",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S35",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S36",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S37",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S38",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S39",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S40",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S41",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S42",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S43",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S44",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S45",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S46",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S47",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S48",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S49",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S50",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ }
+]

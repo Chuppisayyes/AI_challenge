@@ -1,0 +1,3350 @@
+[
+ {
+  "sample_id": "EX01-S101",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 449,
+   "P2": 65,
+   "P3": -1,
+   "P4": 171
+  },
+  "crash": {
+   "p1main": "segfault",
+   "p1alt": "segfault",
+   "p4": "std::bad_alloc"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_alt": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_preset": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P2": {
+    "st": "ok",
+    "ok": true,
+    "part": 1.0,
+    "empty": false
+   },
+   "P3": {
+    "st": "undef",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "ok",
+    "ok": false,
+    "part": 0.2
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S102",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 211,
+   "P2": 67,
+   "P3": 183,
+   "P4": 212
+  },
+  "crash": {
+   "p4": "segfault"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P1_alt": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P1_preset": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P2": {
+    "st": "ok",
+    "ok": false,
+    "part": 0.0,
+    "empty": true
+   },
+   "P3": {
+    "st": "ok",
+    "ok": true,
+    "part": 0
+   },
+   "P4": {
+    "st": "ok",
+    "ok": false,
+    "part": 0.8
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S103",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": false,
+  "compile_err": [
+   "dòng 5: fatal error: 50-best-european-generals-cleaned-first-20.csv: No such file or directory"
+  ],
+  "compile": false,
+  "body": {
+   "P1": 187,
+   "P2": -1,
+   "P3": -1,
+   "P4": -1
+  }
+ },
+ {
+  "sample_id": "EX01-S104",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 785,
+   "P2": 138,
+   "P3": 138,
+   "P4": 279
+  },
+  "crash": {},
+  "probs": {
+   "P1_main": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P1_alt": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P1_preset": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P2": {
+    "st": "ok",
+    "ok": true,
+    "part": 1.0,
+    "empty": false
+   },
+   "P3": {
+    "st": "ok",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "ok",
+    "ok": true,
+    "part": 1.0
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S105",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 853,
+   "P2": 254,
+   "P3": -1,
+   "P4": -1
+  },
+  "crash": {
+   "p1main": "segfault",
+   "p1alt": "segfault",
+   "p1preset": "segfault",
+   "p2": "segfault"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_alt": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_preset": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P2": {
+    "st": "re",
+    "ok": false,
+    "part": 0.0,
+    "empty": true
+   },
+   "P3": {
+    "st": "undef",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "undef",
+    "ok": false,
+    "part": 0.0
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S106",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 587,
+   "P2": 328,
+   "P3": 251,
+   "P4": 193
+  },
+  "crash": {
+   "p2": "segfault",
+   "p4": "segfault"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 0.0
+   },
+   "P1_alt": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 0.0
+   },
+   "P1_preset": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 0.0
+   },
+   "P2": {
+    "st": "re",
+    "ok": false,
+    "part": 0.0,
+    "empty": true
+   },
+   "P3": {
+    "st": "tle",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "ok",
+    "ok": false,
+    "part": 0.8
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S107",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 637,
+   "P2": 63,
+   "P3": 153,
+   "P4": 339
+  },
+  "crash": {
+   "p1main": "stoi",
+   "p1alt": "stoi",
+   "p1preset": "stoi"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_alt": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_preset": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P2": {
+    "st": "ok",
+    "ok": true,
+    "part": 1.0,
+    "empty": false
+   },
+   "P3": {
+    "st": "tle",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "ok",
+    "ok": false,
+    "part": 0.8
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S108",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 1436,
+   "P2": 785,
+   "P3": -1,
+   "P4": -1
+  },
+  "crash": {
+   "p1main": "segfault",
+   "p1alt": "segfault",
+   "p1preset": "segfault"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_alt": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_preset": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P2": {
+    "st": "ok",
+    "ok": true,
+    "part": 1.0,
+    "empty": false
+   },
+   "P3": {
+    "st": "undef",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "undef",
+    "ok": false,
+    "part": 0.0
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S109",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": false,
+  "compile_err": [
+   "dòng 90: error: return-statement with no value, in function returning ‘Node*’ [-fpermissive]"
+  ],
+  "compile": false,
+  "body": {
+   "P1": 737,
+   "P2": 157,
+   "P3": -1,
+   "P4": -1
+  }
+ },
+ {
+  "sample_id": "EX01-S110",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 1331,
+   "P2": 321,
+   "P3": -1,
+   "P4": 278
+  },
+  "crash": {
+   "p1main": "std::bad_alloc",
+   "p1alt": "std::bad_alloc",
+   "p1preset": "segfault",
+   "p4": "segfault"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_alt": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_preset": {
+    "st": "re",
+    "n_ok": true,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P2": {
+    "st": "ok",
+    "ok": true,
+    "part": 1.0,
+    "empty": false
+   },
+   "P3": {
+    "st": "undef",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "re",
+    "ok": false,
+    "part": 0.0
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S111",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": false,
+  "compile_err": [
+   "dòng 51: error: expected primary-expression before ‘)’ token",
+   "dòng 53: error: no match for ‘operator==’ (operand types are ‘std::string’ {aka ‘std::__cxx11::basic_string<char>’} and ‘int’)",
+   "dòng 449: note: candidate: ‘bool std::operator==(const error_code&, const error_code&)’"
+  ],
+  "compile": false,
+  "body": {
+   "P1": 900,
+   "P2": -1,
+   "P3": -1,
+   "P4": -1
+  }
+ },
+ {
+  "sample_id": "EX01-S112",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 773,
+   "P2": 159,
+   "P3": 893,
+   "P4": 82
+  },
+  "crash": {
+   "p1main": "segfault",
+   "p1alt": "segfault",
+   "p1preset": "segfault"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_alt": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_preset": {
+    "st": "re",
+    "n_ok": true,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P2": {
+    "st": "ok",
+    "ok": false,
+    "part": 0.0,
+    "empty": true
+   },
+   "P3": {
+    "st": "tle",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "ok",
+    "ok": false,
+    "part": 0.2
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S113",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 498,
+   "P2": -1,
+   "P3": -1,
+   "P4": -1
+  },
+  "crash": {
+   "p1main": "stof",
+   "p1alt": "stof",
+   "p1preset": "stof"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_alt": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_preset": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P2": {
+    "st": "undef",
+    "ok": false,
+    "part": 0.0,
+    "empty": true
+   },
+   "P3": {
+    "st": "undef",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "undef",
+    "ok": false,
+    "part": 0.0
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S114",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 842,
+   "P2": -1,
+   "P3": -1,
+   "P4": -1
+  },
+  "crash": {
+   "p1main": "stoi",
+   "p1alt": "stoi",
+   "p1preset": "stoi"
+  },
+  "probs": {
+   "P1_main": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_alt": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P1_preset": {
+    "st": "re",
+    "n_ok": false,
+    "match": 0.0,
+    "name": 0.0,
+    "battles": 0.0
+   },
+   "P2": {
+    "st": "undef",
+    "ok": false,
+    "part": 0.0,
+    "empty": true
+   },
+   "P3": {
+    "st": "undef",
+    "ok": false,
+    "part": 0
+   },
+   "P4": {
+    "st": "undef",
+    "ok": false,
+    "part": 0.0
+   }
+  }
+ },
+ {
+  "sample_id": "EX01-S115",
+  "exam": "EX01",
+  "type": "multi_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "body": {
+   "P1": 166,
+   "P2": 79,
+   "P3": 165,
+   "P4": 218
+  },
+  "crash": {},
+  "probs": {
+   "P1_main": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P1_alt": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P1_preset": {
+    "st": "ok",
+    "n_ok": true,
+    "match": 1.0,
+    "name": 1.0,
+    "battles": 1.0
+   },
+   "P2": {
+    "st": "ok",
+    "ok": true,
+    "part": 1.0,
+    "empty": false
+   },
+   "P3": {
+    "st": "ok",
+    "ok": true,
+    "part": 0
+   },
+   "P4": {
+    "st": "ok",
+    "ok": true,
+    "part": 1.0
+   }
+  }
+ },
+ {
+  "sample_id": "EX02-S201",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "ok",
+    "1634",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "123",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "153",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "370",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "371",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "407",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "9474",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "8208",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "54748",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "548834",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "1741725",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "10",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "100",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "200",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "9475",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "1000",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "12345",
+    "False",
+    "False\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "1",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "5",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "9",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "24678050",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "146511208",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "472335975",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "912985153",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "1000000000",
+    "False",
+    "False\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "999999999",
+    "False",
+    "False\n"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S202",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "ok",
+    "1634",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "123",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "153",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "370",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "371",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "407",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "9474",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "8208",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "54748",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "548834",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "1741725",
+    "True",
+    "True\n"
+   ],
+   [
+    "core",
+    "ok",
+    "10",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "100",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "200",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "9475",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "1000",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "12345",
+    "False",
+    "False\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "1",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "5",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "9",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "24678050",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "146511208",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "472335975",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "912985153",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "1000000000",
+    "False",
+    "False\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "999999999",
+    "False",
+    "False\n"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S203",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": false,
+  "compile_err": [
+   "dòng 12: error: redeclaration of ‘int dem’",
+   "dòng 21: error: expected ‘;’ before ‘}’ token",
+   "dòng 25: error: ‘False’ was not declared in this scope"
+  ],
+  "lenient": false,
+  "compile": false
+ },
+ {
+  "sample_id": "EX02-S204",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "ok",
+    "1634",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "123",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "153",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "370",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "371",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "407",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "9474",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "8208",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "54748",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "548834",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "1741725",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "10",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "100",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "200",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "9475",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "1000",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "12345",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "1",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "wa",
+    "5",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "9",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "24678050",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "wa",
+    "146511208",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "472335975",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "912985153",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "1000000000",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "999999999",
+    "False",
+    "False"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S205",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "space",
+    "1634",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "123",
+    "False",
+    " False\n"
+   ],
+   [
+    "core",
+    "space",
+    "153",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "370",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "371",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "407",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "9474",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "8208",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "54748",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "548834",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "1741725",
+    "True",
+    " True\n"
+   ],
+   [
+    "core",
+    "space",
+    "10",
+    "False",
+    " False\n"
+   ],
+   [
+    "core",
+    "space",
+    "100",
+    "False",
+    " False\n"
+   ],
+   [
+    "core",
+    "space",
+    "200",
+    "False",
+    " False\n"
+   ],
+   [
+    "core",
+    "space",
+    "9475",
+    "False",
+    " False\n"
+   ],
+   [
+    "core",
+    "space",
+    "1000",
+    "False",
+    " False\n"
+   ],
+   [
+    "core",
+    "space",
+    "12345",
+    "False",
+    " False\n"
+   ],
+   [
+    "edge",
+    "space",
+    "1",
+    "True",
+    " True\n"
+   ],
+   [
+    "edge",
+    "space",
+    "5",
+    "True",
+    " True\n"
+   ],
+   [
+    "edge",
+    "space",
+    "9",
+    "True",
+    " True\n"
+   ],
+   [
+    "edge",
+    "space",
+    "24678050",
+    "True",
+    " True\n"
+   ],
+   [
+    "edge",
+    "space",
+    "146511208",
+    "True",
+    " True\n"
+   ],
+   [
+    "edge",
+    "space",
+    "472335975",
+    "True",
+    " True\n"
+   ],
+   [
+    "edge",
+    "space",
+    "912985153",
+    "True",
+    " True\n"
+   ],
+   [
+    "edge",
+    "space",
+    "1000000000",
+    "False",
+    " False\n"
+   ],
+   [
+    "edge",
+    "space",
+    "999999999",
+    "False",
+    " False\n"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S206",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "wa",
+    "1634",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "fmt",
+    "123",
+    "False",
+    "FALSE"
+   ],
+   [
+    "core",
+    "wa",
+    "153",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "wa",
+    "370",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "wa",
+    "371",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "wa",
+    "407",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "wa",
+    "9474",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "wa",
+    "8208",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "wa",
+    "54748",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "wa",
+    "548834",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "wa",
+    "1741725",
+    "True",
+    "FALSE"
+   ],
+   [
+    "core",
+    "fmt",
+    "10",
+    "False",
+    "FALSE"
+   ],
+   [
+    "core",
+    "fmt",
+    "100",
+    "False",
+    "FALSE"
+   ],
+   [
+    "core",
+    "fmt",
+    "200",
+    "False",
+    "FALSE"
+   ],
+   [
+    "core",
+    "fmt",
+    "9475",
+    "False",
+    "FALSE"
+   ],
+   [
+    "core",
+    "fmt",
+    "1000",
+    "False",
+    "FALSE"
+   ],
+   [
+    "core",
+    "fmt",
+    "12345",
+    "False",
+    "FALSE"
+   ],
+   [
+    "edge",
+    "wa",
+    "1",
+    "True",
+    "FALSE"
+   ],
+   [
+    "edge",
+    "wa",
+    "5",
+    "True",
+    "FALSE"
+   ],
+   [
+    "edge",
+    "wa",
+    "9",
+    "True",
+    "FALSE"
+   ],
+   [
+    "edge",
+    "wa",
+    "24678050",
+    "True",
+    "FALSE"
+   ],
+   [
+    "edge",
+    "wa",
+    "146511208",
+    "True",
+    "FALSE"
+   ],
+   [
+    "edge",
+    "wa",
+    "472335975",
+    "True",
+    "FALSE"
+   ],
+   [
+    "edge",
+    "wa",
+    "912985153",
+    "True",
+    "FALSE"
+   ],
+   [
+    "edge",
+    "fmt",
+    "1000000000",
+    "False",
+    "FALSE"
+   ],
+   [
+    "edge",
+    "fmt",
+    "999999999",
+    "False",
+    "FALSE"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S207",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "wa",
+    "1634",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "123",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "153",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "370",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "371",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "407",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "9474",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "8208",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "54748",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "548834",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "1741725",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "10",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "100",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "200",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "9475",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "1000",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "12345",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "1",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "5",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "9",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "wa",
+    "24678050",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "146511208",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "472335975",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "912985153",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "1000000000",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "999999999",
+    "False",
+    "False"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S208",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "ok",
+    "1634",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "123",
+    "False",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "153",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "370",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "371",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "407",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "9474",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "8208",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "54748",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "548834",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "1741725",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "10",
+    "False",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "100",
+    "False",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "200",
+    "False",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "9475",
+    "False",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "1000",
+    "False",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "12345",
+    "False",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "1",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "5",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "9",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "24678050",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "146511208",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "472335975",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "912985153",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "wa",
+    "1000000000",
+    "False",
+    "True"
+   ],
+   [
+    "edge",
+    "wa",
+    "999999999",
+    "False",
+    "True"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S209",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "uninit": true,
+  "tests": [
+   [
+    "core",
+    "wa",
+    "1634",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "123",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "153",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "370",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "371",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "407",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "9474",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "8208",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "54748",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "548834",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "1741725",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "10",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "100",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "200",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "9475",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "1000",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "12345",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "1",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "5",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "9",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "24678050",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "146511208",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "472335975",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "912985153",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "1000000000",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "999999999",
+    "False",
+    "False"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S210",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "tle",
+    "1634",
+    "True",
+    ""
+   ],
+   [
+    "core",
+    "tle",
+    "123",
+    "False",
+    ""
+   ],
+   [
+    "core",
+    "tle",
+    "153",
+    "True",
+    ""
+   ],
+   [
+    "core",
+    "tle",
+    "370",
+    "True",
+    ""
+   ],
+   [
+    "core",
+    "tle",
+    "371",
+    "True",
+    ""
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S211",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "prompt",
+    "1634",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "123",
+    "False",
+    "Input number: False\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "153",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "370",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "371",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "407",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "9474",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "8208",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "54748",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "548834",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "1741725",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "10",
+    "False",
+    "Input number: False\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "100",
+    "False",
+    "Input number: False\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "200",
+    "False",
+    "Input number: False\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "9475",
+    "False",
+    "Input number: False\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "1000",
+    "False",
+    "Input number: False\n"
+   ],
+   [
+    "core",
+    "prompt",
+    "12345",
+    "False",
+    "Input number: False\n"
+   ],
+   [
+    "edge",
+    "prompt",
+    "1",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "edge",
+    "prompt",
+    "5",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "edge",
+    "prompt",
+    "9",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "edge",
+    "prompt",
+    "24678050",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "edge",
+    "prompt",
+    "146511208",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "edge",
+    "prompt",
+    "472335975",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "edge",
+    "prompt",
+    "912985153",
+    "True",
+    "Input number: True\n"
+   ],
+   [
+    "edge",
+    "prompt",
+    "1000000000",
+    "False",
+    "Input number: False\n"
+   ],
+   [
+    "edge",
+    "prompt",
+    "999999999",
+    "False",
+    "Input number: False\n"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S212",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": false,
+  "compile_err": [
+   "dòng 25: error: ‘cnt’ was not declared in this scope; did you mean ‘int’?"
+  ],
+  "lenient": false,
+  "compile": false
+ },
+ {
+  "sample_id": "EX02-S213",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "wa",
+    "1634",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "123",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "wa",
+    "153",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "wa",
+    "370",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "wa",
+    "371",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "wa",
+    "407",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "wa",
+    "9474",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "wa",
+    "8208",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "wa",
+    "54748",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "wa",
+    "548834",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "wa",
+    "1741725",
+    "True",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "10",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "100",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "200",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "9475",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "1000",
+    "False",
+    "False\n"
+   ],
+   [
+    "core",
+    "ok",
+    "12345",
+    "False",
+    "False\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "1",
+    "True",
+    "True\n"
+   ],
+   [
+    "edge",
+    "wa",
+    "5",
+    "True",
+    "False\n"
+   ],
+   [
+    "edge",
+    "wa",
+    "9",
+    "True",
+    "False\n"
+   ],
+   [
+    "edge",
+    "wa",
+    "24678050",
+    "True",
+    "False\n"
+   ],
+   [
+    "edge",
+    "wa",
+    "146511208",
+    "True",
+    "False\n"
+   ],
+   [
+    "edge",
+    "wa",
+    "472335975",
+    "True",
+    "False\n"
+   ],
+   [
+    "edge",
+    "wa",
+    "912985153",
+    "True",
+    "False\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "1000000000",
+    "False",
+    "False\n"
+   ],
+   [
+    "edge",
+    "ok",
+    "999999999",
+    "False",
+    "False\n"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S214",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": true,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "ok",
+    "1634",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "ok",
+    "123",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "153",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "370",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "371",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "407",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "9474",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "8208",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "54748",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "548834",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "1741725",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "10",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "100",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "200",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "9475",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "1000",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "12345",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "1",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "wa",
+    "5",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "9",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "24678050",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "146511208",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "472335975",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "912985153",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "1000000000",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "999999999",
+    "False",
+    "False"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S215",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "wa",
+    "1634",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "123",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "153",
+    "True",
+    "True"
+   ],
+   [
+    "core",
+    "wa",
+    "370",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "371",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "407",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "9474",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "8208",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "54748",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "548834",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "wa",
+    "1741725",
+    "True",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "10",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "100",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "200",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "9475",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "1000",
+    "False",
+    "False"
+   ],
+   [
+    "core",
+    "ok",
+    "12345",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "1",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "5",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "ok",
+    "9",
+    "True",
+    "True"
+   ],
+   [
+    "edge",
+    "wa",
+    "24678050",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "146511208",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "472335975",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "wa",
+    "912985153",
+    "True",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "1000000000",
+    "False",
+    "False"
+   ],
+   [
+    "edge",
+    "ok",
+    "999999999",
+    "False",
+    "False"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S216",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": true,
+  "compile_err": [],
+  "compile": true,
+  "tests": [
+   [
+    "core",
+    "wa",
+    "1634",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "prompt",
+    "123",
+    "False",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "wa",
+    "153",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "wa",
+    "370",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "wa",
+    "371",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "wa",
+    "407",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "wa",
+    "9474",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "wa",
+    "8208",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "wa",
+    "54748",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "wa",
+    "548834",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "wa",
+    "1741725",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "prompt",
+    "10",
+    "False",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "prompt",
+    "100",
+    "False",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "prompt",
+    "200",
+    "False",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "prompt",
+    "9475",
+    "False",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "prompt",
+    "1000",
+    "False",
+    "Input n: False"
+   ],
+   [
+    "core",
+    "prompt",
+    "12345",
+    "False",
+    "Input n: False"
+   ],
+   [
+    "edge",
+    "prompt",
+    "1",
+    "True",
+    "Input n: True"
+   ],
+   [
+    "edge",
+    "wa",
+    "5",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "edge",
+    "wa",
+    "9",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "edge",
+    "wa",
+    "24678050",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "edge",
+    "wa",
+    "146511208",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "edge",
+    "wa",
+    "472335975",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "edge",
+    "wa",
+    "912985153",
+    "True",
+    "Input n: False"
+   ],
+   [
+    "edge",
+    "prompt",
+    "1000000000",
+    "False",
+    "Input n: False"
+   ],
+   [
+    "edge",
+    "prompt",
+    "999999999",
+    "False",
+    "Input n: False"
+   ]
+  ]
+ },
+ {
+  "sample_id": "EX02-S217",
+  "exam": "EX02",
+  "type": "single_problem",
+  "all_commented": false,
+  "strict_compile": false,
+  "compile_err": [
+   "dòng 10: error: expected ‘,’ or ‘;’ before ‘int’",
+   "dòng 12: error: ‘Sohang’ was not declared in this scope",
+   "dòng 18: error: ‘Sohang’ was not declared in this scope"
+  ],
+  "lenient": false,
+  "compile": false
+ }
+]

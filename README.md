@@ -51,10 +51,19 @@ Mặc định đọc dữ liệu ở `data/public_test_release` và `data/sample
 |---|---|---|
 | `src/` | Mã nguồn | Có |
 | `data/` | Dữ liệu cuộc thi (tải từ trang cuộc thi, giải nén vào đây) | Không |
-| `submissions/` | File dự đoán để nộp | Không |
+| `submissions/` | File dự đoán đã nộp và đã thử; bản tốt nhất ở `submissions/best/` | Có |
+| `ket_qua/` | Tín hiệu harness và đầu ra mô hình (đã bỏ phần chữ thô) đủ để dựng lại bản tốt nhất | Có |
+| `bao_cao/` | Báo cáo cá nhân bản nộp (Word, PDF) | Có |
+| `slide/` | Nội dung slide, bản nháp 29/12 | Có |
 | `work/`, `out/` | Kết quả trung gian | Không |
 
-Dữ liệu và dự đoán bị chặn bởi `.gitignore` vì mục 9 của đề cấm phát tán dữ liệu và chia sẻ dự đoán giữa các nhóm.
+Repo phải để riêng tư: mục 9 của đề cấm phát tán dữ liệu và chia sẻ dự đoán giữa các nhóm, còn báo cáo và lời phản hồi có trích vài đoạn code sinh viên.
+Dữ liệu gốc bị chặn bởi `.gitignore`.
+
+Dựng lại bản tốt nhất từ `ket_qua/`, không cần GPU hay Docker (cần `data/public_test_release`):
+
+    M=ket_qua/dau_ra_mo_hinh
+    python -X utf8 src/build_best.py data/public_test_release ket_qua/tin_hieu/signals_test.json out/best_public --grades $M/t1_motcau.json --votes $M/t2_27b.json $M/t2_motcau.json --feedback $M/fb_27b.json --feedback2 $M/fb2_27b.json --feedback3 $M/nhan.json
 
 Harness chạy code của sinh viên: chỉ chạy trong container/VM Linux.
 

@@ -1,0 +1,25 @@
+{
+ "selected": "task1: trung binh luat va 284B + p1only (lan nop 25); task2: luat them nhan ca hai model >=60% + mot nhan de nhieu cau (lan nop 22); task3: nhan luat + loi Qwen3.6-27B viet theo nhan se nop (lan nop 38) + dong loi g++ dau tien cho de nhieu cau loi bien dich (lan nop 39)",
+ "reason": "Best confirmed leaderboard score for each task; QLoRA Task2 trial scored lower",
+ "scores": {
+  "task1": 0.9268,
+  "task2": 0.3478,
+  "task3": 0.5861
+ },
+ "trial_task2": 0.2826,
+ "restoration_submission_sequence": 5,
+ "restoration_status": "khong can nop lai: he thong tu lay diem tam thoi cao nhat (trang Huong dan, buoc 5)",
+ "remaining_today": {
+  "task1": 3,
+  "task2": 4,
+  "task3": 1,
+  "ngay": "2026-12-29"
+ },
+ "files": {
+  "task1": "af0ae47b0b7e32a1148ae4eacd1274c09fcf3b5f477f19988f4b469612180b92",
+  "task2": "e3ef6e67bdb1b363222707f9329a242f72eca02b7fffa050a56feb227c58110f",
+  "task3": "6317335caf5caf44456f793c20c39b85a9b847a8668073b1576b4a7ffde23877"
+ },
+ "build_task3": "run_best.sh (--feedback, --feedback2, --feedback3)",
+ "trial_task1_wa7": 0.8776
+}

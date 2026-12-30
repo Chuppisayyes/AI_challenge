@@ -1,0 +1,9 @@
+{
+ "file": "task2_predictions.json",
+ "sha256": "89988a7a64e789aae326ae90ac698b75736f81942e52f0e40d3ded99f7286138",
+ "task2_public_macro_f1": 0.3151,
+ "baseline": 0.3409,
+ "submitted": "2026-12-25 10:04 +07",
+ "sequence": 6,
+ "verdict": "worse than baseline; roll back when quota resets 2026-12-26 00:00"
+}

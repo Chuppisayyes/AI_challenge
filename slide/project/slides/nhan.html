@@ -1,0 +1,16 @@
+<section id="nhan" lang="vi">
+<h2>Mô hình thấy lỗi nhưng gọi tên khác giảng viên</h2>
+<p class="lead">Số bài mỗi hệ thống gán đúng nhãn, trên 21 bài mẫu có lỗi và biên dịch được.</p>
+<table>
+<tr><th style="width:28%">Nhãn của giảng viên</th><th style="width:18%;text-align:right">Số bài</th><th style="width:18%;text-align:right">Luật</th><th style="width:18%;text-align:right">Qwen 27B</th><th style="width:18%;text-align:right">DeepSeek 284B</th></tr>
+<tr><td>Logic</td><td>11</td><td>11</td><td>10</td><td>8</td></tr>
+<tr><td>Vòng lặp</td><td>5</td><td>2</td><td>3</td><td>2</td></tr>
+<tr><td>Hàm</td><td>5</td><td>5</td><td>1</td><td>3</td></tr>
+<tr><td>Thuật toán</td><td>4</td><td>2</td><td style="color:#B8321F"><b>0</b></td><td style="color:#B8321F"><b>0</b></td></tr>
+</table>
+<div class="cols" style="margin-top:48px">
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><h3>Dồn về “logic”</h3><p>Mô hình chọn “logic” ở chỗ giảng viên ghi “thuật toán” hoặc “hàm”.</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><h3>Liệt kê quá nhiều</h3><p>Mô hình nêu mọi lỗi tìm thấy, còn giảng viên chỉ gán lỗi họ chọn nói ra.</p></div>
+</div>
+<aside>Lỗi có thật trong code vẫn bị tính là nhãn thừa nếu giảng viên không nhắc tới. Trên bài mẫu, cả 6 bài có lời nhận xét nhắc chữ lặp đều có nhãn vòng lặp, còn 22 bài không nhắc thì không bài nào có. Từ khóa này được chọn sau khi đọc dữ liệu nên chỉ là mô tả. Cột luật dùng bản đầu tiên.</aside>
+</section>

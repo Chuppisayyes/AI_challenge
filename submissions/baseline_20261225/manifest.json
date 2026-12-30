@@ -1,0 +1,47 @@
+{
+  "candidate": "baseline_harness_utf8",
+  "source_commit": "5c63fe2",
+  "public_samples": 328,
+  "files": {
+    "task1": {
+      "sha256": "07916b61a90e89b66ec9ac2a28eaf3fc750c721e923de76cefa87bd5931e7b9c",
+      "bytes": 78182
+    },
+    "task2": {
+      "sha256": "0cf236522d8c63120ae65b056b4e8018d03ea33ac6907bb713d425256627b947",
+      "bytes": 42547
+    },
+    "task3": {
+      "sha256": "5fec28a49fed009bd6bae60abf8d4e070376c303b753ed9dd1c4dccc454c6964",
+      "bytes": 79369
+    }
+  },
+  "submitted": {
+    "task1": {
+      "attempt": 1,
+      "server_submission_sequence": 2,
+      "local_time": "2026-12-25 08:42",
+      "remaining_today": 3,
+      "score": 0.9074,
+      "rank": 7
+    },
+    "task2": {
+      "attempt": 1,
+      "server_submission_sequence": 3,
+      "local_time": "2026-12-25 08:43",
+      "remaining_today": 3,
+      "score": 0.3409,
+      "rank": 11
+    },
+    "task3": {
+      "attempt": 1,
+      "server_submission_sequence": 1,
+      "local_time": "2026-12-25 08:40",
+      "remaining_today": 3,
+      "score": 0.487,
+      "rank": 7
+    }
+  },
+  "overall_rank": 8,
+  "participants": 15
+}

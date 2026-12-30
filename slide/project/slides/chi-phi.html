@@ -1,0 +1,33 @@
+<section id="chi-phi" lang="vi">
+<h2>Cả đồ án tốn khoảng 15.9 USD tiền GPU</h2>
+<p class="lead">USD, suy từ chênh lệch số dư tài khoản thuê máy.</p>
+<p style="position:absolute;left:128px;top:320px;width:430px;font-size:26px;white-space:nowrap">27B, các lượt trên public</p>
+<div style="position:absolute;left:570px;top:322px;width:445px;height:36px;background:#1F5FA8;border-radius:4px"></div>
+<p class="mono" style="position:absolute;left:1031px;top:320px;width:90px;font-size:26px">5.70</p>
+<p style="position:absolute;left:128px;top:388px;width:430px;font-size:26px;white-space:nowrap">Mô hình 284B</p>
+<div style="position:absolute;left:570px;top:390px;width:367px;height:36px;background:#1F5FA8;border-radius:4px"></div>
+<p class="mono" style="position:absolute;left:953px;top:388px;width:90px;font-size:26px">4.70</p>
+<p style="position:absolute;left:128px;top:456px;width:430px;font-size:26px;white-space:nowrap">27B viết phản hồi, 28/12</p>
+<div style="position:absolute;left:570px;top:458px;width:203px;height:36px;background:#1F5FA8;border-radius:4px"></div>
+<p class="mono" style="position:absolute;left:789px;top:456px;width:90px;font-size:26px">2.60</p>
+<p style="position:absolute;left:128px;top:524px;width:430px;font-size:26px;white-space:nowrap">27B thử prompt Task 2, 29/12</p>
+<div style="position:absolute;left:570px;top:526px;width:117px;height:36px;background:#1F5FA8;border-radius:4px"></div>
+<p class="mono" style="position:absolute;left:703px;top:524px;width:90px;font-size:26px">1.50</p>
+<p style="position:absolute;left:128px;top:592px;width:430px;font-size:26px;white-space:nowrap">27B trên bài mẫu</p>
+<div style="position:absolute;left:570px;top:594px;width:58px;height:36px;background:#1F5FA8;border-radius:4px"></div>
+<p class="mono" style="position:absolute;left:644px;top:592px;width:90px;font-size:26px">0.74</p>
+<p style="position:absolute;left:128px;top:660px;width:430px;font-size:26px;white-space:nowrap">QLoRA và prompting 7B</p>
+<div style="position:absolute;left:570px;top:662px;width:30px;height:36px;background:#1F5FA8;border-radius:4px"></div>
+<p class="mono" style="position:absolute;left:616px;top:660px;width:90px;font-size:26px">0.39</p>
+<p style="position:absolute;left:128px;top:728px;width:430px;font-size:26px;white-space:nowrap">Chưa khớp được với lượt nào</p>
+<div style="position:absolute;left:570px;top:730px;width:23px;height:36px;background:#8A95A6;border-radius:4px"></div>
+<p class="mono" style="position:absolute;left:609px;top:728px;width:90px;font-size:26px">0.30</p>
+<div style="position:absolute;left:1210px;top:310px;width:582px;box-sizing:border-box;background:#E6EAE4;border-radius:8px;padding:40px;display:flex;flex-direction:column;gap:18px">
+<h3>Phần đáng tiền nhất</h3>
+<p style="font-size:26px">Luật và harness chạy trên CPU, khoảng 9 phút cho 328 bài, đã đạt 0.9174 ở Task 1.</p>
+<p style="font-size:26px">Mô hình 284B tốn 4.7 USD để thêm 0.003 QWK.</p>
+<p style="font-size:26px">Lời phản hồi của mô hình 27B đáng chi nhất.</p>
+</div>
+<p style="position:absolute;left:128px;top:832px;width:1664px"><b>Tái lập:</b> một lệnh run_best.sh, seed 42, phiên bản mô hình cố định. Từ tín hiệu đã lưu, kết quả trùng 328/328 bài ở cả ba task.</p>
+<aside>Nếu triển khai thật, phần CPU gần như đủ cho việc chấm điểm, còn mô hình 27B dùng để viết nháp phản hồi. Khi chạy lại từ đầu, vài bài có thể lệch vì code sinh viên có hành vi không xác định, nên nhóm lưu lại file tín hiệu. [Cần điền: máy A40 tối 28/12, khoảng 5.4 USD, có thuộc đồ án không]</aside>
+</section>

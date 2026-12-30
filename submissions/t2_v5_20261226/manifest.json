@@ -1,0 +1,8 @@
+{
+ "file": "predictions.json",
+ "sha256": "81e1a48ce6ffec5ecb3c90c03c4f8e6078944941ad1a91f35a87591d3e23016e",
+ "task": 2,
+ "status": "BO, thay bang queue_20261226",
+ "build": "vllm_run.py --only_t2 --n2 5 -> build_t2.py (tau 0.5)",
+ "compare_with": 0.3409
+}

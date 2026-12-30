@@ -1,0 +1,2433 @@
+[
+ {
+  "sample_id": "Class03-Final-1-S01",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S02",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S03",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S04",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S08",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S10",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S11",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S12",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S14",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S15",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S16",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S17",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S20",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S21",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S22",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S23",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S24",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S25",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S26",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S29",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S31",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S33",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S35",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S36",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S37",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S38",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S39",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S40",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S41",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Lỗi nằm ở câu lệnh in kết quả cuối cùng. Việc dùng endl khiến output thừa ký tự xuống dòng so với định dạng đề yêu cầu.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S42",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S43",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S44",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S45",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S46",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S47",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S48",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S49",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S50",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S51",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S52",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Lỗi ở phần xuất kết quả. Code của em in ra đáp án nhưng thiếu ký tự xuống dòng ở cuối, dẫn đến không khớp định dạng output mà hệ thống chấm điểm yêu cầu.",
+  "n_valid": [
+   0,
+   1
+  ]
+ },
+ {
+  "sample_id": "Class03-Final-1-S53",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S54",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S55",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S56",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S57",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S58",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S59",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S60",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S61",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S62",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S63",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S64",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S65",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S66",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S67",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S68",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S69",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S70",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S71",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S72",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Final-1-S73",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S03",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S04",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S10",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Logic tính toán đúng, nhưng định dạng output chưa khớp đề (thừa ký tự xuống dòng). Em đối chiếu lại chuỗi in ra với output mẫu và điều chỉnh lệnh cout cho sát yêu cầu.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S11",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S14",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S15",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S17",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S19",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi thuật toán"
+  ],
+  "feedback": "Vi phạm ràng buộc đề bài: cấm dùng pow. Em cần tự viết vòng lặp tính lũy thừa thay thế. Kiểm tra lại định dạng output (thêm \\n nếu cần).",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S20",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S21",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S23",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S25",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S26",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S29",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S35",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S36",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S38",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S39",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S40",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S41",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S43",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S45",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S46",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S47",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S48",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S49",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S50",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S51",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S52",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S53",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S54",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S55",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S56",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S58",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S60",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S61",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S62",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S63",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S64",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S66",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S67",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S69",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S70",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S71",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S72",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S73",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-1-S74",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S01",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S02",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S03",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S04",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S08",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S10",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S11",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S12",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S14",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S15",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S16",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S17",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Logic đúng, nhưng output bị thừa khoảng trắng ở cuối dòng. Em điều chỉnh vòng lặp in ra để tránh in dấu cách thừa sau phần tử cuối cùng nhé.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S20",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S21",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S22",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S23",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S24",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S25",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S26",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S29",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S31",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S33",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Kết quả đúng nhưng định dạng output chưa chuẩn. Em để ý dấu cách thừa ở cuối dòng khi in mảng. Chỉnh lại cách in phần tử (xử lý dấu cách giữa các số hoặc thêm xuống dòng cuối) cho khớp với yêu cầu đề.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S35",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S36",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S37",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S38",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Logic xử lý đúng, nhưng em in thừa dấu cách ở cuối dòng mảng kết quả. Hãy kiểm tra lại vòng lặp xuất, chỉ in khoảng trắng giữa các phần tử và không in sau phần tử cuối cùng để khớp chính xác với output mẫu.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S39",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S40",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S41",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S42",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S43",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Lỗi nhập/xuất: Em in thừa dấu cách ở cuối dòng kết quả. Em hãy sửa vòng lặp in để chỉ in dấu cách giữa các phần tử, không in thừa ở cuối.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S44",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S45",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Kết quả đúng nhưng output bị thừa khoảng trắng ở cuối dòng mảng. Em hãy kiểm tra lại cách in dấu cách giữa các phần tử, đảm bảo phần tử cuối cùng không có khoảng trắng thừa.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S46",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S47",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "Mảng em đọc từ chỉ số 1 nhưng xử lý lại bắt đầu từ chỉ số 0 (tmp[0] chưa đúng giá trị), dẫn đến kết quả sai. Ngoài ra, in mảng còn thừa khoảng trắng ở cuối dòng. Em rà soát lại chỉ số mảng cho đồng nhất và xử lý dấu cách khi xuất ra cho khớp đề.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S48",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S49",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S50",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S51",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S52",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Lỗi ở phần in mảng kết quả. Nguyên nhân là em in thừa dấu cách ở phần tử cuối cùng, chưa đúng định dạng output đề bài yêu cầu.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S53",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất"
+  ],
+  "feedback": "Logic đúng, nhưng output mảng thừa khoảng trắng ở cuối dòng. Em hãy điều chỉnh cách in dấu cách (chỉ in giữa các phần tử) để khớp định dạng đề.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S54",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S55",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S56",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S57",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S58",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S59",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S60",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S61",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S62",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S63",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S64",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S65",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S66",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S67",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S68",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S69",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S70",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S71",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S72",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class03-Midterm-2-S73",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S01",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S08",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S10",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S15",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1: Logic tách trường CSV sai thứ tự, khiến chuỗi còn lại không phải số nguyên và gây lỗi khi gọi stoi. Do P1 là câu tiên quyết nên không chấm P2-P4.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S16",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P4 crash: vòng lặp xóa thiếu kiểm tra con trỏ rỗng trước khi truy cập, gây lỗi truy cập vùng nhớ không hợp lệ khi duyệt đến nút cuối danh sách. Điều kiện while đầu hàm cũng sai toán tử logic.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S17",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đọc file sai: sinh viên không đếm số dòng để cập nhật n, đồng thời đọc dữ liệu vào mảng int thay vì mảng General và luôn trả về nullptr. Do P1 là tiên quyết nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S20",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S24",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S25",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "Trong hàm prob1: cách tách dữ liệu từ dòng không đúng và trả về con trỏ chưa khởi tạo. Do P1 là câu tiên quyết, các câu còn lại không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S26",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1: Hàm prob1 tách trường dữ liệu chưa đúng thứ tự và số lượng, dẫn đến chuỗi đọc vào không phải số, gây lỗi khi gọi stoi. Do P1 là câu tiên quyết, các câu sau không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S27",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 sai: dùng stringstream thay vì ifstream để đọc file, không đếm số dòng để cập nhật n, chỉ cấp phát 1 đối tượng thay vì mảng động, và truy cập con trỏ known_battles chưa được khởi tạo. Do P1 là câu tiên quyết, P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S28",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "Thân hàm prob1 rỗng, sinh viên chưa viết bất kỳ xử lý nào để đọc file, cấp phát bộ nhớ hay cập nhật tham số n. Do P1 là câu tiên quyết nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S29",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi hàm"
+  ],
+  "feedback": "SV chỉ khai báo prototype các hàm mà chưa cài đặt thân hàm. Do P1 là câu tiên quyết, việc chưa làm P1 khiến các câu P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S31",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S33",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 sai: hàm chỉ đọc dòng tiêu đề rồi đóng file và trả về NULL, không đếm số dòng để cập nhật tham chiếu n, không cấp phát mảng động và không đọc dữ liệu. Do P1 là điều kiện tiên quyết nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S35",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S36",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đúng; P2 đúng; P3 sai công thức tính tuổi: điều kiện so sánh era và công thức tính tuổi cho trường hợp BC không chính xác; P4 sai logic xóa node trong vòng lặp: cập nhật con trỏ và xóa nhầm node đứng trước, dẫn đến danh sách bị đứt gãy khi xóa ở giữa hoặc liên tiếp.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S37",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S38",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 sai: sinh viên đếm số dòng nhưng lại gán n = 0 ngay sau đó, khiến tham chiếu n không nhận đúng giá trị. Kết hợp với logic đọc dòng bằng getline sai định dạng CSV và dùng seekg không đúng, dẫn đến dữ liệu mảng bị sai và truy cập vùng nhớ không hợp lệ. Theo quy định, P1 lỗi nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S41",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1: lỗi stoi khi chuyển chuỗi sang số do logic tách trường ngày/tháng/năm cứng nhắc không khớp định dạng file; theo chính sách, P1 sai nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S42",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test1-S43",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi hard-code"
+  ],
+  "feedback": "P1 (dòng mở file): Gán cứng chuỗi \"filename\" thay vì dùng tham số truyền vào. Do P1 là câu tiên quyết, các câu còn lại không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S45",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 chưa triển khai nội dung hàm (body rỗng), không đọc được dữ liệu từ file. Do P1 là câu tiên quyết theo quy định, P2-P4 không được chấm điểm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test1-S46",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P3 sai: Hàm age áp dụng sai công thức tính tuổi với trường hợp năm BC. Ngoài ra, lệnh if trong prob3 bị thừa dấu ; ngay sau điều kiện, khiến khối cập nhật luôn thực thi và trả về sai kết quả.",
+  "n_valid": [
+   0,
+   2
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S01",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S02",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P2: Hàm insertNode bỏ qua trường hợp ngày sinh bằng nhau (không áp dụng so sánh ngày mất) khiến nút trùng ngày bị loại; hàm isBornBefore so sánh tháng/ngày cho kỷ nguyên BC sai chiều. P3: Hàm prob3 gặp node đúng điều kiện thì return 1 ngay, không duyệt tiếp các nhánh con nên đếm thiếu. P4: Chưa triển khai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S03",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi thuật toán"
+  ],
+  "feedback": "P2 sai: Hàm chèn BST chỉ so sánh năm sinh và kỷ nguyên, bỏ qua tháng/ngày sinh và không áp dụng quy tắc so sánh ngày mất khi ngày sinh trùng nhau. P4 chưa triển khai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S04",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S05",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S06",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S08",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S09",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S10",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P4 sai điều kiện kiểm tra (lệnh xoá kích hoạt khi tướng tham gia trận thay vì không tham gia), đồng thời việc thay đổi con trỏ root trong quá trình duyệt và gọi đệ quy ngay sau đó gây sai lệch cấu trúc cây, dẫn đến không xoá đúng các nút ở vị trí đầu, giữa hoặc nhiều nút liên tiếp.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S11",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 crash tại vòng lặp đọc file: sinh viên truy cập v[i] trên vector rỗng mà chưa cấp phát/thêm phần tử, gây lỗi truy cập vùng nhớ không hợp lệ. Bên cạnh đó, logic parse ngày sinh/mất bị ghi đè sai trường, dẫn đến đọc dữ liệu sai lệch định dạng file. Theo quy định, P1 sai nên P2-P4 không chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S12",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S14",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 crash tại vòng lặp đọc dữ liệu do truy cập p[idx] trên vector chưa được khởi tạo kích thước. Theo quy định, P1 sai nên các câu P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S15",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S16",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đúng; P2 sai logic dựng BST: chỉ so sánh năm sinh/thất mà bỏ qua tháng/ngày, điều kiện chèn trái/phải chưa đúng đề; P3 crash do truy cập con trỏ rỗng hoặc vùng nhớ không hợp lệ khi duyệt cây; P4 chưa thực hiện.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S17",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S19",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic"
+  ],
+  "feedback": "P1 sai: dùng cin thay vì đọc từ file stream để nhập ngày tháng, gây lỗi đồng bộ luồng và crash; hàm không trả về vector<General> như yêu cầu prototype. Do P1 là câu tiên quyết nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S20",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi hàm"
+  ],
+  "feedback": "P1: Tên hàm khai báo `porb1` không khớp prototype `prob1` nên hệ thống không nhận diện. Bên trong hàm, logic tách chuỗi/parsing sai hoàn toàn (vòng lặp đẩy phần tử vào vector sai vị trí, truy cập index mảng chưa resize). Do P1 là tiên quyết nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S21",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S22",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S23",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 sai: Dùng cin thay getline để đọc file gây lỗi đồng bộ dòng; truy cập mảng vượt giới hạn (arr[i+1], born[i+2]...) gây crash do truy cập vùng nhớ không hợp lệ; không đẩy dữ liệu vào vector generals. Theo quy định, P1 sai thì P2-P4 không chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S24",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đọc file sai: vòng lặp thừa lệnh getline khiến bỏ qua các dòng dữ liệu; cách tách chuỗi ngày tháng và danh sách trận chiến chưa khớp định dạng file, dẫn đến các trường struct nhận sai giá trị. Do P1 là tiên quyết nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S25",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 crash do truy cập a[i] khi vector a vẫn rỗng, gây lỗi truy cập vùng nhớ không hợp lệ; biến đếm i bị khai báo lại trong vòng lặp nên luôn bằng 0. Do P1 sai, P2-P4 không chấm theo quy định.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S26",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 chưa triển khai (thân hàm rỗng, không thực hiện đọc file hay trả về kết quả). Do P1 là câu tiên quyết nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S29",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P2 crash tại hàm insert: khi r == NULL, sinh viên chỉ gọi createNode(g) mà không gán kết quả về r, dẫn đến r vẫn là con trỏ rỗng. Câu lệnh tiếp theo truy cập r->left gây lỗi truy cập vùng nhớ không hợp lệ. Đồng thời, điều kiện chèn trái/phải trong BST bị đảo ngược so với tính chất cây. P3, P4 chưa triển khai.",
+  "n_valid": [
+   0,
+   2
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S30",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S31",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đúng; P2 sai do hàm Inser chèn sai nhánh (khi root sinh trước A lại chèn vào left thay vì right), đồng thời hàm CompareDate chưa xử lý đúng quy tắc so sánh năm BC; P3, P4 chưa triển khai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S33",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đúng; P2, P3, P4 không triển khai (toàn bộ code xử lý cây BST và hàm yêu cầu bị comment), không có điểm các câu này.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S35",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S36",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "P2 sai ở hàm prob2: chỉ cấp phát node gốc nhưng không khởi tạo dữ liệu, vòng lặp gọi createNode mà không lưu con trỏ trả về để liên kết, dẫn đến trả về con trỏ trỏ vùng nhớ rác gây crash. P3 chưa triển khai. P4 sai ở vòng while: con trỏ điều khiển không được cập nhật gây lặp vô tận, đồng thời truy cập thành phần của node vừa cấp phát chưa khởi tạo gây lỗi vùng nhớ.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S37",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S38",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S39",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi vòng lặp",
+   "Lỗi hard-code"
+  ],
+  "feedback": "P1: Dòng 22 điều kiện vòng lặp bị đảo dấu gây lặp vô tận khi đọc file; dòng 18 gán cứng tên file thay vì dùng tham số. Do P1 là câu tiên quyết nên không chấm các câu còn lại.",
+  "n_valid": [
+   0,
+   2
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S40",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class01-Test2-S41",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P4 hiểu ngược đề: hàm findOrder đang tìm và xóa các tướng có tham gia trận, trong khi đề yêu cầu xóa các tướng không tham gia.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S42",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi hàm"
+  ],
+  "feedback": "P1 chỉ khai báo prototype mà chưa triển khai thân hàm, dẫn đến không đọc được dữ liệu. Theo quy định, P1 là câu tiên quyết nên P2–P4 không được chấm điểm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class01-Test2-S43",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi thuật toán"
+  ],
+  "feedback": "P2 sai thứ tự BST: so sánh năm BC chưa đúng quy luật (năm BC càng lớn càng sớm, điều kiện so sánh chưa đảo ngược). P4 lỗi logic xóa: điều kiện kiểm tra ngược với yêu cầu đề, đồng thời cách thay thế node bằng findmin rồi gọi đệ quy xóa ngay trong quá trình duyệt làm sai lệch con trỏ, dẫn đến xóa sai hoặc bỏ sót ở các vị trí đầu, giữa hoặc nhiều nút liên tiếp.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S01",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi hard-code"
+  ],
+  "feedback": "P1: Hàm prob1 gán cứng tên file thay vì sử dụng tham số truyền vào, khiến chương trình không đọc đúng dữ liệu theo yêu cầu. Do P1 là câu tiên quyết, các câu P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S02",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đúng. P2 sai: hàm prob2 chỉ khởi tạo một node đầu tiên, không tạo node mới hay cập nhật con trỏ next trong vòng lặp, dẫn đến danh sách không được nối tiếp và dữ liệu bị ghi đè. P3, P4 chưa triển khai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S03",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 sai: không đếm số dòng để cập nhật n và cấp phát mảng, truy cập vào mảng nullptr và con trỏ chưa cấp phát gây lỗi vùng nhớ. Do P1 là tiên quyết nên P2-P4 không chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S04",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic"
+  ],
+  "feedback": "P1 sai: sinh viên khởi tạo stringstream từ tên file thay vì đọc nội dung file, khiến vòng lặp chỉ xử lý tên file chứ không đọc được dữ liệu thực tế; tham chiếu n không được gán giá trị số dòng/bản ghi. Do P1 là câu tiên quyết, P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S05",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 sai: không đếm số dòng để cập nhật n, dẫn đến cấp phát mảng sai kích thước. Vòng lặp for không đọc dòng mới từ file mà chỉ xử lý lại biến line chứa header, gây truy cập vùng nhớ không hợp lệ. Do P1 là tiên quyết, P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S06",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 đúng; P2 đúng; P3 sai do so sánh trực tiếp chuỗi ngày tháng với chuỗi năm thay vì trích xuất năm để so sánh; P4 crash do vòng lặp duyệt mảng tướng dùng cứng số 10 gây truy cập ngoài vùng nhớ hợp lệ, đồng thời logic cập nhật con trỏ khi xóa node bị sai khiến danh sách bị đứt gãy.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S07",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S08",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi hàm"
+  ],
+  "feedback": "P2 sai: hàm thiếu lệnh return trả về Node*, vi phạm prototype nên con trỏ head không được cập nhật; đồng thời không sử dụng tham số battles truyền vào mà tự đọc lại file và hardcode tên file. P3, P4 chưa triển khai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S09",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đọc file sai: chỉ đọc 4 trường đầu mỗi dòng, bỏ qua các trường còn lại và không cấp phát bộ nhớ cho con trỏ list_famous_generals. Con trỏ file vẫn nằm giữa dòng sau mỗi lần lặp khiến dữ liệu dòng sau bị đọc lệch, gây truy cập vùng nhớ không hợp lệ và crash. Do P1 sai nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S10",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 sai: hàm countline đọc dòng vào biến filename thay vì line khiến đếm số bản ghi sai; hàm splitdata truy cập trực tiếp con trỏ list_famous_generals chưa được cấp phát bộ nhớ, gây lỗi truy cập vùng nhớ không hợp lệ. Do P1 là tiên quyết, P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S11",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S12",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S13",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S14",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P2 dùng chèn đầu trong vòng lặp làm đảo ngược thứ tự danh sách so với yêu cầu; P3 không duyệt danh sách, không tách năm từ trường ngày tháng mà chỉ so sánh hai tham số đầu vào rồi trả về kết quả cố định; P4 truy cập con trỏ next không kiểm tra NULL gây crash, đồng thời vòng lặp kiểm tra và xóa node bị sai logic, không đúng yêu cầu đề bài.",
+  "n_valid": [
+   0,
+   2
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S15",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S16",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P2: Hàm addHead trả về ngay khi head null khiến không thêm được nút đầu; vòng lặp for dừng ở i > 0 bỏ sót phần tử mảng đầu tiên. P4: Điều kiện kiểm tra xóa bị đảo ngược so với yêu cầu đề; vòng lặp duyệt từ curr->next nên bỏ qua nút head, không xóa được nếu nút đầu thỏa điều kiện.",
+  "n_valid": [
+   0,
+   2
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S17",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đọc file sai: sinh viên gán nguyên dòng CSV vào trường name thay vì tách trường theo dấu phẩy, các trường còn lại (đặc biệt là con trỏ list_famous_generals) không được khởi tạo -> gây crash khi truy cập vùng nhớ. Do P1 sai nên P2-P4 không chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S18",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S19",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S20",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S21",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S22",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp"
+  ],
+  "feedback": "P1 sai: vòng lặp đọc dữ liệu không tăng biến chỉ mục i, dẫn đến chỉ ghi đè vào phần tử đầu mảng và thiếu return trả về kết quả. Theo quy định, P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S23",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 sai: con trỏ mảng head được khởi tạo bằng NULL nhưng không được cấp phát bộ nhớ động cho mảng kích thước n, dẫn đến truy cập vùng nhớ không hợp lệ khi giải tham chiếu và gán dữ liệu. Do P1 là tiên quyết nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S24",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đúng; P2 sai thứ tự: dùng addHead trong vòng lặp duyệt mảng khiến danh sách liên kết bị đảo ngược, không đúng yêu cầu giữ nguyên thứ tự; P3, P4 chưa triển khai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S25",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic",
+   "Lỗi vòng lặp",
+   "Lỗi mảng/chuỗi"
+  ],
+  "feedback": "P1 sai nghiêm trọng: gán địa chỉ biến chuỗi cục bộ vào mảng con trỏ khiến các phần tử cùng trỏ vào vùng nhớ tạm, gây crash khi truy cập sau khi hàm kết thúc. P2 rơi vào vòng lặp vô hạn do con trỏ duyệt không được cập nhật đúng cách. Theo quy định, P1 là tiên quyết nên các câu còn lại không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S26",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S27",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S28",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S29",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S30",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi hàm"
+  ],
+  "feedback": "P1 chưa làm: sinh viên không khai báo/cài đặt hàm prob1 theo prototype yêu cầu, thay vào đó tự định nghĩa lại struct Battle và viết hàm đọc file riêng trong main. Do P1 là câu tiên quyết, các câu còn lại không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S31",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đúng. P2 sai: hàm prob2 thiếu lệnh trả về head nên con trỏ đầu danh sách không được cập nhật/danh sách bị rỗng; vòng lặp nối node có điều kiện kiểm tra vô nghĩa khiến các node sau không được gắn vào. P3, P4 chưa triển khai.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S32",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S33",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi hard-code"
+  ],
+  "feedback": "P1: Hàm prob1 gán cứng tên file \"battles.csv\" thay vì sử dụng tham số filename, khiến việc đọc dữ liệu sai yêu cầu. Do P1 là câu tiên quyết, P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S34",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S35",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi hàm"
+  ],
+  "feedback": "P1 bị đánh giá là chưa làm do tên hàm không khớp prototype đề bài (SV viết pro1 thay vì prob1), hệ thống không tìm thấy hàm để chấm. Theo quy định, P1 thiếu/sai thì P2-P4 không chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S36",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S37",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S38",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P4 crash do cập nhật con trỏ duyệt danh sách sai sau khi xóa node (con trỏ bị dời 2 lần liên tiếp gây truy cập vùng nhớ không hợp lệ/con trỏ rỗng), đồng thời ngược điều kiện bài toán (xóa khi có tướng thay vì không có). P1-P3 đúng.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S39",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi nhập/xuất",
+   "Lỗi hàm"
+  ],
+  "feedback": "P1 chưa triển khai: tên hàm sai so với prototype đề bài, thiếu hoàn toàn thao tác mở file, đọc dữ liệu, cấp phát mảng động, cập nhật tham số n và return. Do P1 là câu tiên quyết nên P2-P4 không được chấm điểm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S40",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 đúng; P2 đúng; P3 sai logic ở điều kiện đếm: hàm checkTime so sánh chi tiết đến ngày/tháng và bắt buộc cả ngày bắt đầu lẫn ngày kết thúc của trận đều nằm trong khoảng, sai yêu cầu đề chỉ xét khoảng năm; P4 chưa làm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S41",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S42",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S43",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S44",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S45",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S46",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 sai: logic tách trường trong prob1 chưa đúng định dạng file, khiến stoi nhận vào chuỗi không phải số. Vì P1 là câu tiên quyết, các câu còn lại không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S47",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 sai: vòng lặp đọc file để trống, không đếm số dòng để cập nhật n và không cấp phát mảng động. Do P1 là câu tiên quyết, P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S48",
+  "votes": null,
+  "t3_labels": [
+   "Lỗi logic"
+  ],
+  "feedback": "P1 sai: hàm prob1 không thực hiện đếm số dòng và cập nhật tham số n theo yêu cầu prototype, chỉ dùng giá trị n truyền vào từ main. Do P1 là câu tiên quyết nên P2-P4 không được chấm.",
+  "n_valid": [
+   0,
+   3
+  ]
+ },
+ {
+  "sample_id": "Class02-Test1-S49",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ },
+ {
+  "sample_id": "Class02-Test1-S50",
+  "votes": null,
+  "t3_labels": null,
+  "feedback": null
+ }
+]

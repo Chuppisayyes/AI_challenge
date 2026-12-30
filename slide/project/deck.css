@@ -1,0 +1,21 @@
+:root { --ink:#17233A; --paper:#F7F7F2; --tint:#E6EAE4; --soft:#475167; --red:#B8321F; --blue:#1F5FA8; }
+body { font-family:'Be Vietnam Pro', Arial, sans-serif; color:#17233A; }
+section { background:#F7F7F2; padding:128px 128px 160px; counter-increment:page; }
+section::after { content:counter(page); position:absolute; right:128px; bottom:64px; width:80px; text-align:right; font-size:24px; color:#475167; }
+.dark { background:#17233A; color:#F7F7F2; }
+.dark::after { color:#B9C3D3; }
+h1 { font-size:88px; font-weight:700; line-height:1.12; margin:0; }
+h2 { font-size:52px; font-weight:700; line-height:1.18; margin:0; }
+h3 { font-size:36px; font-weight:700; line-height:1.25; margin:0; }
+p { font-size:30px; line-height:1.45; margin:0; }
+.lead { color:#475167; margin-top:20px; }
+.small { font-size:24px; color:#475167; }
+.mono { font-family:'Roboto Mono', 'Courier New', monospace; }
+.red { color:#B8321F; }
+.blue { color:#1F5FA8; }
+table { font-size:32px; margin-top:44px; width:1664px; }
+.cols { display:flex; gap:48px; margin-top:56px; }
+.col { flex:1; background:#E6EAE4; border-radius:8px; padding:40px; box-sizing:border-box; display:flex; flex-direction:column; gap:20px; }
+.col .tag { font-size:24px; font-weight:600; color:#1F5FA8; }
+.note { margin-top:44px; }
+.big { font-size:60px; font-weight:700; line-height:1.1; }
