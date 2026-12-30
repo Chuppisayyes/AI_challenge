@@ -3,7 +3,7 @@
 Repo chính: `C:\VANNH_WorkSpace\AI_challenge`. Phân tích thể lệ, quota, các lỗi
 pipeline và điểm đã nộp: [COMPETITION_REVIEW.md](COMPETITION_REVIEW.md).
 
-Baseline nộp ngày 25/12/2026: Task 1 **0.9074**, Task 2 **0.3409**, Task 3 **0.4870**. Bản tốt nhất đến 28/12: **0.9268**, **0.3478**, **0.5396**;
+Baseline nộp ngày 25/12/2026: Task 1 **0.9074**, Task 2 **0.3409**, Task 3 **0.4870**. Bản tốt nhất đến 30/12: **0.9268**, **0.3478**, **0.5861**;
 hạng tổng **8/15** tại thời điểm đọc. Điểm 32 mẫu bên dưới là in-sample.
 
 Chạy thử bằng tín hiệu có sẵn trên Windows (không thực thi C++ sinh viên):

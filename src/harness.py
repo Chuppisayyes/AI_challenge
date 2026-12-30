@@ -83,7 +83,7 @@ def judge(exp,out):
 
 def run_single(exam, code, d, res):
     ok, err = gpp(code,'s',d)
-    res['strict_compile']=ok; res['compile_err']=first_err(err)
+    res['strict_compile']=ok; res['compile_err']=first_err(err); res['compile_log1']=log1(err)
     if not ok:
         fixed=INC+re.sub(r'\bvoid\s+main\s*\(','int main(',code)
         ok,err2=gpp(fixed,'s',d); res['lenient']=ok
@@ -108,8 +108,12 @@ def exec_tests(exam,d):
     return V
 
 def first_err(e):
-    L=[re.sub(r'^.*?:(\d+):\d+:',r'dòng \1:',l) for l in e.splitlines() if 'error' in l]
+    L=[re.sub(r'^.*?:(\d+):\d+:',r'dòng \1:',l) for l in e.splitlines() if 'error' in l and 'confused by earlier errors' not in l]   # dòng này kèm đường dẫn tạm ngẫu nhiên
     return L[:3]
+def log1(e):
+    """Dòng lỗi g++ đầu tiên, nguyên văn (có cột, nháy ASCII), tên file đổi thành student.cpp."""
+    L=[l for l in e.splitlines() if re.search(r':\d+:\d+: (fatal )?error:',l) and 'confused by earlier errors' not in l]
+    return re.sub(r'^.*?:(\d+:\d+:)',r'student.cpp:\1',L[0]).translate(str.maketrans('‘’',"''")) if L else ''
 
 # ---------- đề nhiều câu ----------
 def mk_generals(path, rows): 
@@ -185,7 +189,7 @@ def body_len(code, fn):
 
 def run_multi(exam, code, d, res):
     c=strip_comments(code)
-    ok,err=gpp(code,'s',d,True); res['strict_compile']=ok; res['compile_err']=first_err(err)
+    ok,err=gpp(code,'s',d,True); res['strict_compile']=ok; res['compile_err']=first_err(err); res['compile_log1']=log1(err)
     pre=''
     if not ok:
         cand=[INC,struct_prelude(exam,c)]

@@ -161,7 +161,7 @@ def run_exam(root, exam, samples, data, log=print):
     def prep(s):
         code, com = H.read_code(pathlib.Path(root) / s['input']['code_file']); c = H.strip_comments(code); d = base / s['sample_id']; d.mkdir()
         r = dict(sample_id=s['sample_id'], exam=exam['exam_id'], type='multi_problem', all_commented=com, oracle='consensus', crash={}, probs={})
-        ok, err = H.gpp(code, 's', str(d), True); r.update(strict_compile=ok, compile_err=H.first_err(err))
+        ok, err = H.gpp(code, 's', str(d), True); r.update(strict_compile=ok, compile_err=H.first_err(err), compile_log1=H.log1(err))
         if not ok:
             miss = ''.join(t for n, t in sp.text.items() if not re.search(r'\b(struct|class)\s+%s\b' % n, c))
             for k, p in (('include', H.INC), ('struct', H.INC + miss)):

@@ -336,3 +336,108 @@ Hạn chế: giả định nhãn thật trộn từ chính các ý kiến dùng 
 - Lần 26, thêm `p2try`: 0.9231, bác bỏ, đúng như bài mẫu EX01-S105 cảnh báo. Giữ tắt.
 - `src/blend_t1.py`: từ 8 điểm thật suy ra mọi trọng số trộn luật/27B/284B khác chỉ hơn kém bản hiện tại khoảng 0.0005. Không nộp thêm bản đổi trọng số.
 - Còn 2 lượt Task 1, 4 lượt Task 2, 4 lượt Task 3 trong ngày; chưa có bản nào khác được kỳ vọng tăng nếu chưa chạy GPU.
+
+### Kiểm chứng tái lập harness (28/12)
+
+- Chạy lại trong container: 32 mẫu giống hệt; public lệch 2 bài Task 1, 5 bài Task 2, 7 bài Task 3. 5 bài do code sinh viên có hành vi không xác định, 2 bài do g++ in thêm dòng "confused by earlier errors" kèm đường dẫn tạm; đã lọc dòng này trong `first_err`, Task 3 còn lệch 5 bài.
+- File tín hiệu dùng để nộp là `work/signals_test.json`, giữ nguyên, không thay bằng lần chạy mới.
+
+### Kết quả vòng 6 (28/12)
+
+- 73 bài, 3 mẫu mỗi bài, 488 nghìn token, 870 giây trên RTX PRO 6000, không bài hỏng. Chi phí 0.79 USD (13.21 -> 12.42). Pod đã xóa, không có ổ lưu trữ.
+- (A) lần 27, lời cho 61 bài nhiều câu: 0.5396 -> **0.5625**. Nhận.
+- (B) lần 28, lời cho 12 bài một câu mà luật không thấy lỗi: 0.5381. Bỏ, nên không cần nộp bản gộp (C).
+- 76 bài lỗi biên dịch giữ lời luật: 3/3 bài mẫu nhiều câu lỗi biên dịch có phản hồi dán log g++, đúng kiểu hiện tại.
+- Lần 29, lần 27 cộng quy tắc một nhãn cho đề nhiều câu (đổi 16 nhãn): **0.5686**, hạng 4, bằng điểm hạng 3. Cùng quy tắc này không đổi điểm khi lời còn là của luật (lần 23), nên có thể nhãn và lời khớp nhau mới có lợi; chưa kiểm chứng.
+- Bản này trùng hoàn toàn với đầu ra mặc định của `run_best.sh`. Còn 1 lượt Task 3, 2 lượt Task 1, 4 lượt Task 2.
+
+## Vòng 7 (28/12): Task 1 và Task 2, tiêu chí ghi trước khi nộp
+
+- Task 2, mỗi lần đổi một thứ từ bản 0.3478; giữ lại thay đổi nào tăng rồi mới cộng thay đổi kế tiếp:
+  - (A) đề nhiều câu: không gán "mảng/chuỗi" chỉ vì câu 1 crash (17 bài). Bài mẫu 1 đúng, 1 sai nên trung tính; `estimate2.py` 3 seed cho xác suất tăng 0.71 đến 0.78.
+  - (B) đề một câu: bỏ nhãn luật "vòng lặp", "thuật toán", "logic" nếu không model nào đạt 40% phiếu. Xác suất tăng riêng từng nhãn 0.52 đến 0.68.
+  - (C) như (B) cho "mảng/chuỗi" (0.53 đến 0.60). Không lọc "hàm" và "edge case": mô phỏng cho thấy giảm.
+- Không thuê GPU gán nhãn đề nhiều câu: trên EX01, nhãn hai model cùng đồng ý mà luật không có đều sai.
+- Mô phỏng này từng sai ở lần 14, nên đây là phép thử chứ không phải kết luận.
+- Lần 30, (A): 0.3448 < 0.3478, bác bỏ, trái với mô phỏng. Nhãn "mảng/chuỗi" ở bài crash nhiều câu là có ích. Vì A trượt nên nộp (B) riêng, đã tính lại xác suất tăng 0.52.
+- Task 1, `src/estimate1.py` (44 + 28 chuỗi MCMC khớp 8 điểm QWK): hai nhóm lệch rõ nhất, mỗi nhóm thử một lần:
+  - (D) 22 bài nhiều câu sai câu 1, trừ 10 bài của phép thử p2try: 1 điểm lên 2. Ước lượng trung bình thật cả nhóm 32 bài khoảng 2.3. Bằng chứng ngược: hai bài mẫu cùng dạng được 1.
+  - (E) 22 bài một câu luật cho 7: giảm 1. Ước lượng thật khoảng 5.5. Bằng chứng ngược: 7/7 bài mẫu cùng dạng được 7 và cả hai model cũng chấm 7.
+- Lần 31, (B): 0.3371, bác bỏ. Đây là lần thứ tư bớt nhãn luật làm giảm điểm (14, 20, 30, 31). Với 9 điểm thật, không biến thể Task 2 nào có xác suất tăng quá 0.41, nên bỏ (C) và dừng nộp Task 2 trong ngày.
+- Lần 32, (D): 0.9231, bác bỏ. Suy ra trung bình thật của 22 bài đó khoảng 0.6, đúng như bài mẫu; giữ 1 điểm.
+- (E) sửa lại sau khi thêm điểm lần 32 (42 chuỗi): tách theo đề thì phần lệch nằm ở 13 bài Class03-Final-1 luật cho 7 (ước lượng 4.0, khoảng 2.8 đến 5.9); 9 bài Armstrong giống đề mẫu EX02 thì không rõ, giữ nguyên. Nộp (E'): 13 bài này giảm 2 điểm.
+- Lần 33, (E'): 0.9194, bác bỏ. Suy ra trung bình thật của 13 bài khoảng 7.5, đúng mức 7 của bài mẫu. 40/42 chuỗi MCMC đoán sai chiều, nên không dùng `estimate1.py` và `estimate2.py` để chọn bản nộp nữa.
+- Kết luận vòng 7: bốn bản đều bị bác, bản tốt nhất giữ nguyên 0.9268 và 0.3478, luật không đổi. Các mức điểm theo nhóm của Task 1 đã sát; muốn tăng thêm phải có tín hiệu phân biệt từng bài trong nhóm.
+- Lượt còn lại ngày 28/12: Task 1 0, Task 2 2, Task 3 1.
+
+## Vòng 8 (28/12): Task 3, tiêu chí ghi trước khi nộp
+
+- (A) Bài một câu mức 1: 4/4 bài mẫu mức 1 được 10 điểm và lời bắt đầu bằng "Tốt", nhãn rỗng (trừ bài bị comment hết, nhãn style). Bản hiện tại vẫn gán nhãn lỗi cho 9 bài mức 1. Thử đổi 9 bài đó sang nhãn rỗng và "Tốt.". Mức phản hồi là input hợp lệ của Task 3; Task 1 và 2 không dùng. Giữ nếu trên 0.5686.
+- Lần 34, (A): 0.5686, bằng hệt bản cũ dù đổi 9 bài. Không tăng nên giữ bản cũ.
+- GPU vòng 8 (Qwen3.6-27B, `src/vllm_v10.py`), mỗi chặng thành một bản nộp riêng:
+  - (B) lời model cho 74 bài lỗi biên dịch. Lời model đã giúp hai nhóm trước (+0.0327 và +0.0229). Bằng chứng ngược: 3 bài mẫu nhiều câu lỗi biên dịch được giảng viên dán log g++. Biến thể dự phòng: dòng log đầu cộng lời model.
+  - (C) viết lại lời theo đúng nhãn sẽ nộp; dựa trên việc cùng một thay đổi nhãn không có tác dụng khi lời là của luật (lần 23) nhưng tăng 0.0061 khi lời là của model (lần 29).
+  - (D) Task 2: thêm nhãn 27B cho đề nhiều câu. Chỉ nộp nếu cách thêm không làm giảm macro-F1 trên 11 bài mẫu EX01.
+- (D) bị loại trước khi nộp: trên 11 bài mẫu EX01, thêm nhãn mà 27B hoặc 284B bỏ phiếu (ngưỡng 0.4 đến 1) được 0 nhãn đúng và 3 đến 11 nhãn sai; macro-F1 giảm từ 0.547 xuống 0.45 đến 0.51. Lưu ý luật được viết từ chính các mẫu này nên phép so thiên về luật.
+- (E) Lời ngắn kiểu giảng viên (ghi trước khi chạy). Đo được: đề một câu, trung vị độ dài lời của mình 213 ký tự (mức 2) và 326 (mức 3), giảng viên 21 (3 bài) và 62 (10 bài). Metric so với phản hồi của giảng viên nên lời dài có thể bị thiệt. Model viết lại ngắn; cùng model, cùng 21 bài mẫu bỏ chính nó, so dài với ngắn. Chỉ nộp nếu chrF và ROUGE-L của bản ngắn trên mẫu đều cao hơn; xét riêng đề một câu và đề nhiều câu.
+- Kết quả (E) trên 21 bài mẫu (27B, 3 lời mỗi bài, bỏ chính nó; `src/so_loi.py`), dài so với ngắn: EX02 chrF 0.184 / 0.159, ROUGE-L 0.111 / 0.143; EX01 chrF 0.241 / 0.224, ROUGE-L 0.158 / 0.199. ROUGE-L tăng nhưng chrF giảm ở cả hai đề, không đạt tiêu chí nên không nộp và dừng chặng viết lời ngắn cho public. chrF nghiêng về độ phủ nên có lợi cho lời dài; không đổi tiêu chí sau khi đã xem số.
+- (B) đã dựng: `task3_ce.json` (72 bài, lời model) và `task3_ce_log.json` (thêm dòng log g++ đầu). Nộp đầu ngày 29/12, `ce` trước.
+- (C) xong: 136/137 bài có lời mới (1 bài lộ code ở cả hai lời nên giữ lời cũ), nhãn không đổi. File `task3_nhan.json`.
+- Thứ tự nộp Task 3 ngày 29/12: `task3_ce`; rồi `task3_nhan` (hoặc `task3_ce_nhan` nếu `ce` tăng); `task3_ce_log` chỉ nộp nếu `ce` giảm. Mỗi bản giữ lại khi cao hơn bản tốt nhất.
+- GPU lượt này 12.36 -> 10.62 USD, pod `2woxevd1jgyjye`.
+- Lần 35: theo yêu cầu của người dùng, nộp lại bản Task 2 tốt nhất, 0.3478 (điểm lặp lại đúng). Bảng hiện điểm lần nộp mới nhất; Task 1 đang hiện 0.9194 (lần 33). Ngày 28/12 còn: Task 1 0, Task 2 1, Task 3 0.
+- Soát dữ liệu trên trang thi 28/12: chỉ có public_test_release.zip (230.2 KB) và sample_dataset.zip (36.0 KB), cùng dung lượng với bản đã có; không có tập train có nhãn. Cuộc thi cũ (03/10 đến 28/11) là riêng tư, tài khoản không được mời.
+- `task3_requested_levels.json` trên trang là 40.8 KB, bản đang lưu ở máy là 54335 byte: có thể đã được cập nhật, cần tải lại để so.
+- Quy định: bảng xếp hạng tính bài nộp mới nhất; hướng dẫn bước 5: điểm cuối tự lấy bài có điểm tạm thời cao nhất, trừ khi tự đánh dấu bài khác.
+
+## Vòng 9 (29/12)
+
+- Lần 36: nộp lại Task 1 tốt nhất, 0.9268, hạng 7/15.
+- Lần 37, (B) `task3_ce`: 0.5259 < 0.5686, bác bỏ. Lời model thay cho log g++ ở bài lỗi biên dịch làm điểm giảm 0.0427, khớp với bằng chứng ngược đã ghi: giảng viên dán log.
+- Lần 38, (C) `task3_nhan`: 0.5762 > 0.5686, giữ. Lời viết theo đúng nhãn sẽ nộp có ích.
+- (F), ghi trước khi nộp: 63 bài nhiều câu lỗi biên dịch chỉ dán dòng lỗi g++ đầu tiên nguyên văn (có cột, dấu nháy kiểu LC_ALL=C), bỏ câu tiếng Việt và lỗi thứ hai. Trên 3 bài mẫu cùng dạng, so với bản cũ: chrF 0.623 lên 0.722, ROUGE-L 0.351 lên 0.704, tăng ở cả 3 bài. Nhãn không đổi. Giữ nếu trên 0.5762. Không nộp `task3_ce_log` vì lần 37 cho thấy lời model ở nhóm này có hại.
+- Lần 39, (F): **0.5861** > 0.5762, giữ. Task 3 hạng 3/15, hạng chung 7/15. Đã đưa vào `harness.py` (`compile_log1`), `predict.py`, `build_best.py --feedback3` và `run_best.sh`; đầu ra trùng 328/328 bài với file đã nộp ở cả ba task, 14 unit test qua.
+- Task 2, nới điều kiện thêm nhãn từ "cả hai model >= 60%" sang trung bình hai model hoặc chỉ một model: trên 17 bài EX02, với mọi cặp file phiếu đã lưu, không cách nới nào hơn cách hiện tại rõ rệt và đa số làm giảm micro-F1. Không có ứng viên, không nộp Task 2.
+- Hẹn 30/12 cho Task 3 (`submissions/queue_20261230`), so với 0.5861, bản nào không tăng thì bỏ:
+  - (G) `task3_ham`: thêm dòng "In function ..." trước dòng lỗi. Mẫu 3 bài: chrF 0.722 lên 0.785, ROUGE-L 0.704 xuống 0.687, nên bằng chứng lẫn lộn.
+  - (H) `task3_gop`: đề nhiều câu biên dịch được, đặt lời luật (P1 đúng; P2 ...) trước lời model. Mẫu EX01 11 bài so với chỉ lời model: chrF 0.241 lên 0.351, ROUGE-L 0.158 lên 0.246. Luật viết theo chính các bài này nên phép so thiên về luật.
+  - `task3_ham_gop` chỉ nộp nếu cả hai cùng tăng. Lượt cuối luôn là bản cao nhất.
+- Lần 40 (13:30 29/12, dùng lượt Task 3 còn lại trong ngày thay vì chờ 30/12), (H) `task3_gop`: **0.5671** < 0.5861, bác bỏ. Ghép lời luật vào trước lời model làm giảm 0.0190, trái với mức tăng trên bài mẫu, đúng với cảnh báo phép so thiên về luật. Theo quy tắc đã ghi, `task3_ham_gop` cũng bị loại. Hẹn 30/12 chỉ còn (G) `task3_ham`.
+- Lần 41 (07:55 30/12): nộp lại Task 3 tốt nhất, 0.5861.
+- Lần 42 (07:56 30/12), (G) `task3_ham`: **0.5770** < 0.5861, bác bỏ. Thêm dòng "In function ..." làm giảm 0.0091 dù chrF trên 3 bài mẫu tăng (ROUGE-L giảm). Hết ứng viên Task 3.
+- Lần 43 (30/12): trả lại bản 0.5861. Bảng lúc khoảng 08:00 30/12: Task 1 0.9268 (#7), Task 2 0.3478 (#13), Task 3 0.5861 (#5), chung 8/15. Còn lượt: 4, 4, 1.
+
+## Dữ liệu ngoài (29/12)
+
+Trang thể lệ không có mục nào cấm dữ liệu ngoài. Đã khảo sát, chưa tải hay dùng bộ nào:
+
+| Bộ | Nội dung | Lý do không dùng |
+|---|---|---|
+| TutorCode (GLEAM-Lab/CREF) | 1.239 bài C++ sai, lời gia sư | Tên miền tutorcode.org không còn tồn tại (DNS trả NXDOMAIN), API chết |
+| MDPI Electronics 15(18):4331 | 271 bài C++ OOP có điểm | Bài báo ghi sẽ công bố sau; điểm do máy chấm |
+| arXiv 2606.03814 | 2.404 bài CS1 C++ kèm rubric | Chưa thấy nơi tải |
+| Codeflaws | 3.902 lỗi C trên Codeforces | Nhãn tự động theo khác biệt cú pháp, không phải nhận định của giảng viên |
+| C-Pack-IPAs, IntroClass | Bài C nhập môn | Không thấy nhãn loại lỗi hay điểm rubric trong mô tả |
+
+Nút thắt của Task 2 là thói quen gán nhãn của giảng viên (xem PHAN_TICH_NHAN.md); các bộ trên không chứa thông tin đó.
+
+## Vòng 10 (29/12): Task 2, kỹ thuật prompt trong slide AIN501 buổi 8, tiêu chí ghi trước khi chạy
+
+- Đối chiếu slide: prompt Task 2 từ trước tới nay chỉ liệt kê tên 10 nhãn, không có định nghĩa hay quy tắc ca giáp ranh; ví dụ chọn theo độ giống chung, không bảo đảm phủ nhãn, và chỉ một thứ tự. Đã có: đầu ra JSON, ngăn chỉ dẫn trong code, few-shot truy hồi, self-consistency.
+- `src/vllm_v13.py`, Qwen3.6-27B, 5 phiếu, 21 bài mẫu khó, bỏ chính bài đang xét: `goc`, `dn` (định nghĩa), `dnvd` (định nghĩa, ví dụ phủ nhãn, đổi thứ tự), `tudong` (model tự rút quy tắc từ ví dụ).
+- `dn` và `dnvd` do người viết sau khi đã xem bài mẫu nên điểm mẫu của chúng lạc quan; `tudong` thì không.
+- Đạt khi ở ngưỡng 0.5 phiếu, macro VÀ micro-F1 đều cao hơn `goc` trong cùng lượt và xác suất bootstrap macro tăng >= 0.8. Chọn một cách có macro cao nhất. Không cách nào đạt thì dừng, không chạy public, không nộp.
+- Nếu đạt: chỉ thay phiếu 27B trong công thức đang dùng (nhãn luật, thêm nhãn cả hai model >= 0.6) và nộp một lần. Chọn tốt nhất trong ba cách nên có thiên lệch lạc quan (slide 61).
+
+### Kết quả vòng 10
+
+| Cách | Macro | Micro | Macro EX01 (11 bài) | Macro EX02 (10 bài) | Xác suất macro hơn `goc` |
+|---|---|---|---|---|---|
+| goc | 0.323 | 0.590 | 0.263 | 0.225 | |
+| dn | 0.350 | 0.567 | 0.319 | 0.185 | 0.57 |
+| dnvd | 0.389 | 0.600 | 0.363 | 0.185 | 0.64 |
+| tudong | 0.276 | 0.448 | 0.242 | 0.130 | 0.04 |
+
+- Không cách nào đạt tiêu chí, nên không chạy public và không nộp. `dnvd` cao hơn chủ yếu nhờ đúng một bài mảng/chuỗi ở EX01; trên EX02, là loại đề mà bản ghép dùng phiếu model, nó thấp hơn `goc`.
+- Định nghĩa nhãn không sửa được hai nhãn sót nhiều nhất: `dn`, `dnvd`, `tudong` đúng 0/5 "hàm" (goc 1/5), và cả bốn cách đúng 0/4 "thuật toán".
+- 1690 giây, 0.95 triệu token, số dư 4.90 -> 3.40 USD. Pod đã xóa. Số dư trước đó giảm từ 10.62 xuống 4.90 do một pod A40 (18:49 28/12 đến 3:54 29/12, khoảng 5.4 USD) không thuộc các lượt ghi ở đây.

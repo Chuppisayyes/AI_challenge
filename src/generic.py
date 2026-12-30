@@ -68,7 +68,7 @@ def run_class(root, exam, samples, n=40, keep=26, seed=42):
         res = dict(sample_id=s['sample_id'], exam=exam['exam_id'], type='single_problem', all_commented=com, oracle='consensus')
         outs = {}
         with tempfile.TemporaryDirectory() as d:
-            ok, err = H.gpp(code, 's', d); res.update(strict_compile=ok, compile_err=H.first_err(err))
+            ok, err = H.gpp(code, 's', d); res.update(strict_compile=ok, compile_err=H.first_err(err), compile_log1=H.log1(err))
             if not ok:
                 ok, _ = H.gpp(H.INC + re.sub(r'\bvoid\s+main\s*\(', 'int main(', code), 's', d); res['lenient'] = ok
             res['compile'] = ok

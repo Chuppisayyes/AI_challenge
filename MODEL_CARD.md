@@ -90,8 +90,8 @@ và xác nhận chấm lại 0.3409. Hệ thống được chọn để nộp cu
 
 ## Hệ thống tốt nhất đến 28/12/2026
 
-- Public: Task 1 0.9268, Task 2 0.3478, Task 3 0.5396. Không phải ước lượng cho tập private.
+- Public: Task 1 0.9268, Task 2 0.3478, Task 3 0.5861. Không phải ước lượng cho tập private.
 - Task 1: luật; đề một câu có lỗi lấy trung bình luật và điểm của DeepSeek 284B.
 - Task 2: nhãn luật, thêm nhãn mà Qwen3.6-27B và DeepSeek 284B đều có ít nhất 60% phiếu ở đề một câu.
-- Task 3: nhãn luật; lời phản hồi của Qwen3.6-27B cho 64 bài một câu mức 2 và 3.
+- Task 3: nhãn luật; lời phản hồi của Qwen3.6-27B cho 64 bài một câu mức 2 và 3 và 61 bài nhiều câu biên dịch được. Tổng chi phí GPU khoảng 15.9 USD.
 - Trên đề nhiều câu, mô hình chấm kém luật rõ rệt (QWK 0.64 so với 0.99 trên EX01) nên không được dùng để chấm điểm.

@@ -12,12 +12,15 @@ if [ "$N" != public ] && [ $# -lt 3 ]; then echo "Bộ dữ liệu mới cần T
 harness(){ bash run_docker.sh python3 src/harness.py "$1" data/public_test_release/data_files "work/v2/$(basename "$2")"; cp "work/v2/$(basename "$2")" "$2"; }
 [ -s "$TR" ] || harness "$T" "$TR"
 [ -s "$SIG" ] || harness "$D" "$SIG"
+grep -q compile_log1 "$SIG" || { cp "$SIG" "work/v2/_sig.json"; bash run_docker.sh python3 src/add_log.py "$D" work/v2/_sig.json; cp work/v2/_sig.json "$SIG"; }   # tín hiệu cũ chưa có dòng log g++
 gpu(){ command -v nvidia-smi >/dev/null && $PY -c 'import vllm' 2>/dev/null; }
 if gpu; then
   [ -s "$M/t2_27b.json" ] || $PY src/vllm_run.py --root "$D" --sig "$SIG" --only_t2 --n2 5 --out "$M/t2_27b.json"
   [ -s "$M/fb_27b.json" ] || $PY src/vllm_run.py --root "$D" --sig "$SIG" --only_feedback --n3 3 --out "$M/fb_27b.json"
+  [ -s "$M/fb2_27b.json" ] || $PY src/vllm_run.py --root "$D" --sig "$SIG" --only_feedback --them --n3 3 --out "$M/fb2_27b.json"
+  [ -s "$M/nhan.json" ] || $PY src/vllm_v10.py --root "$D" --sig "$SIG" --only nhan --n 2 --out "$M"
   [ -s "$M/t1_motcau.json" ] && [ -s "$M/t2_motcau.json" ] || $PY src/vllm_big.py --root "$D" --sig "$SIG" --only t2_motcau t1_motcau --out "$M"
 fi
-if [ "${STRICT:-0}" = 1 ]; then for f in t2_27b fb_27b t1_motcau t2_motcau; do [ -s "$M/$f.json" ] || { echo "Thiếu $M/$f.json"; exit 1; }; done; fi
-$PY src/build_best.py "$D" "$SIG" "out/best_$N" --grades "$M/t1_motcau.json" --votes "$M/t2_27b.json" "$M/t2_motcau.json" --feedback "$M/fb_27b.json"
+if [ "${STRICT:-0}" = 1 ]; then for f in t2_27b fb_27b fb2_27b nhan t1_motcau t2_motcau; do [ -s "$M/$f.json" ] || { echo "Thiếu $M/$f.json"; exit 1; }; done; fi
+$PY src/build_best.py "$D" "$SIG" "out/best_$N" --grades "$M/t1_motcau.json" --votes "$M/t2_27b.json" "$M/t2_motcau.json" --feedback "$M/fb_27b.json" --feedback2 "$M/fb2_27b.json" --feedback3 "$M/nhan.json"
 $PY src/validate.py "$D" "out/best_$N"

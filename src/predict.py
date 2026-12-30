@@ -111,6 +111,7 @@ def ce_raw(errs):
     return '; '.join(re.sub(r'^dòng (\d+):',r'student.cpp:\1:',e).translate(str.maketrans('‘’',"''")) for e in (errs or [])[:2])
 def t3(f,r,L,level):
     if f['multi']:
+        if f['ce'] and 'raw_ce' in T3_OPT and r.get('compile_log1'): return r['compile_log1']   # chỉ dòng lỗi g++ đầu, như bài mẫu (public 0.5762 -> 0.5861)
         if f['ce'] and 'raw_ce' in T3_OPT and r.get('compile_err'): return ce_raw(r['compile_err'])+'. Lỗi biên dịch, '+ce_text(r['compile_err'])+'.'
         if f['ce']: return 'Lỗi biên dịch, '+ce_text(r.get('compile_err'))+'. Bài không biên dịch được nên theo quy định không được chấm.'
         p,cr=f['p'],f['crash']; o=[]

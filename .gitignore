@@ -11,3 +11,6 @@ __pycache__/
 .env
 .DS_Store
 archive/
+
+# Báo cáo cá nhân có trích code sinh viên
+bao_cao/

@@ -3,7 +3,7 @@ thêm micro-F1 lần 20 (0.4576) và 27 bài lệch biên dịch đọc từ b�
 import sys,json,numpy as np
 from predict import LAB,predict
 J=lambda p:json.load(open(p,encoding='utf-8')); T='data/public_test_release'; Q='submissions/queue_20261226/'
-KN=[('submissions/baseline_20261225/task2/predictions.json',.3409),('submissions/ft_trial_20261225/predictions.json',.2826),('submissions/calibrated_20261225/task2_predictions.json',.3151),(Q+'task2_1_model.json',.3094),(Q+'task2_6_luat_them_cahai.json',.3474),(Q+'task2_8_cahai_bolap.json',.3456),('submissions/best/task2/predictions.json',.3478)]
+KN=[('submissions/baseline_20261225/task2/predictions.json',.3409),('submissions/ft_trial_20261225/predictions.json',.2826),('submissions/calibrated_20261225/task2_predictions.json',.3151),(Q+'task2_1_model.json',.3094),(Q+'task2_6_luat_them_cahai.json',.3474),(Q+'task2_8_cahai_bolap.json',.3456),('submissions/best/task2/predictions.json',.3478),('submissions/queue_20261228/task2_A.json',.3448),('submissions/queue_20261228/task2_B.json',.3371)]
 CA=['task2_2_toida2nhan','task2_3_dongthuan','task2_4_luatloc','task2_5_luatgon_duphong']
 def load():
     F=predict(T,'work/signals_test.json')[3]; I=list(F); ix={i:k for k,i in enumerate(I)}
@@ -30,13 +30,24 @@ def extra(R,Z,hv,P,F,I):
     for l in range(1,10):
         x=U.copy(); x[:,l]=R[:,l]; o['U, bỏ thêm '+LAB[l][4:]]=x
         for t in(.4,.2): x=U.copy(); x[:,l]|=hv&(m[:,l]>=t); o[f'U, {LAB[l][4:]} thêm>={t}']=x
+    B=o['U một nhãn']; mu=np.array([F[i]['multi'] for i in I]); ok1=np.array([not F[i]['multi'] and F[i].get('rate')==1 for i in I]); re_=np.array([bool(F[i].get('re')) for i in I])   # vòng 7: từ bản tốt nhất, mỗi biến thể chỉ lọc MỘT nhãn
+    for l in(2,3,4,5,6,7):
+        for nm,q in(('không model nào >=.4',mx[:,l]>=.4),('không phải cả hai >=.4',np.minimum(*Z)[:,l]>=.4)): x=B.copy(); x[:,l]&=~hv|q; o[f'V, {LAB[l][4:]} bỏ khi {nm}']=x
+    x=B.copy(); x[mu,4]=False; o['V, mảng bỏ ở đề nhiều câu']=x; x=B.copy(); x[~mu&~re_,4]=False; o['V, mảng đề một câu chỉ khi crash']=x
+    x=B.copy(); x[:,6]&=ok1; o['V, edge chỉ khi đạt hết test chính']=x; x=B.copy(); x[:,6]=False; o['V, bỏ hẳn edge']=x; x=B.copy(); x[ok1,4]=False; o['V, bỏ mảng khi chỉ sai edge']=x
+    cr=np.array([F[i]['multi'] and not F[i]['ce'] and any(str(v) in('segfault','abort') or 'alloc' in str(v) or 'M_create' in str(v) for v in F[i]['crash'].values()) for i in I]); p1x=np.array([F[i]['multi'] and not F[i]['ce'] and not F[i]['p1'] for i in I]); ex=np.array([F[i]['exam'] in('Class03-Midterm-2','Class03-Final-1') for i in I]); wr=B[:,2]&~mu
+    x=B.copy(); x[cr,4]=True; o[f'V, thêm mảng mọi crash nhiều câu ({int((x!=B).any(1).sum())})']=x; x=B.copy(); x[p1x,4]=True; o[f'V, thêm mảng khi câu 1 sai ({int((x!=B).any(1).sum())})']=x
+    x=B.copy(); x[wr&ex,4]=True; o[f'V, thêm mảng mọi bài sai đề mảng, chuỗi ({int((x!=B).any(1).sum())})']=x; x=B.copy(); x[wr,3]=True; o[f'V, thêm vòng lặp mọi bài sai ({int((x!=B).any(1).sum())})']=x; x=B.copy(); x[wr,5]=True; o[f'V, thêm hàm mọi bài sai ({int((x!=B).any(1).sum())})']=x; x=B.copy(); x[wr,7]=True; o[f'V, thêm thuật toán mọi bài sai ({int((x!=B).any(1).sum())})']=x
+    x=B.copy(); x[p1x&~B[:,8],5]=True; o[f'V, thêm hàm khi câu 1 sai ({int((x!=B).any(1).sum())})']=x; x=B.copy()
+    for l in(3,7,2): x[:,l]&=~hv|(mx[:,l]>=.4)
+    o['V, bản B']=x; x=x.copy(); x[:,4]&=~hv|(mx[:,4]>=.4); o['V, bản B+C']=x
     for t in(.3,.2):
         x=U.copy()
         for l in(1,8,9): x[:,l]|=hv&(m[:,l]>=t)
         o[f'U, nhãn hiếm >={t}']=x
     return o
 if __name__=='__main__':
-    r=np.random.default_rng(int(sys.argv[1]) if len(sys.argv)>1 else 0); F,I,R,Z,hv,P=load(); E=extra(R,Z,hv,P,F,I); names=[p for p,_ in KN]+CA+list(E); A=np.array(P+list(E.values())); K=np.array([s for _,s in KN]); k=len(K); M=6000; N=len(I)
+    r=np.random.default_rng(int(sys.argv[1]) if len(sys.argv)>1 else 0); F,I,R,Z,hv,P=load(); E=extra(R,Z,hv,P,F,I); names=[p for p,_ in KN]+CA+list(E); A=np.array(P+list(E.values())); K=np.array([s for _,s in KN]); k=len(K); M=4000; N=len(I)
     multi=np.array([F[i]['multi'] for i in I]); err=R.any(1); ce=R[:,0]; FL=np.zeros((10,M,len(A)))
     mic=np.zeros((10,M)); YS=np.zeros((10,M)); tg=.4576*A[5].sum()
     for l in range(10):
@@ -44,7 +55,7 @@ if __name__=='__main__':
         X=a[:,None]+b[:,None]*R[:,l]+c[0][:,None]*(Z[0][:,l]*hv)+c[1][:,None]*(Z[1][:,l]*hv)+d[:,None]*multi+n0[:,None]*(~err|(ce&(l>0)))
         Y=r.random((M,N))<1/(1+np.exp(-X)); Pl=A[:,:,l].astype(np.float32); tp=Y.astype(np.float32)@Pl.T; FL[l]=2*tp/np.maximum(1,Pl.sum(1)[None]+Y.sum(1)[:,None]); mic[l]=2*tp[:,5]-.4576*Y.sum(1); YS[l]=Y.sum(1)
         if l==0: cew=-((Pl[0].sum()+Y.sum(1)-2*tp[:,0]-27)/3)**2/2
-    sd=.0025; keep=[]; C=36; 
+    sd=.0025; keep=[]; C=int(sys.argv[2]) if len(sys.argv)>2 else 36; 
     for ch in range(C):
         s=r.integers(0,M,10); tot=FL[np.arange(10),s].sum(0)
         for it in range(220):
