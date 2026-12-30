@@ -27,8 +27,7 @@
   "nhan",
   "van-de",
   "chi-phi",
-  "ket-luan",
-  "dong-gop"
+  "ket-luan"
  ],
  "sections": {
   "s1": {
@@ -48,7 +47,7 @@
    "start": "nhan"
   },
   "s5": {
-   "description": "Chi phí, kết luận và đóng góp",
+   "description": "Chi phí và kết luận",
    "start": "chi-phi"
   }
  },

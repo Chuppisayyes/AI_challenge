@@ -54,7 +54,7 @@ Mặc định đọc dữ liệu ở `data/public_test_release` và `data/sample
 | `submissions/` | File dự đoán đã nộp và đã thử; bản tốt nhất ở `submissions/best/` | Có |
 | `ket_qua/` | Tín hiệu harness và đầu ra mô hình (đã bỏ phần chữ thô) đủ để dựng lại bản tốt nhất | Có |
 | `bao_cao/` | Báo cáo cá nhân bản nộp (Word, PDF) | Có |
-| `slide/` | Nội dung slide, bản nháp 29/12 | Có |
+| `slide/` | Nội dung slide, bản cá nhân 30/12 | Có |
 | `work/`, `out/` | Kết quả trung gian | Không |
 
 Repo phải để riêng tư: mục 9 của đề cấm phát tán dữ liệu và chia sẻ dự đoán giữa các nhóm, còn báo cáo và lời phản hồi có trích vài đoạn code sinh viên.
